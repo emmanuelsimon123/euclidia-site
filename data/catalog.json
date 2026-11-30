@@ -16792,6 +16792,375 @@
    }
   },
   {
+   "key": "ap_precalc",
+   "name": "AP® Precalculus",
+   "slug": "ap-precalculus",
+   "units": [
+    {
+     "num": 1,
+     "name": "Polynomial and Rational Functions",
+     "lessons": [
+      {
+       "num": "1.1",
+       "slug": null,
+       "name": "Change in Tandem",
+       "notes": {
+        "id": "18569544",
+        "title": "Change in Tandem Guided Notes | AP® Precalculus 1.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Tandem-Guided-Notes-AP-Precalculus-11-Euclidia-18569544",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570140",
+        "title": "Change in Tandem Worksheet | AP® Precalculus 1.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Tandem-Worksheet-AP-Precalculus-11-Euclidia-18570140",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18570943",
+        "title": "Change in Tandem Notes and Worksheet Bundle | AP® Precalculus 1.1 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Tandem-Notes-and-Worksheet-Bundle-AP-Precalculus-11-Euclidia-18570943",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.2",
+       "slug": null,
+       "name": "Rates of Change",
+       "notes": {
+        "id": "18569585",
+        "title": "Rates of Change Guided Notes | AP® Precalculus 1.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rates-of-Change-Guided-Notes-AP-Precalculus-12-Euclidia-18569585",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570213",
+        "title": "Rates of Change Worksheet | AP® Precalculus 1.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rates-of-Change-Worksheet-AP-Precalculus-12-Euclidia-18570213",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18570996",
+        "title": "Rates of Change Notes and Worksheet Bundle | AP® Precalculus 1.2 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Rates-of-Change-Notes-and-Worksheet-Bundle-AP-Precalculus-12-Euclidia-18570996",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.3",
+       "slug": null,
+       "name": "Linear and Quadratic",
+       "notes": {
+        "id": "18569623",
+        "title": "Linear and Quadratic Guided Notes | AP® Precalculus 1.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-and-Quadratic-Guided-Notes-AP-Precalculus-13-Euclidia-18569623",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570264",
+        "title": "Linear and Quadratic Worksheet | AP® Precalculus 1.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-and-Quadratic-Worksheet-AP-Precalculus-13-Euclidia-18570264",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18571043",
+        "title": "Linear and Quadratic Notes and Worksheet Bundle | AP® Precalculus 1.3 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-and-Quadratic-Notes-and-Worksheet-Bundle-AP-Precalculus-13-Euclidia-18571043",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.4",
+       "slug": null,
+       "name": "Polynomial Rates",
+       "notes": {
+        "id": "18569658",
+        "title": "Polynomial Rates Guided Notes | AP® Precalculus 1.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polynomial-Rates-Guided-Notes-AP-Precalculus-14-Euclidia-18569658",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570299",
+        "title": "Polynomial Rates Worksheet | AP® Precalculus 1.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polynomial-Rates-Worksheet-AP-Precalculus-14-Euclidia-18570299",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18571088",
+        "title": "Polynomial Rates Notes and Worksheet Bundle | AP® Precalculus 1.4 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Polynomial-Rates-Notes-and-Worksheet-Bundle-AP-Precalculus-14-Euclidia-18571088",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.5",
+       "slug": null,
+       "name": "Complex Zeros",
+       "notes": {
+        "id": "18569693",
+        "title": "Complex Zeros Guided Notes | AP® Precalculus 1.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Complex-Zeros-Guided-Notes-AP-Precalculus-15-Euclidia-18569693",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570341",
+        "title": "Complex Zeros Worksheet | AP® Precalculus 1.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Complex-Zeros-Worksheet-AP-Precalculus-15-Euclidia-18570341",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18571146",
+        "title": "Complex Zeros Notes and Worksheet Bundle | AP® Precalculus 1.5 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Complex-Zeros-Notes-and-Worksheet-Bundle-AP-Precalculus-15-Euclidia-18571146",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.6",
+       "slug": null,
+       "name": "End Behavior",
+       "notes": {
+        "id": "18569738",
+        "title": "End Behavior Guided Notes | AP® Precalculus 1.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/End-Behavior-Guided-Notes-AP-Precalculus-16-Euclidia-18569738",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570390",
+        "title": "Polynomial Functions and End Behavior Worksheet | AP® Precalculus 1.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polynomial-Functions-and-End-Behavior-Worksheet-AP-Precalculus-16-Euclidia-18570390",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18571186",
+        "title": "End Behavior Notes and Worksheet Bundle | AP® Precalculus 1.6 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/End-Behavior-Notes-and-Worksheet-Bundle-AP-Precalculus-16-Euclidia-18571186",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "1.7",
+       "slug": null,
+       "name": "Rational Functions",
+       "notes": {
+        "id": "18569788",
+        "title": "Rational Functions Guided Notes | AP® Precalculus 1.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-Guided-Notes-AP-Precalculus-17-Euclidia-18569788",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570434",
+        "title": "Rational Functions and End Behavior Worksheet | AP® Precalculus 1.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-End-Behavior-Worksheet-AP-Precalculus-17-Euclidia-18570434",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.8",
+       "slug": null,
+       "name": "Rational Functions and Zeros",
+       "notes": {
+        "id": "18569825",
+        "title": "Rational Functions and Zeros Guided Notes | AP® Precalculus 1.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-Zeros-Guided-Notes-AP-Precalculus-18-Euclidia-18569825",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570469",
+        "title": "Rational Functions and Zeros Worksheet | AP® Precalculus 1.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-Zeros-Worksheet-AP-Precalculus-18-Euclidia-18570469",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.9",
+       "slug": null,
+       "name": "Vertical Asymptotes",
+       "notes": {
+        "id": "18569871",
+        "title": "Vertical Asymptotes Guided Notes | AP® Precalculus 1.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vertical-Asymptotes-Guided-Notes-AP-Precalculus-19-Euclidia-18569871",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570513",
+        "title": "Vertical Asymptotes Worksheet | AP® Precalculus 1.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vertical-Asymptotes-Worksheet-AP-Precalculus-19-Euclidia-18570513",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.10",
+       "slug": null,
+       "name": "Rational Functions and Holes",
+       "notes": {
+        "id": "18569908",
+        "title": "Rational Functions and Holes Guided Notes | AP® Precalculus 1.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-Holes-Guided-Notes-AP-Precalculus-110-Euclidia-18569908",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570564",
+        "title": "Rational Functions and Holes Worksheet | AP® Precalculus 1.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-Holes-Worksheet-AP-Precalculus-110-Euclidia-18570564",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.11",
+       "slug": null,
+       "name": "Equivalent Forms",
+       "notes": {
+        "id": "18569951",
+        "title": "Equivalent Forms Guided Notes | AP® Precalculus 1.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Equivalent-Forms-Guided-Notes-AP-Precalculus-111-Euclidia-18569951",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570601",
+        "title": "Equivalent Forms Worksheet | AP® Precalculus 1.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Equivalent-Forms-Worksheet-AP-Precalculus-111-Euclidia-18570601",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.12",
+       "slug": null,
+       "name": "Transformations of Functions",
+       "notes": {
+        "id": "18569982",
+        "title": "Transformations of Functions Guided Notes | AP® Precalculus 1.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Transformations-of-Functions-Guided-Notes-AP-Precalculus-112-Euclidia-18569982",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570649",
+        "title": "Transformations of Functions Worksheet | AP® Precalculus 1.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Transformations-of-Functions-Worksheet-AP-Precalculus-112-Euclidia-18570649",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.13",
+       "slug": null,
+       "name": "Model Selection",
+       "notes": {
+        "id": "18570029",
+        "title": "Model Selection Guided Notes | AP® Precalculus 1.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Selection-Guided-Notes-AP-Precalculus-113-Euclidia-18570029",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570710",
+        "title": "Model Selection Worksheet | AP® Precalculus 1.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Selection-Worksheet-AP-Precalculus-113-Euclidia-18570710",
+        "kind": "worksheet"
+       },
+       "pair": null
+      },
+      {
+       "num": "1.14",
+       "slug": null,
+       "name": "Model Construction",
+       "notes": {
+        "id": "18570098",
+        "title": "Model Construction Guided Notes | AP® Precalculus 1.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Construction-Guided-Notes-AP-Precalculus-114-Euclidia-18570098",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18570747",
+        "title": "Model Construction Worksheet | AP® Precalculus 1.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Construction-Worksheet-AP-Precalculus-114-Euclidia-18570747",
+        "kind": "worksheet"
+       },
+       "pair": null
+      }
+     ],
+     "bundle": null,
+     "test": null
+    }
+   ],
+   "extras": [],
+   "full_year": null,
+   "disclaimer": "AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this product.",
+   "in_progress": true
+  },
+  {
    "key": "hs_topics",
    "name": "Statistics and Precalculus",
    "slug": "statistics-precalculus",
