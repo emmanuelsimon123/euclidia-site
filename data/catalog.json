@@ -17216,6 +17216,449 @@
       "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-1-Review-and-Test-Polynomial-and-Rational-Euclidia-18571732",
       "kind": "unit_test"
      }
+    },
+    {
+     "num": 2,
+     "name": "Exponential and Logarithmic Functions",
+     "lessons": [
+      {
+       "num": "2.1",
+       "slug": null,
+       "name": "Change in Sequences",
+       "notes": {
+        "id": "18572036",
+        "title": "Change in Sequences Guided Notes | AP® Precalculus 2.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Sequences-Guided-Notes-AP-Precalculus-21-Euclidia-18572036",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572759",
+        "title": "Change in Sequences Worksheet | AP® Precalculus 2.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Sequences-Worksheet-AP-Precalculus-21-Euclidia-18572759",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18573869",
+        "title": "Change in Sequences Notes and Worksheet Bundle | AP® Precalculus 2.1 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Change-in-Sequences-Notes-and-Worksheet-Bundle-AP-Precalculus-21-Euclidia-18573869",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.2",
+       "slug": null,
+       "name": "Linear, Exponential",
+       "notes": {
+        "id": "18572086",
+        "title": "Linear, Exponential Guided Notes | AP® Precalculus 2.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Exponential-Guided-Notes-AP-Precalculus-22-Euclidia-18572086",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572806",
+        "title": "Linear, Exponential Worksheet | AP® Precalculus 2.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Exponential-Worksheet-AP-Precalculus-22-Euclidia-18572806",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18573924",
+        "title": "Linear, Exponential Notes and Worksheet Bundle | AP® Precalculus 2.2 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Exponential-Notes-and-Worksheet-Bundle-AP-Precalculus-22-Euclidia-18573924",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.3",
+       "slug": null,
+       "name": "Exponential Functions",
+       "notes": {
+        "id": "18572139",
+        "title": "Exponential Functions Guided Notes | AP® Precalculus 2.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Functions-Guided-Notes-AP-Precalculus-23-Euclidia-18572139",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572850",
+        "title": "Exponential Functions Worksheet | AP® Precalculus 2.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Functions-Worksheet-AP-Precalculus-23-Euclidia-18572850",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18573968",
+        "title": "Exponential Function Notes and Worksheet Bundle | AP® Precalculus 2.3 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Function-Notes-and-Worksheet-Bundle-AP-Precalculus-23-Euclidia-18573968",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.4",
+       "slug": null,
+       "name": "Exponential Function Manipulation",
+       "notes": {
+        "id": "18572192",
+        "title": "Exponential Function Manipulation Guided Notes | AP® Precalculus 2.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Function-Manipulation-Guided-Notes-AP-Precalculus-24-Euclidia-18572192",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572893",
+        "title": "Exponential Function Manipulation Worksheet | AP® Precalculus 2.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Function-Manipulation-Worksheet-AP-Precalculus-24-Euclidia-18572893",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574031",
+        "title": "Exponent Properties Notes and Worksheet Bundle | AP® Precalculus 2.4 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Exponent-Properties-Notes-and-Worksheet-Bundle-AP-Precalculus-24-Euclidia-18574031",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.5",
+       "slug": null,
+       "name": "Exponential Models",
+       "notes": {
+        "id": "18572236",
+        "title": "Exponential Models Guided Notes | AP® Precalculus 2.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Models-Guided-Notes-AP-Precalculus-25-Euclidia-18572236",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572942",
+        "title": "Exponential Models Worksheet | AP® Precalculus 2.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Models-Worksheet-AP-Precalculus-25-Euclidia-18572942",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574092",
+        "title": "Exponential Models Notes and Worksheet Bundle | AP® Precalculus 2.5 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Exponential-Models-Notes-and-Worksheet-Bundle-AP-Precalculus-25-Euclidia-18574092",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.6",
+       "slug": null,
+       "name": "Competing Models",
+       "notes": {
+        "id": "18572274",
+        "title": "Competing Models Guided Notes | AP® Precalculus 2.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Competing-Models-Guided-Notes-AP-Precalculus-26-Euclidia-18572274",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18572999",
+        "title": "Competing Function Model Validation Worksheet | AP® Precalculus 2.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Competing-Function-Model-Validation-Worksheet-AP-Precalculus-26-Euclidia-18572999",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574150",
+        "title": "Competing Models Notes and Worksheet Bundle | AP® Precalculus 2.6 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Competing-Models-Notes-and-Worksheet-Bundle-AP-Precalculus-26-Euclidia-18574150",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.7",
+       "slug": null,
+       "name": "Composition of Functions",
+       "notes": {
+        "id": "18572324",
+        "title": "Composition of Functions Guided Notes | AP® Precalculus 2.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Composition-of-Functions-Guided-Notes-AP-Precalculus-27-Euclidia-18572324",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573059",
+        "title": "Composition of Functions Worksheet | AP® Precalculus 2.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Composition-of-Functions-Worksheet-AP-Precalculus-27-Euclidia-18573059",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574203",
+        "title": "Function Composition Notes and Worksheet Bundle | AP® Precalculus 2.7 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Function-Composition-Notes-and-Worksheet-Bundle-AP-Precalculus-27-Euclidia-18574203",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.8",
+       "slug": null,
+       "name": "Inverse Functions",
+       "notes": {
+        "id": "18572375",
+        "title": "Inverse Functions Guided Notes | AP® Precalculus 2.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Functions-Guided-Notes-AP-Precalculus-28-Euclidia-18572375",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573345",
+        "title": "Inverse Functions Worksheet | AP® Precalculus 2.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Functions-Worksheet-AP-Precalculus-28-Euclidia-18573345",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574249",
+        "title": "Inverse Functions Notes and Worksheet Bundle | AP® Precalculus 2.8 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Functions-Notes-and-Worksheet-Bundle-AP-Precalculus-28-Euclidia-18574249",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.9",
+       "slug": null,
+       "name": "Logarithmic Expressions",
+       "notes": {
+        "id": "18572429",
+        "title": "Logarithmic Expressions Guided Notes | AP® Precalculus 2.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Expressions-Guided-Notes-AP-Precalculus-29-Euclidia-18572429",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573409",
+        "title": "Logarithmic Expressions Worksheet | AP® Precalculus 2.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Expressions-Worksheet-AP-Precalculus-29-Euclidia-18573409",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574300",
+        "title": "Log Expressions Notes and Worksheet Bundle | AP® Precalculus 2.9 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Log-Expressions-Notes-and-Worksheet-Bundle-AP-Precalculus-29-Euclidia-18574300",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.10",
+       "slug": null,
+       "name": "Inverses of Exponential Functions",
+       "notes": {
+        "id": "18572475",
+        "title": "Inverses of Exponential Functions Guided Notes | AP® Precalculus 2.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverses-of-Exponential-Functions-Guided-Notes-AP-Precalculus-210-Euclidia-18572475",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573465",
+        "title": "Inverses of Exponential Functions Worksheet | AP® Precalculus 2.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverses-of-Exponential-Functions-Worksheet-AP-Precalculus-210-Euclidia-18573465",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574341",
+        "title": "Logs as Inverses Notes and Worksheet Bundle | AP® Precalculus 2.10 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Logs-as-Inverses-Notes-and-Worksheet-Bundle-AP-Precalculus-210-Euclidia-18574341",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.11",
+       "slug": null,
+       "name": "Logarithmic Functions",
+       "notes": {
+        "id": "18572517",
+        "title": "Logarithmic Functions Guided Notes | AP® Precalculus 2.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Functions-Guided-Notes-AP-Precalculus-211-Euclidia-18572517",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573523",
+        "title": "Logarithmic Functions Worksheet | AP® Precalculus 2.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Functions-Worksheet-AP-Precalculus-211-Euclidia-18573523",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574397",
+        "title": "Log Functions Notes and Worksheet Bundle | AP® Precalculus 2.11 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Log-Functions-Notes-and-Worksheet-Bundle-AP-Precalculus-211-Euclidia-18574397",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.12",
+       "slug": null,
+       "name": "Logarithmic Function Manipulation",
+       "notes": {
+        "id": "18572569",
+        "title": "Logarithmic Function Manipulation Guided Notes | AP® Precalculus 2.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Function-Manipulation-Guided-Notes-AP-Precalculus-212-Euclidia-18572569",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573588",
+        "title": "Logarithmic Function Manipulation Worksheet | AP® Precalculus 2.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Function-Manipulation-Worksheet-AP-Precalculus-212-Euclidia-18573588",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574449",
+        "title": "Log Properties Notes and Worksheet Bundle | AP® Precalculus 2.12 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Log-Properties-Notes-and-Worksheet-Bundle-AP-Precalculus-212-Euclidia-18574449",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.13",
+       "slug": null,
+       "name": "Exp/Log Equations",
+       "notes": {
+        "id": "18572616",
+        "title": "Exp/Log Equations Guided Notes | AP® Precalculus 2.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/ExpLog-Equations-Guided-Notes-AP-Precalculus-213-Euclidia-18572616",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573625",
+        "title": "Exp/Log Equations Worksheet | AP® Precalculus 2.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/ExpLog-Equations-Worksheet-AP-Precalculus-213-Euclidia-18573625",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574506",
+        "title": "Exp/Log Equations Notes and Worksheet Bundle | AP® Precalculus 2.13 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/ExpLog-Equations-Notes-and-Worksheet-Bundle-AP-Precalculus-213-Euclidia-18574506",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.14",
+       "slug": null,
+       "name": "Logarithmic Models",
+       "notes": {
+        "id": "18572671",
+        "title": "Logarithmic Models Guided Notes | AP® Precalculus 2.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Models-Guided-Notes-AP-Precalculus-214-Euclidia-18572671",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573689",
+        "title": "Logarithmic Models Worksheet | AP® Precalculus 2.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Models-Worksheet-AP-Precalculus-214-Euclidia-18573689",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574554",
+        "title": "Logarithmic Models Notes and Worksheet Bundle | AP® Precalculus 2.14 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Logarithmic-Models-Notes-and-Worksheet-Bundle-AP-Precalculus-214-Euclidia-18574554",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "2.15",
+       "slug": null,
+       "name": "Semi-log Plots",
+       "notes": {
+        "id": "18572720",
+        "title": "Semi-log Plots Guided Notes | AP® Precalculus 2.15 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Semi-log-Plots-Guided-Notes-AP-Precalculus-215-Euclidia-18572720",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18573741",
+        "title": "Semi-log Plots Worksheet | AP® Precalculus 2.15 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Semi-log-Plots-Worksheet-AP-Precalculus-215-Euclidia-18573741",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18574603",
+        "title": "Semi-log Plots Notes and Worksheet Bundle | AP® Precalculus 2.15 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Semi-log-Plots-Notes-and-Worksheet-Bundle-AP-Precalculus-215-Euclidia-18574603",
+        "kind": "pair"
+       }
+      }
+     ],
+     "bundle": null,
+     "test": null
     }
    ],
    "extras": [],
