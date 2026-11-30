@@ -17081,7 +17081,14 @@
         "url": "https://www.teacherspayteachers.com/Product/Rational-Functions-and-Holes-Worksheet-AP-Precalculus-110-Euclidia-18570564",
         "kind": "worksheet"
        },
-       "pair": null
+       "pair": {
+        "id": "18571371",
+        "title": "Holes in Graphs Notes and Worksheet Bundle | AP® Precalculus 1.10 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Holes-in-Graphs-Notes-and-Worksheet-Bundle-AP-Precalculus-110-Euclidia-18571371",
+        "kind": "pair"
+       }
       },
       {
        "num": "1.11",
@@ -17103,7 +17110,14 @@
         "url": "https://www.teacherspayteachers.com/Product/Equivalent-Forms-Worksheet-AP-Precalculus-111-Euclidia-18570601",
         "kind": "worksheet"
        },
-       "pair": null
+       "pair": {
+        "id": "18571422",
+        "title": "Equivalent Forms Notes and Worksheet Bundle | AP® Precalculus 1.11 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Equivalent-Forms-Notes-and-Worksheet-Bundle-AP-Precalculus-111-Euclidia-18571422",
+        "kind": "pair"
+       }
       },
       {
        "num": "1.12",
@@ -17125,7 +17139,14 @@
         "url": "https://www.teacherspayteachers.com/Product/Transformations-of-Functions-Worksheet-AP-Precalculus-112-Euclidia-18570649",
         "kind": "worksheet"
        },
-       "pair": null
+       "pair": {
+        "id": "18571478",
+        "title": "Transformations Notes and Worksheet Bundle | AP® Precalculus 1.12 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Transformations-Notes-and-Worksheet-Bundle-AP-Precalculus-112-Euclidia-18571478",
+        "kind": "pair"
+       }
       },
       {
        "num": "1.13",
@@ -17147,7 +17168,14 @@
         "url": "https://www.teacherspayteachers.com/Product/Model-Selection-Worksheet-AP-Precalculus-113-Euclidia-18570710",
         "kind": "worksheet"
        },
-       "pair": null
+       "pair": {
+        "id": "18571523",
+        "title": "Model Selection Notes and Worksheet Bundle | AP® Precalculus 1.13 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Selection-Notes-and-Worksheet-Bundle-AP-Precalculus-113-Euclidia-18571523",
+        "kind": "pair"
+       }
       },
       {
        "num": "1.14",
@@ -17169,11 +17197,25 @@
         "url": "https://www.teacherspayteachers.com/Product/Model-Construction-Worksheet-AP-Precalculus-114-Euclidia-18570747",
         "kind": "worksheet"
        },
-       "pair": null
+       "pair": {
+        "id": "18571574",
+        "title": "Model Construction Notes and Worksheet Bundle | AP® Precalculus 1.14 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Model-Construction-Notes-and-Worksheet-Bundle-AP-Precalculus-114-Euclidia-18571574",
+        "kind": "pair"
+       }
       }
      ],
      "bundle": null,
-     "test": null
+     "test": {
+      "id": "18571732",
+      "title": "AP® Precalculus Unit 1 Review and Test | Polynomial and Rational | Euclidia",
+      "price": 3.0,
+      "list_price": 3.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-1-Review-and-Test-Polynomial-and-Rational-Euclidia-18571732",
+      "kind": "unit_test"
+     }
     }
    ],
    "extras": [],
