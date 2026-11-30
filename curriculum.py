@@ -53,6 +53,21 @@ def esc(text):
     return html.escape(str(text), quote=True)
 
 
+def plural(n, word):
+    return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+def tests_claimed(course):
+    """A course still being posted (AP Precalculus) claims unit tests only once every unit shown has its test."""
+    return not course.get("in_progress") or all(u.get("test") for u in course["units"])
+
+
+def fine_print(course):
+    """Small print at the foot of a course's pages (the College Board notice on AP pages)."""
+    d = course.get("disclaimer")
+    return f'<p class="cur-fine">{esc(d)}</p>' if d else ""
+
+
 def tpt_link(item, place):
     """TPT URL with tracking tags so TPT's traffic report shows website clicks."""
     q = urlencode({"utm_source": "euclidiamath", "utm_medium": "website", "utm_campaign": place})
@@ -134,6 +149,8 @@ def unit_href(course, u):
 
 
 def is_topic_group(course):
+    if course["key"] == "ap_precalc":  # numbered units, also before its tests are live
+        return False
     return course.get("full_year") is None and not any(u.get("test") for u in course["units"])
 
 
@@ -144,11 +161,13 @@ def course_page(course):
     guide = next((x for x in course["extras"] if x["kind"] == "guide"), None)
     topics = is_topic_group(course)
     if topics:
-        lead = (f"{n} lessons in {nu} groups. Each lesson has two parts: Guided Notes with Teacher Notes, "
+        lead = (f"{plural(n, 'lesson')} in {plural(nu, 'group')}. Each lesson has two parts: Guided Notes with Teacher Notes, "
                 f"and a Worksheet with a worked answer key.")
     else:
-        lead = (f"{n} lessons in {nu} units. Each lesson has two parts: Guided Notes with Teacher Notes, "
-                f"and a Worksheet with a worked answer key. Every unit ends with a review and a unit test.")
+        lead = (f"{plural(n, 'lesson')} in {plural(nu, 'unit')}. Each lesson has two parts: Guided Notes with Teacher Notes, "
+                f"and a Worksheet with a worked answer key.")
+        if tests_claimed(course):
+            lead += " Every unit ends with a review and a unit test."
         if any(u.get("ref") for u in course["units"]):
             lead += " Units 2 to 11 are the same units as in 7th and 8th grade, so their links open those pages."
     desc = f"{course['name']}: {lead}"
@@ -156,7 +175,7 @@ def course_page(course):
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"Unit {u['num']}: {u['name']}",
                                "url": SITE + unit_href(course, u)} for i, u in enumerate(course["units"])]}
     title = (f"{course['name']} Lessons: Guided Notes and Worksheets" if topics
-             else f"{course['name']} Curriculum: {n} Lessons, Unit Tests")
+             else f"{course['name']} Curriculum: {n} Lessons" + (", Unit Tests" if tests_claimed(course) else ""))
     out = [head(title, desc, course_path(course), ld)]
     out.append(f'<p class="cur-eyebrow"><a href="/shop.html">All courses</a> / {esc(course["name"])}</p>')
     out.append(f'<h1 class="cur-title">{esc(course["name"])}</h1>')
@@ -175,7 +194,7 @@ def course_page(course):
     for u in course["units"]:
         ub = u.get("bundle")
         label = "" if topics else f"Unit {u['num']}"
-        meta = f"{unit_lessons(u)} lessons"
+        meta = plural(unit_lessons(u), "lesson")
         if u.get("ref"):
             meta += f" · {u['ref']['course_name']} Unit {u['ref']['unit']}"
         elif u.get("note"):
@@ -189,6 +208,7 @@ def course_page(course):
     if extras:
         out.append(f'<h2 class="cur-h2">More for {esc(course["name"])}</h2>')
         out.append(extras_list(extras, "course-" + course["slug"]))
+    out.append(fine_print(course))
     out.append(FOOT)
     return "".join(out)
 
@@ -211,8 +231,9 @@ def extras_list(items, place):
 def unit_page(course, unit, prev_u, next_u):
     place = f"{course['slug']}-unit-{unit['num']}"
     n = len(unit["lessons"])
-    desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {n} lessons, each with Guided Notes and a "
-            f"Worksheet with answer key, plus a unit review and test.")
+    has_test = not course.get("in_progress") or unit.get("test")
+    desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with Guided Notes and a "
+            f"Worksheet with answer key" + (", plus a unit review and test." if has_test else "."))
     items = []
     for l in unit["lessons"]:
         for x in (l["notes"], l["worksheet"], l["pair"]):
@@ -231,7 +252,7 @@ def unit_page(course, unit, prev_u, next_u):
     choice = "Buy one part, or both parts together." if topics or not unit.get("bundle") else \
         "Buy one part, both parts together, or the whole unit."
     note = f" A {unit['note']}." if unit.get("note") else ""
-    out.append(f'<p class="cur-lead">{n} lessons.{esc(note)} Each lesson has Guided Notes with Teacher Notes and a Worksheet '
+    out.append(f'<p class="cur-lead">{plural(n, "lesson")}.{esc(note)} Each lesson has Guided Notes with Teacher Notes and a Worksheet '
                f'with a worked answer key. {choice}</p>')
     cards = []
     if unit.get("bundle"):
@@ -261,6 +282,7 @@ def unit_page(course, unit, prev_u, next_u):
         nav.append(f'<a href="{unit_href(course, next_u)}">{esc(next_u["name"])} &rarr;</a>')
     nav.append("</div>")
     out.append("".join(nav))
+    out.append(fine_print(course))
     out.append(FOOT)
     return "".join(out)
 
@@ -281,7 +303,8 @@ def write_shop_cards(cat, shop="shop.html"):
             n = lesson_count(c)
             fy = c.get("full_year")
             price = f"Full year {price_text(fy)} on TPT" if fy else "Single lessons and bundles"
-            what = (f"{n} lessons, {len(c['units'])} units" if not is_topic_group(c) else f"{n} lessons")
+            what = (f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}" if not is_topic_group(c)
+                    else plural(n, "lesson"))
             cards.append(f'<a class="cur-course" href="/{course_path(c)}"><span class="cur-course-grade">'
                          f'{esc(GRADE_LABEL.get(c["key"], "High school"))}</span><h3>{esc(c["name"])}</h3>'
                          f'<p>{esc(what)}</p><p>{esc(price)}</p><span class="cur-course-go">See every lesson &rarr;</span></a>')
