@@ -17659,6 +17659,449 @@
      ],
      "bundle": null,
      "test": null
+    },
+    {
+     "num": 3,
+     "name": "Trigonometric and Polar Functions",
+     "lessons": [
+      {
+       "num": "3.1",
+       "slug": null,
+       "name": "Periodic Phenomena",
+       "notes": {
+        "id": "18574861",
+        "title": "Periodic Phenomena Guided Notes | AP® Precalculus 3.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Periodic-Phenomena-Guided-Notes-AP-Precalculus-31-Euclidia-18574861",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575429",
+        "title": "Periodic Phenomena Worksheet | AP® Precalculus 3.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Periodic-Phenomena-Worksheet-AP-Precalculus-31-Euclidia-18575429",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576138",
+        "title": "Periodic Phenomena Notes and Worksheet Bundle | AP® Precalculus 3.1 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Periodic-Phenomena-Notes-and-Worksheet-Bundle-AP-Precalculus-31-Euclidia-18576138",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.2",
+       "slug": null,
+       "name": "Sine, Cosine, and Tangent",
+       "notes": {
+        "id": "18574914",
+        "title": "Sine, Cosine, and Tangent Guided Notes | AP® Precalculus 3.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-Cosine-and-Tangent-Guided-Notes-AP-Precalculus-32-Euclidia-18574914",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575470",
+        "title": "Sine, Cosine, and Tangent Worksheet | AP® Precalculus 3.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-Cosine-and-Tangent-Worksheet-AP-Precalculus-32-Euclidia-18575470",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576179",
+        "title": "Sine, Cosine, and Tangent Notes and Worksheet | AP® Precalculus 3.2 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-Cosine-and-Tangent-Notes-and-Worksheet-AP-Precalculus-32-Euclidia-18576179",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.3",
+       "slug": null,
+       "name": "Sine and Cosine Function Values",
+       "notes": {
+        "id": "18574948",
+        "title": "Sine and Cosine Function Values Guided Notes | AP® Precalculus 3.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Function-Values-Guided-Notes-AP-Precalculus-33-Euclidia-18574948",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575521",
+        "title": "Sine and Cosine Function Values Worksheet | AP® Precalculus 3.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Function-Values-Worksheet-AP-Precalculus-33-Euclidia-18575521",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576231",
+        "title": "Sine and Cosine Values Notes + Worksheet Bundle | AP® Precalculus 3.3 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Values-Notes-Worksheet-Bundle-AP-Precalculus-33-Euclidia-18576231",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.4",
+       "slug": null,
+       "name": "Sine and Cosine Function Graphs",
+       "notes": {
+        "id": "18574989",
+        "title": "Sine and Cosine Function Graphs Guided Notes | AP® Precalculus 3.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Function-Graphs-Guided-Notes-AP-Precalculus-34-Euclidia-18574989",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575577",
+        "title": "Sine and Cosine Function Graphs Worksheet | AP® Precalculus 3.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Function-Graphs-Worksheet-AP-Precalculus-34-Euclidia-18575577",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576275",
+        "title": "Sine and Cosine Graphs Notes + Worksheet Bundle | AP® Precalculus 3.4 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sine-and-Cosine-Graphs-Notes-Worksheet-Bundle-AP-Precalculus-34-Euclidia-18576275",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.5",
+       "slug": null,
+       "name": "Sinusoidal Functions",
+       "notes": {
+        "id": "18575020",
+        "title": "Sinusoidal Functions Guided Notes | AP® Precalculus 3.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Functions-Guided-Notes-AP-Precalculus-35-Euclidia-18575020",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575619",
+        "title": "Sinusoidal Functions Worksheet | AP® Precalculus 3.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Functions-Worksheet-AP-Precalculus-35-Euclidia-18575619",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576338",
+        "title": "Sinusoidal Functions Notes and Worksheet Bundle | AP® Precalculus 3.5 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Functions-Notes-and-Worksheet-Bundle-AP-Precalculus-35-Euclidia-18576338",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.6",
+       "slug": null,
+       "name": "Sinusoidal Transformations",
+       "notes": {
+        "id": "18575044",
+        "title": "Sinusoidal Transformations Guided Notes | AP® Precalculus 3.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Transformations-Guided-Notes-AP-Precalculus-36-Euclidia-18575044",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575642",
+        "title": "Sinusoidal Transformations Worksheet | AP® Precalculus 3.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Transformations-Worksheet-AP-Precalculus-36-Euclidia-18575642",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576393",
+        "title": "Sinusoidal Transformations Notes and Worksheet | AP® Precalculus 3.6 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Transformations-Notes-and-Worksheet-AP-Precalculus-36-Euclidia-18576393",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.7",
+       "slug": null,
+       "name": "Modeling with Sinusoidal Functions",
+       "notes": {
+        "id": "18575079",
+        "title": "Modeling with Sinusoidal Functions Guided Notes | AP® Precalculus 3.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Modeling-with-Sinusoidal-Functions-Guided-Notes-AP-Precalculus-37-Euclidia-18575079",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575674",
+        "title": "Modeling with Sinusoidal Functions Worksheet | AP® Precalculus 3.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Modeling-with-Sinusoidal-Functions-Worksheet-AP-Precalculus-37-Euclidia-18575674",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576443",
+        "title": "Sinusoidal Models Notes and Worksheet Bundle | AP® Precalculus 3.7 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Sinusoidal-Models-Notes-and-Worksheet-Bundle-AP-Precalculus-37-Euclidia-18576443",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.8",
+       "slug": null,
+       "name": "The Tangent Function",
+       "notes": {
+        "id": "18575124",
+        "title": "The Tangent Function Guided Notes | AP® Precalculus 3.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/The-Tangent-Function-Guided-Notes-AP-Precalculus-38-Euclidia-18575124",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575706",
+        "title": "The Tangent Function Worksheet | AP® Precalculus 3.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/The-Tangent-Function-Worksheet-AP-Precalculus-38-Euclidia-18575706",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576492",
+        "title": "The Tangent Function Notes and Worksheet Bundle | AP® Precalculus 3.8 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/The-Tangent-Function-Notes-and-Worksheet-Bundle-AP-Precalculus-38-Euclidia-18576492",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.9",
+       "slug": null,
+       "name": "Inverse Trigonometric Functions",
+       "notes": {
+        "id": "18575158",
+        "title": "Inverse Trigonometric Functions Guided Notes | AP® Precalculus 3.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Trigonometric-Functions-Guided-Notes-AP-Precalculus-39-Euclidia-18575158",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575740",
+        "title": "Inverse Trigonometric Functions Worksheet | AP® Precalculus 3.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Trigonometric-Functions-Worksheet-AP-Precalculus-39-Euclidia-18575740",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576544",
+        "title": "Inverse Trigonometry Notes and Worksheet Bundle | AP® Precalculus 3.9 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Inverse-Trigonometry-Notes-and-Worksheet-Bundle-AP-Precalculus-39-Euclidia-18576544",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.10",
+       "slug": null,
+       "name": "Trigonometric Equations",
+       "notes": {
+        "id": "18575195",
+        "title": "Trigonometric Equations Guided Notes | AP® Precalculus 3.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Equations-Guided-Notes-AP-Precalculus-310-Euclidia-18575195",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575770",
+        "title": "Trigonometric Equations Worksheet | AP® Precalculus 3.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Equations-Worksheet-AP-Precalculus-310-Euclidia-18575770",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576593",
+        "title": "Trigonometric Equations Notes and Worksheet | AP® Precalculus 3.10 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Equations-Notes-and-Worksheet-AP-Precalculus-310-Euclidia-18576593",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.11",
+       "slug": null,
+       "name": "Secant, Cosecant, and Cotangent",
+       "notes": {
+        "id": "18575240",
+        "title": "Secant, Cosecant, and Cotangent Guided Notes | AP® Precalculus 3.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Secant-Cosecant-and-Cotangent-Guided-Notes-AP-Precalculus-311-Euclidia-18575240",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575806",
+        "title": "Secant, Cosecant, and Cotangent Worksheet | AP® Precalculus 3.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Secant-Cosecant-and-Cotangent-Worksheet-AP-Precalculus-311-Euclidia-18575806",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576642",
+        "title": "Secant, Cosecant, Cotangent Notes + Worksheet | AP® Precalculus 3.11 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Secant-Cosecant-Cotangent-Notes-Worksheet-AP-Precalculus-311-Euclidia-18576642",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.12",
+       "slug": null,
+       "name": "Trigonometric Identities",
+       "notes": {
+        "id": "18575289",
+        "title": "Trigonometric Identities Guided Notes | AP® Precalculus 3.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Identities-Guided-Notes-AP-Precalculus-312-Euclidia-18575289",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575840",
+        "title": "Trigonometric Identities Worksheet | AP® Precalculus 3.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Identities-Worksheet-AP-Precalculus-312-Euclidia-18575840",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576689",
+        "title": "Trigonometric Identities Notes and Worksheet | AP® Precalculus 3.12 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Trigonometric-Identities-Notes-and-Worksheet-AP-Precalculus-312-Euclidia-18576689",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.13",
+       "slug": null,
+       "name": "Polar Coordinates",
+       "notes": {
+        "id": "18575332",
+        "title": "Polar Coordinates Guided Notes | AP® Precalculus 3.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Coordinates-Guided-Notes-AP-Precalculus-313-Euclidia-18575332",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575892",
+        "title": "Polar Coordinates Worksheet | AP® Precalculus 3.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Coordinates-Worksheet-AP-Precalculus-313-Euclidia-18575892",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576733",
+        "title": "Polar Coordinates Notes and Worksheet Bundle | AP® Precalculus 3.13 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Coordinates-Notes-and-Worksheet-Bundle-AP-Precalculus-313-Euclidia-18576733",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.14",
+       "slug": null,
+       "name": "Polar Function Graphs",
+       "notes": {
+        "id": "18575368",
+        "title": "Polar Function Graphs Guided Notes | AP® Precalculus 3.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Function-Graphs-Guided-Notes-AP-Precalculus-314-Euclidia-18575368",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575925",
+        "title": "Polar Function Graphs Worksheet | AP® Precalculus 3.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Function-Graphs-Worksheet-AP-Precalculus-314-Euclidia-18575925",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576784",
+        "title": "Polar Function Graphs Notes + Worksheet Bundle | AP® Precalculus 3.14 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Function-Graphs-Notes-Worksheet-Bundle-AP-Precalculus-314-Euclidia-18576784",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "3.15",
+       "slug": null,
+       "name": "Polar Function Rates of Change",
+       "notes": {
+        "id": "18575395",
+        "title": "Polar Function Rates of Change Guided Notes | AP® Precalculus 3.15 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Function-Rates-of-Change-Guided-Notes-AP-Precalculus-315-Euclidia-18575395",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18575964",
+        "title": "Polar Function Rates of Change Worksheet | AP® Precalculus 3.15 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Function-Rates-of-Change-Worksheet-AP-Precalculus-315-Euclidia-18575964",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18576826",
+        "title": "Polar Rates Notes and Worksheet Bundle | AP® Precalculus 3.15 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Polar-Rates-Notes-and-Worksheet-Bundle-AP-Precalculus-315-Euclidia-18576826",
+        "kind": "pair"
+       }
+      }
+     ],
+     "bundle": null,
+     "test": null
     }
    ],
    "extras": [],
