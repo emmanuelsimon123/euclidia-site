@@ -17658,7 +17658,14 @@
       }
      ],
      "bundle": null,
-     "test": null
+     "test": {
+      "id": "18577096",
+      "title": "AP® Precalculus Unit 2 Review and Test | Exponential and Logarithmic | Euclidia",
+      "price": 3.0,
+      "list_price": 3.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-2-Review-and-Test-Exponential-and-Logarithmic-Euclidia-18577096",
+      "kind": "unit_test"
+     }
     },
     {
      "num": 3,
@@ -18101,7 +18108,14 @@
       }
      ],
      "bundle": null,
-     "test": null
+     "test": {
+      "id": "18577128",
+      "title": "AP® Precalculus Unit 3 Review and Test | Trigonometric and Polar | Euclidia",
+      "price": 3.0,
+      "list_price": 3.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-3-Review-and-Test-Trigonometric-and-Polar-Euclidia-18577128",
+      "kind": "unit_test"
+     }
     }
    ],
    "extras": [],
