@@ -17207,7 +17207,14 @@
        }
       }
      ],
-     "bundle": null,
+     "bundle": {
+      "id": "18579758",
+      "title": "AP® Precalculus Unit 1 Bundle | Polynomial and Rational | Euclidia",
+      "price": 19.0,
+      "list_price": 19.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-1-Bundle-Polynomial-and-Rational-Euclidia-18579758",
+      "kind": "bundle"
+     },
      "test": {
       "id": "18571732",
       "title": "AP® Precalculus Unit 1 Review and Test | Polynomial and Rational | Euclidia",
@@ -17657,7 +17664,14 @@
        }
       }
      ],
-     "bundle": null,
+     "bundle": {
+      "id": "18579862",
+      "title": "AP® Precalculus Unit 2 Bundle | Exponential and Logarithmic | Euclidia",
+      "price": 20.25,
+      "list_price": 20.25,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-2-Bundle-Exponential-and-Logarithmic-Euclidia-18579862",
+      "kind": "bundle"
+     },
      "test": {
       "id": "18577096",
       "title": "AP® Precalculus Unit 2 Review and Test | Exponential and Logarithmic | Euclidia",
@@ -18107,7 +18121,14 @@
        }
       }
      ],
-     "bundle": null,
+     "bundle": {
+      "id": "18579927",
+      "title": "AP® Precalculus Unit 3 Bundle | Trigonometric and Polar | Euclidia",
+      "price": 20.25,
+      "list_price": 20.25,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-3-Bundle-Trigonometric-and-Polar-Euclidia-18579927",
+      "kind": "bundle"
+     },
      "test": {
       "id": "18577128",
       "title": "AP® Precalculus Unit 3 Review and Test | Trigonometric and Polar | Euclidia",
@@ -18528,7 +18549,14 @@
        }
       }
      ],
-     "bundle": null,
+     "bundle": {
+      "id": "18580027",
+      "title": "AP® Precalculus Unit 4 Bundle | Vectors and Matrices | Euclidia",
+      "price": 19.0,
+      "list_price": 19.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-4-Bundle-Vectors-and-Matrices-Euclidia-18580027",
+      "kind": "bundle"
+     },
      "test": {
       "id": "18579155",
       "title": "AP® Precalculus Unit 4 Review and Test | Vectors and Matrices | Euclidia",
@@ -18539,10 +18567,26 @@
      }
     }
    ],
-   "extras": [],
-   "full_year": null,
+   "extras": [
+    {
+     "id": "18580066",
+     "title": "FREE AP® Precalculus Pacing Guide | Euclidia",
+     "price": 0.0,
+     "list_price": 0.0,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-AP-Precalculus-Pacing-Guide-Euclidia-18580066",
+     "kind": "guide"
+    }
+   ],
+   "full_year": {
+    "id": "18579613",
+    "title": "AP® Precalculus Full Year Curriculum | 58 Lessons and Tests | Euclidia",
+    "price": 59.0,
+    "list_price": 59.0,
+    "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Full-Year-Curriculum-58-Lessons-and-Tests-Euclidia-18579613",
+    "kind": "full_year"
+   },
    "disclaimer": "AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this product.",
-   "in_progress": true
+   "in_progress": false
   },
   {
    "key": "hs_topics",
