@@ -18116,6 +18116,427 @@
       "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-3-Review-and-Test-Trigonometric-and-Polar-Euclidia-18577128",
       "kind": "unit_test"
      }
+    },
+    {
+     "num": 4,
+     "name": "Functions Involving Parameters, Vectors, and Matrices",
+     "lessons": [
+      {
+       "num": "4.1",
+       "slug": null,
+       "name": "Parametric Functions",
+       "notes": {
+        "id": "18577197",
+        "title": "Parametric Functions Guided Notes | AP® Precalculus 4.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Functions-Guided-Notes-AP-Precalculus-41-Euclidia-18577197",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18577909",
+        "title": "Parametric Functions Worksheet | AP® Precalculus 4.1 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Functions-Worksheet-AP-Precalculus-41-Euclidia-18577909",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578574",
+        "title": "Parametric Functions Notes and Worksheet Bundle | AP® Precalculus 4.1 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Functions-Notes-and-Worksheet-Bundle-AP-Precalculus-41-Euclidia-18578574",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.2",
+       "slug": null,
+       "name": "Parametric Functions and Motion",
+       "notes": {
+        "id": "18577237",
+        "title": "Parametric Functions and Motion Guided Notes | AP® Precalculus 4.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Functions-and-Motion-Guided-Notes-AP-Precalculus-42-Euclidia-18577237",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18577958",
+        "title": "Parametric Functions and Motion Worksheet | AP® Precalculus 4.2 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Functions-and-Motion-Worksheet-AP-Precalculus-42-Euclidia-18577958",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578624",
+        "title": "Parametric Motion Notes and Worksheet Bundle | AP® Precalculus 4.2 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Motion-Notes-and-Worksheet-Bundle-AP-Precalculus-42-Euclidia-18578624",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.3",
+       "slug": null,
+       "name": "Parametric Rates of Change",
+       "notes": {
+        "id": "18577288",
+        "title": "Parametric Rates of Change Guided Notes | AP® Precalculus 4.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Rates-of-Change-Guided-Notes-AP-Precalculus-43-Euclidia-18577288",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578007",
+        "title": "Parametric Rates of Change Worksheet | AP® Precalculus 4.3 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Rates-of-Change-Worksheet-AP-Precalculus-43-Euclidia-18578007",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578672",
+        "title": "Parametric Rates of Change Notes and Worksheet | AP® Precalculus 4.3 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Rates-of-Change-Notes-and-Worksheet-AP-Precalculus-43-Euclidia-18578672",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.4",
+       "slug": null,
+       "name": "Parametric Circles and Lines",
+       "notes": {
+        "id": "18577342",
+        "title": "Parametric Circles and Lines Guided Notes | AP® Precalculus 4.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Circles-and-Lines-Guided-Notes-AP-Precalculus-44-Euclidia-18577342",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578063",
+        "title": "Parametric Circles and Lines Worksheet | AP® Precalculus 4.4 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Circles-and-Lines-Worksheet-AP-Precalculus-44-Euclidia-18578063",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578724",
+        "title": "Parametric Circles and Lines Notes + Worksheet | AP® Precalculus 4.4 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Parametric-Circles-and-Lines-Notes-Worksheet-AP-Precalculus-44-Euclidia-18578724",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.5",
+       "slug": null,
+       "name": "Implicitly Defined Functions",
+       "notes": {
+        "id": "18577391",
+        "title": "Implicitly Defined Functions Guided Notes | AP® Precalculus 4.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Implicitly-Defined-Functions-Guided-Notes-AP-Precalculus-45-Euclidia-18577391",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578110",
+        "title": "Implicitly Defined Functions Worksheet | AP® Precalculus 4.5 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Implicitly-Defined-Functions-Worksheet-AP-Precalculus-45-Euclidia-18578110",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578772",
+        "title": "Implicitly Defined Functions Notes + Worksheet | AP® Precalculus 4.5 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Implicitly-Defined-Functions-Notes-Worksheet-AP-Precalculus-45-Euclidia-18578772",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.6",
+       "slug": null,
+       "name": "Conic Sections",
+       "notes": {
+        "id": "18577445",
+        "title": "Conic Sections Guided Notes | AP® Precalculus 4.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Conic-Sections-Guided-Notes-AP-Precalculus-46-Euclidia-18577445",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578139",
+        "title": "Conic Sections Worksheet | AP® Precalculus 4.6 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Conic-Sections-Worksheet-AP-Precalculus-46-Euclidia-18578139",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578806",
+        "title": "Conic Sections Notes and Worksheet Bundle | AP® Precalculus 4.6 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Conic-Sections-Notes-and-Worksheet-Bundle-AP-Precalculus-46-Euclidia-18578806",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.7",
+       "slug": null,
+       "name": "Parametrizing Implicit Functions",
+       "notes": {
+        "id": "18577501",
+        "title": "Parametrizing Implicit Functions Guided Notes | AP® Precalculus 4.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametrizing-Implicit-Functions-Guided-Notes-AP-Precalculus-47-Euclidia-18577501",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578180",
+        "title": "Parametrizing Implicit Functions Worksheet | AP® Precalculus 4.7 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Parametrizing-Implicit-Functions-Worksheet-AP-Precalculus-47-Euclidia-18578180",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578832",
+        "title": "Parametrizing Curves Notes and Worksheet Bundle | AP® Precalculus 4.7 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Parametrizing-Curves-Notes-and-Worksheet-Bundle-AP-Precalculus-47-Euclidia-18578832",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.8",
+       "slug": null,
+       "name": "Vectors",
+       "notes": {
+        "id": "18577551",
+        "title": "Vectors Guided Notes | AP® Precalculus 4.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vectors-Guided-Notes-AP-Precalculus-48-Euclidia-18577551",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578233",
+        "title": "Vectors Worksheet | AP® Precalculus 4.8 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vectors-Worksheet-AP-Precalculus-48-Euclidia-18578233",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578863",
+        "title": "Vectors Notes and Worksheet Bundle | AP® Precalculus 4.8 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Vectors-Notes-and-Worksheet-Bundle-AP-Precalculus-48-Euclidia-18578863",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.9",
+       "slug": null,
+       "name": "Vector-Valued Functions",
+       "notes": {
+        "id": "18577612",
+        "title": "Vector-Valued Functions Guided Notes | AP® Precalculus 4.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vector-Valued-Functions-Guided-Notes-AP-Precalculus-49-Euclidia-18577612",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578282",
+        "title": "Vector-Valued Functions Worksheet | AP® Precalculus 4.9 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Vector-Valued-Functions-Worksheet-AP-Precalculus-49-Euclidia-18578282",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578906",
+        "title": "Vector-Valued Functions Notes and Worksheet | AP® Precalculus 4.9 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Vector-Valued-Functions-Notes-and-Worksheet-AP-Precalculus-49-Euclidia-18578906",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.10",
+       "slug": null,
+       "name": "Matrices",
+       "notes": {
+        "id": "18577668",
+        "title": "Matrices Guided Notes | AP® Precalculus 4.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Guided-Notes-AP-Precalculus-410-Euclidia-18577668",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578319",
+        "title": "Matrices Worksheet | AP® Precalculus 4.10 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Worksheet-AP-Precalculus-410-Euclidia-18578319",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578946",
+        "title": "Matrices Notes and Worksheet Bundle | AP® Precalculus 4.10 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Notes-and-Worksheet-Bundle-AP-Precalculus-410-Euclidia-18578946",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.11",
+       "slug": null,
+       "name": "Matrix Inverses and Determinants",
+       "notes": {
+        "id": "18577709",
+        "title": "Matrix Inverses and Determinants Guided Notes | AP® Precalculus 4.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrix-Inverses-and-Determinants-Guided-Notes-AP-Precalculus-411-Euclidia-18577709",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578355",
+        "title": "Matrix Inverses and Determinants Worksheet | AP® Precalculus 4.11 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrix-Inverses-and-Determinants-Worksheet-AP-Precalculus-411-Euclidia-18578355",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18578982",
+        "title": "Matrix Inverses Notes and Worksheet Bundle | AP® Precalculus 4.11 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Matrix-Inverses-Notes-and-Worksheet-Bundle-AP-Precalculus-411-Euclidia-18578982",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.12",
+       "slug": null,
+       "name": "Linear Transformations",
+       "notes": {
+        "id": "18577755",
+        "title": "Linear Transformations Guided Notes | AP® Precalculus 4.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Transformations-Guided-Notes-AP-Precalculus-412-Euclidia-18577755",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578395",
+        "title": "Linear Transformations Worksheet | AP® Precalculus 4.12 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Transformations-Worksheet-AP-Precalculus-412-Euclidia-18578395",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18579026",
+        "title": "Linear Transformations Notes and Worksheet | AP® Precalculus 4.12 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Linear-Transformations-Notes-and-Worksheet-AP-Precalculus-412-Euclidia-18579026",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.13",
+       "slug": null,
+       "name": "Matrices as Functions",
+       "notes": {
+        "id": "18577812",
+        "title": "Matrices as Functions Guided Notes | AP® Precalculus 4.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-as-Functions-Guided-Notes-AP-Precalculus-413-Euclidia-18577812",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578421",
+        "title": "Matrices as Functions Worksheet | AP® Precalculus 4.13 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-as-Functions-Worksheet-AP-Precalculus-413-Euclidia-18578421",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18579082",
+        "title": "Matrices as Functions Notes + Worksheet Bundle | AP® Precalculus 4.13 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-as-Functions-Notes-Worksheet-Bundle-AP-Precalculus-413-Euclidia-18579082",
+        "kind": "pair"
+       }
+      },
+      {
+       "num": "4.14",
+       "slug": null,
+       "name": "Matrices Modeling Contexts",
+       "notes": {
+        "id": "18577864",
+        "title": "Matrices Modeling Contexts Guided Notes | AP® Precalculus 4.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Modeling-Contexts-Guided-Notes-AP-Precalculus-414-Euclidia-18577864",
+        "kind": "notes"
+       },
+       "worksheet": {
+        "id": "18578447",
+        "title": "Matrices Modeling Contexts Worksheet | AP® Precalculus 4.14 | Euclidia",
+        "price": 2.5,
+        "list_price": 2.5,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Modeling-Contexts-Worksheet-AP-Precalculus-414-Euclidia-18578447",
+        "kind": "worksheet"
+       },
+       "pair": {
+        "id": "18579119",
+        "title": "Matrices Modeling Contexts Notes and Worksheet | AP® Precalculus 4.14 | Euclidia",
+        "price": 4.0,
+        "list_price": 4.0,
+        "url": "https://www.teacherspayteachers.com/Product/Matrices-Modeling-Contexts-Notes-and-Worksheet-AP-Precalculus-414-Euclidia-18579119",
+        "kind": "pair"
+       }
+      }
+     ],
+     "bundle": null,
+     "test": {
+      "id": "18579155",
+      "title": "AP® Precalculus Unit 4 Review and Test | Vectors and Matrices | Euclidia",
+      "price": 3.0,
+      "list_price": 3.0,
+      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-4-Review-and-Test-Vectors-and-Matrices-Euclidia-18579155",
+      "kind": "unit_test"
+     }
     }
    ],
    "extras": [],
