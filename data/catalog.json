@@ -2540,14 +2540,6 @@
      "kind": "guide"
     },
     {
-     "id": "18612176",
-     "title": "6th Grade Math Review Cheat Sheet | Pre-Algebra Unit 1 Reference Sheet",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-Review-Cheat-Sheet-Pre-Algebra-Unit-1-Reference-Sheet-18612176",
-     "kind": "other"
-    },
-    {
      "id": "18611501",
      "title": "Algebraic Expressions Cheat Sheet | 6th Grade Math Reference Sheet",
      "price": 1.5,
@@ -2564,11 +2556,19 @@
      "kind": "other"
     },
     {
-     "id": "18611450",
-     "title": "Fractions and Decimals Cheat Sheet | 6th Grade Math Reference Sheet",
-     "price": 1.5,
+     "id": "18612176",
+     "title": "FREE 6th Grade Math Review Cheat Sheet | Pre-Algebra Unit 1 Reference Sheet",
+     "price": 0.0,
      "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Fractions-and-Decimals-Cheat-Sheet-6th-Grade-Math-Reference-Sheet-18611450",
+     "url": "https://www.teacherspayteachers.com/Product/FREE-6th-Grade-Math-Review-Cheat-Sheet-Pre-Algebra-Unit-1-Reference-Sheet-18612176",
+     "kind": "other"
+    },
+    {
+     "id": "18611450",
+     "title": "FREE Fractions and Decimals Cheat Sheet | 6th Grade Math Reference Sheet",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Fractions-and-Decimals-Cheat-Sheet-6th-Grade-Math-Reference-Sheet-18611450",
      "kind": "other"
     },
     {
@@ -5324,10 +5324,10 @@
     },
     {
      "id": "18610701",
-     "title": "Integer Rules and Rational Numbers Cheat Sheet | 7th Grade Math Reference Sheet",
-     "price": 1.5,
+     "title": "FREE Integer Rules and Rational Numbers Cheat Sheet | 7th Grade Math Reference",
+     "price": 0.0,
      "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Integer-Rules-and-Rational-Numbers-Cheat-Sheet-7th-Grade-Math-Reference-Sheet-18610701",
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Integer-Rules-and-Rational-Numbers-Cheat-Sheet-7th-Grade-Math-Reference-18610701",
      "kind": "other"
     },
     {
@@ -8161,6 +8161,14 @@
      "kind": "other"
     },
     {
+     "id": "18610938",
+     "title": "FREE Real Numbers Cheat Sheet | 8th Grade Math Reference Sheet",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Real-Numbers-Cheat-Sheet-8th-Grade-Math-Reference-Sheet-18610938",
+     "kind": "other"
+    },
+    {
      "id": "18611011",
      "title": "Functions Cheat Sheet | 8th Grade Math Reference Sheet",
      "price": 1.5,
@@ -8182,14 +8190,6 @@
      "price": 1.5,
      "list_price": 1.5,
      "url": "https://www.teacherspayteachers.com/Product/Pythagorean-Theorem-Cheat-Sheet-8th-Grade-Math-Reference-Sheet-18611056",
-     "kind": "other"
-    },
-    {
-     "id": "18610938",
-     "title": "Real Numbers Cheat Sheet | 8th Grade Math Reference Sheet",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Real-Numbers-Cheat-Sheet-8th-Grade-Math-Reference-Sheet-18610938",
      "kind": "other"
     },
     {
@@ -11703,6 +11703,14 @@
      "kind": "other"
     },
     {
+     "id": "18610503",
+     "title": "FREE Solving Equations and Formulas Cheat Sheet | Algebra 1 Reference Sheet",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Solving-Equations-and-Formulas-Cheat-Sheet-Algebra-1-Reference-Sheet-18610503",
+     "kind": "other"
+    },
+    {
      "id": "18610597",
      "title": "Factoring Polynomials Cheat Sheet | Algebra 1 Reference Sheet",
      "price": 1.5,
@@ -11740,14 +11748,6 @@
      "price": 1.5,
      "list_price": 1.5,
      "url": "https://www.teacherspayteachers.com/Product/Sequences-and-Exponential-Functions-Cheat-Sheet-Algebra-1-Reference-Sheet-18610585",
-     "kind": "other"
-    },
-    {
-     "id": "18610503",
-     "title": "Solving Equations and Formulas Cheat Sheet | Algebra 1 Reference Sheet",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Solving-Equations-and-Formulas-Cheat-Sheet-Algebra-1-Reference-Sheet-18610503",
      "kind": "other"
     },
     {
@@ -14621,6 +14621,14 @@
      "kind": "other"
     },
     {
+     "id": "18610269",
+     "title": "FREE Tools of Geometry Cheat Sheet | Geometry Reference Sheet",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Tools-of-Geometry-Cheat-Sheet-Geometry-Reference-Sheet-18610269",
+     "kind": "other"
+    },
+    {
      "id": "18610398",
      "title": "Law of Sines and Cosines Cheat Sheet | Geometry Reference Sheet",
      "price": 1.5,
@@ -14674,14 +14682,6 @@
      "price": 1.5,
      "list_price": 1.5,
      "url": "https://www.teacherspayteachers.com/Product/Similar-Triangles-and-Dilations-Cheat-Sheet-Geometry-Reference-Sheet-18610359",
-     "kind": "other"
-    },
-    {
-     "id": "18610269",
-     "title": "Tools of Geometry Cheat Sheet | Geometry Reference Sheet",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Tools-of-Geometry-Cheat-Sheet-Geometry-Reference-Sheet-18610269",
      "kind": "other"
     },
     {
@@ -17414,6 +17414,14 @@
      "kind": "other"
     },
     {
+     "id": "18611873",
+     "title": "FREE Transformations of Functions Cheat Sheet | Algebra 2 Reference Sheet",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-Transformations-of-Functions-Cheat-Sheet-Algebra-2-Reference-Sheet-18611873",
+     "kind": "other"
+    },
+    {
      "id": "18611969",
      "title": "Inverse and Radical Functions Cheat Sheet | Algebra 2 Reference Sheet",
      "price": 1.5,
@@ -17459,14 +17467,6 @@
      "price": 1.5,
      "list_price": 1.5,
      "url": "https://www.teacherspayteachers.com/Product/Series-Binomial-Theorem-and-Identities-Cheat-Sheet-Algebra-2-Reference-Sheet-18612030",
-     "kind": "other"
-    },
-    {
-     "id": "18611873",
-     "title": "Transformations of Functions Cheat Sheet | Algebra 2 Reference Sheet",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/Transformations-of-Functions-Cheat-Sheet-Algebra-2-Reference-Sheet-18611873",
      "kind": "other"
     },
     {
@@ -19289,14 +19289,6 @@
      "kind": "bundle"
     },
     {
-     "id": "18611746",
-     "title": "AP® Precalculus Unit 1 Cheat Sheet | Polynomial and Rational Functions",
-     "price": 1.5,
-     "list_price": 1.5,
-     "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-1-Cheat-Sheet-Polynomial-and-Rational-Functions-18611746",
-     "kind": "other"
-    },
-    {
      "id": "18611769",
      "title": "AP® Precalculus Unit 2 Cheat Sheet | Exponential and Logarithmic Functions",
      "price": 1.5,
@@ -19318,6 +19310,14 @@
      "price": 1.5,
      "list_price": 1.5,
      "url": "https://www.teacherspayteachers.com/Product/AP-Precalculus-Unit-4-Cheat-Sheet-Parametric-Functions-Vectors-and-Matrices-18611824",
+     "kind": "other"
+    },
+    {
+     "id": "18611746",
+     "title": "FREE AP® Precalculus Unit 1 Cheat Sheet | Polynomial and Rational Functions",
+     "price": 0.0,
+     "list_price": 1.5,
+     "url": "https://www.teacherspayteachers.com/Product/FREE-AP-Precalculus-Unit-1-Cheat-Sheet-Polynomial-and-Rational-Functions-18611746",
      "kind": "other"
     }
    ],
