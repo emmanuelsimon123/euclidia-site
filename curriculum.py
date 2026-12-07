@@ -34,7 +34,7 @@ KIND_LABEL = {
     "bell_ringers": "Bell Ringers",
     "exam": "Exam",
     "winter": "Winter Break Packet",
-    "christmas": "Christmas Game",
+    "christmas": "Christmas Activity",  # (owner 2026-12-06: games, color by number, crafts, escape rooms)
     "other": "Resource",
 }
 
