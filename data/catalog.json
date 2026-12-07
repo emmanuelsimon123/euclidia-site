@@ -8185,14 +8185,6 @@
      "kind": "bundle"
     },
     {
-     "id": "18661719",
-     "title": "Gingerbread Math Craft Bundle | 3D House Review 6th 7th 8th Grade Algebra 1",
-     "price": 7.0,
-     "list_price": 7.0,
-     "url": "https://www.teacherspayteachers.com/Product/Gingerbread-Math-Craft-Bundle-3D-House-Review-6th-7th-8th-Grade-Algebra-1-18661719",
-     "kind": "bundle"
-    },
-    {
      "id": "18660863",
      "title": "Christmas Jeopardy 8th Grade Math Review Game | PowerPoint and Google Slides",
      "price": 3.5,
@@ -8230,6 +8222,14 @@
      "price": 3.5,
      "list_price": 3.5,
      "url": "https://www.teacherspayteachers.com/Product/Gingerbread-Math-Craft-8th-Grade-3D-Gingerbread-House-Christmas-Review-18661668",
+     "kind": "christmas"
+    },
+    {
+     "id": "18661719",
+     "title": "Gingerbread Math Craft Bundle | 3D House Review 6th 7th 8th Grade Algebra 1",
+     "price": 7.0,
+     "list_price": 7.0,
+     "url": "https://www.teacherspayteachers.com/Product/Gingerbread-Math-Craft-Bundle-3D-House-Review-6th-7th-8th-Grade-Algebra-1-18661719",
      "kind": "christmas"
     },
     {
