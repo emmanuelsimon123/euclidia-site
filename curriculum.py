@@ -339,9 +339,9 @@ def filter_rows(cat):
                     add(x, c["name"], u["num"])
         for x in c["extras"]:
             add(x, c["name"])
-    names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other"}
-    grades = ["High school"]
+    names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade"}
     for k, items in cat.get("more", {}).items():
+        grades = {"k2": ["K to 2nd grade"]}.get(k, ["High school"])  # the K to 2 elf kit (2026-12-07)
         for x in items:
             add(x, names.get(k, k))
     return rows
