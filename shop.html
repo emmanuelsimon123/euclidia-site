@@ -223,7 +223,7 @@ a.product-thumb-placeholder:hover { opacity:0.95; }
     <h2 class="cur-h2" id="finder">Find a lesson</h2>
     <div class="cur-finder" role="search">
       <input type="search" id="f-q" placeholder="Search a topic or standard, like slope or 7.EE" aria-label="Search lessons">
-      <select id="f-grade" aria-label="Grade"><option value="">All grades</option><option>6th grade</option><option>7th grade</option><option>8th grade</option><option>High school</option></select>
+      <select id="f-grade" aria-label="Grade"><option value="">All grades</option><option>1st grade</option><option>2nd grade</option><option>3rd grade</option><option>4th grade</option><option>5th grade</option><option>6th grade</option><option>7th grade</option><option>8th grade</option><option>High school</option></select>
       <select id="f-course" aria-label="Course"><option value="">All courses</option></select>
       <select id="f-kind" aria-label="Type"><option value="">All types</option></select>
     </div>
@@ -248,7 +248,7 @@ a.product-thumb-placeholder:hover { opacity:0.95; }
 (function () {
   var LABEL = {notes: 'Guided Notes', worksheet: 'Worksheet', pair: 'Notes + Worksheet', bundle: 'Bundle',
     unit_test: 'Unit Test', full_year: 'Full Year', guide: 'Pacing Guide', sub_plans: 'Sub Plans',
-    bell_ringers: 'Bell Ringers', exam: 'Exam', christmas: 'Christmas Activity', other: 'Resource'};
+    bell_ringers: 'Bell Ringers', exam: 'Exam', christmas: 'Christmas Activity', new_year: 'New Year Activity', other: 'Resource'};
   var rows = [], shown = 50;
   var q = document.getElementById('f-q'), fg = document.getElementById('f-grade'), fc = document.getElementById('f-course'), fk = document.getElementById('f-kind');
   var list = document.getElementById('f-results'), count = document.getElementById('f-count'), more = document.getElementById('f-more');

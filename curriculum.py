@@ -35,6 +35,7 @@ KIND_LABEL = {
     "exam": "Exam",
     "winter": "Winter Break Packet",
     "christmas": "Christmas Activity",  # (owner 2026-12-06: games, color by number, crafts, escape rooms)
+    "new_year": "New Year Activity",  # (2026-12-08: Welcome Back from Winter Break Math, New Years 2027)
     "other": "Resource",
 }
 
@@ -339,9 +340,14 @@ def filter_rows(cat):
                     add(x, c["name"], u["num"])
         for x in c["extras"]:
             add(x, c["name"])
-    names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade"}
+    names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
+             "grade1": "1st Grade", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
+             "grade5": "5th Grade", "elementary": "1st to 5th Grade"}
+    elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
+    elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     for k, items in cat.get("more", {}).items():
-        grades = {"k2": ["K to 2nd grade"]}.get(k, ["High school"])  # the K to 2 elf kit (2026-12-07)
+        # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08)
+        grades = {"k2": ["K to 2nd grade"], **elem}.get(k, ["High school"])
         for x in items:
             add(x, names.get(k, k))
     return rows
