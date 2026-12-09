@@ -342,12 +342,13 @@ def filter_rows(cat):
             add(x, c["name"])
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
              "grade1": "1st Grade", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
-             "grade5": "5th Grade", "elementary": "1st to 5th Grade"}
+             "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     for k, items in cat.get("more", {}).items():
-        # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08)
-        grades = {"k2": ["K to 2nd grade"], **elem}.get(k, ["High school"])
+        # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08); Kindergarten Math (2026-12-09)
+        grades = {"k2": ["Kindergarten", "1st grade", "2nd grade"], "kindergarten": ["Kindergarten"],
+                  **elem}.get(k, ["High school"])
         for x in items:
             add(x, names.get(k, k))
     return rows
