@@ -20152,14 +20152,6 @@
     "kind": "lesson"
    },
    {
-    "id": "18696998",
-    "title": "2D and 3D Shapes Assessment | Kindergarten Math K.G",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/2D-and-3D-Shapes-Assessment-Kindergarten-Math-KG-18696998",
-    "kind": "lesson"
-   },
-   {
     "id": "18696945",
     "title": "3D Shapes Worksheets: Cubes and Cones | Kindergarten Math K.G.A.2",
     "price": 2.75,
@@ -20173,14 +20165,6 @@
     "price": 2.75,
     "list_price": 2.75,
     "url": "https://www.teacherspayteachers.com/Product/Addition-Uno-Card-Game-Within-10-Kindergarten-Math-KOAA2-18697070",
-    "kind": "lesson"
-   },
-   {
-    "id": "18697097",
-    "title": "Addition Within 10 Unit Check | Kindergarten Math K.OA",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Addition-Within-10-Unit-Check-Kindergarten-Math-KOA-18697097",
     "kind": "lesson"
    },
    {
@@ -20248,22 +20232,6 @@
     "kind": "lesson"
    },
    {
-    "id": "18696890",
-    "title": "Comparing Numbers to 10 Unit Check | Kindergarten Math K.CC.C",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Comparing-Numbers-to-10-Unit-Check-Kindergarten-Math-KCCC-18696890",
-    "kind": "lesson"
-   },
-   {
-    "id": "18697349",
-    "title": "Compose and Decompose Teen Numbers Unit Check | Kindergarten Math K.NBT",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Compose-and-Decompose-Teen-Numbers-Unit-Check-Kindergarten-Math-KNBT-18697349",
-    "kind": "lesson"
-   },
-   {
     "id": "18697311",
     "title": "Compose and Decompose Teen Numbers | Kindergarten Math K.NBT.A.1",
     "price": 2.75,
@@ -20288,14 +20256,6 @@
     "kind": "lesson"
    },
    {
-    "id": "18697268",
-    "title": "Composing and Decomposing Numbers Unit Check | Kindergarten Math K.OA",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Composing-and-Decomposing-Numbers-Unit-Check-Kindergarten-Math-KOA-18697268",
-    "kind": "lesson"
-   },
-   {
     "id": "18697201",
     "title": "Composing and Decomposing Numbers: 5 | Kindergarten Math K.OA.A.3",
     "price": 2.75,
@@ -20309,14 +20269,6 @@
     "price": 2.75,
     "list_price": 2.75,
     "url": "https://www.teacherspayteachers.com/Product/Counting-Objects-Out-to-5-Kindergarten-Math-KCCB5-18696686",
-    "kind": "lesson"
-   },
-   {
-    "id": "18697406",
-    "title": "Counting to 100 Unit Check | Kindergarten Math K.CC.A",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Counting-to-100-Unit-Check-Kindergarten-Math-KCCA-18697406",
     "kind": "lesson"
    },
    {
@@ -20453,14 +20405,6 @@
     "price": 2.75,
     "list_price": 2.75,
     "url": "https://www.teacherspayteachers.com/Product/Johnny-Appleseed-Math-Scattered-Apples-to-10-Kindergarten-Math-KCCB5-18696771",
-    "kind": "lesson"
-   },
-   {
-    "id": "18697462",
-    "title": "Measurable Attributes and Sorting Unit Check | Kindergarten Math K.MD",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Measurable-Attributes-and-Sorting-Unit-Check-Kindergarten-Math-KMD-18697462",
     "kind": "lesson"
    },
    {
@@ -20616,14 +20560,6 @@
     "kind": "lesson"
    },
    {
-    "id": "18697190",
-    "title": "Subtraction Within 10 Unit Check | Kindergarten Math K.OA",
-    "price": 2.5,
-    "list_price": 2.5,
-    "url": "https://www.teacherspayteachers.com/Product/Subtraction-Within-10-Unit-Check-Kindergarten-Math-KOA-18697190",
-    "kind": "lesson"
-   },
-   {
     "id": "18697157",
     "title": "Subtraction Word Problems Within 10 | Kindergarten Math K.OA.A.2",
     "price": 2.75,
@@ -20688,6 +20624,62 @@
     "kind": "lesson"
    },
    {
+    "id": "18696998",
+    "title": "2D and 3D Shapes Assessment | Kindergarten Math K.G",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/2D-and-3D-Shapes-Assessment-Kindergarten-Math-KG-18696998",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697097",
+    "title": "Addition Within 10 Unit Check | Kindergarten Math K.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Addition-Within-10-Unit-Check-Kindergarten-Math-KOA-18697097",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18696890",
+    "title": "Comparing Numbers to 10 Unit Check | Kindergarten Math K.CC.C",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Comparing-Numbers-to-10-Unit-Check-Kindergarten-Math-KCCC-18696890",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697349",
+    "title": "Compose and Decompose Teen Numbers Unit Check | Kindergarten Math K.NBT",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Compose-and-Decompose-Teen-Numbers-Unit-Check-Kindergarten-Math-KNBT-18697349",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697268",
+    "title": "Composing and Decomposing Numbers Unit Check | Kindergarten Math K.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Composing-and-Decomposing-Numbers-Unit-Check-Kindergarten-Math-KOA-18697268",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697406",
+    "title": "Counting to 100 Unit Check | Kindergarten Math K.CC.A",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Counting-to-100-Unit-Check-Kindergarten-Math-KCCA-18697406",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697462",
+    "title": "Measurable Attributes and Sorting Unit Check | Kindergarten Math K.MD",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Measurable-Attributes-and-Sorting-Unit-Check-Kindergarten-Math-KMD-18697462",
+    "kind": "unit_test"
+   },
+   {
     "id": "18696701",
     "title": "Number ID Assessment 0-5, Unit 1 Check | Kindergarten Math K.CC",
     "price": 2.5,
@@ -20701,6 +20693,14 @@
     "price": 2.5,
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Number-ID-Assessment-6-10-Unit-2-Check-Kindergarten-Math-KCC-18696811",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18697190",
+    "title": "Subtraction Within 10 Unit Check | Kindergarten Math K.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Subtraction-Within-10-Unit-Check-Kindergarten-Math-KOA-18697190",
     "kind": "unit_test"
    }
   ]
