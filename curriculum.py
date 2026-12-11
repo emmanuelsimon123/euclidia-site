@@ -341,7 +341,7 @@ def filter_rows(cat):
         for x in c["extras"]:
             add(x, c["name"])
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
-             "grade1": "1st Grade", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
+             "grade1": "1st Grade Math", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
              "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]

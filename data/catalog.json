@@ -19966,12 +19966,812 @@
   ],
   "grade1": [
    {
+    "id": "18727901",
+    "title": "120 Chart and Counting to 120 Unit Bundle | 1st Grade Math 1.NBT",
+    "price": 5.37,
+    "list_price": 5.37,
+    "url": "https://www.teacherspayteachers.com/Product/120-Chart-and-Counting-to-120-Unit-Bundle-1st-Grade-Math-1NBT-18727901",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727963",
+    "title": "3D Shapes, Composite Shapes, Sorting Shapes Bundle | 1st Grade Math 1.G",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/3D-Shapes-Composite-Shapes-Sorting-Shapes-Bundle-1st-Grade-Math-1G-18727963",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728000",
+    "title": "Balancing Equations, Fact Families to 10 Bundle | 1st Grade Math 1.OA",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/Balancing-Equations-Fact-Families-to-10-Bundle-1st-Grade-Math-1OA-18728000",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728029",
+    "title": "Break Apart Subtraction and Facts to 20 Unit Bundle | 1st Grade Math 1.OA",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Break-Apart-Subtraction-and-Facts-to-20-Unit-Bundle-1st-Grade-Math-1OA-18728029",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727926",
+    "title": "Double Digit Addition Without Regrouping and With: Unit Bundle | 1st Grade Math",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Double-Digit-Addition-Without-Regrouping-and-With-Unit-Bundle-1st-Grade-Math-18727926",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728016",
+    "title": "Doubles Facts and Make a Ten: Addition to 20 Bundle | 1st Grade Math 1.OA",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/Doubles-Facts-and-Make-a-Ten-Addition-to-20-Bundle-1st-Grade-Math-1OA-18728016",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728057",
+    "title": "Missing Addend Word Problems and Compare Stories Bundle | 1st Grade Math 1.OA",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Missing-Addend-Word-Problems-and-Compare-Stories-Bundle-1st-Grade-Math-1OA-18728057",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727943",
+    "title": "Non Standard Measurement and Length Unit Bundle | 1st Grade Math 1.MD",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Non-Standard-Measurement-and-Length-Unit-Bundle-1st-Grade-Math-1MD-18727943",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727914",
+    "title": "Partitioning Shapes: Halves and Fourths Bundle | 1st Grade Math 1.G",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Partitioning-Shapes-Halves-and-Fourths-Bundle-1st-Grade-Math-1G-18727914",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728036",
+    "title": "Pictographs, Bar Graphs and Tally Charts Bundle | 1st Grade Math 1.MD",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Pictographs-Bar-Graphs-and-Tally-Charts-Bundle-1st-Grade-Math-1MD-18728036",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727888",
+    "title": "Place Value Chart, Base Ten, Comparing Bundle | 1st Grade Math 1.NBT",
+    "price": 10.87,
+    "list_price": 10.87,
+    "url": "https://www.teacherspayteachers.com/Product/Place-Value-Chart-Base-Ten-Comparing-Bundle-1st-Grade-Math-1NBT-18727888",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727976",
+    "title": "Single Digit Addition and Subtraction, Counting On Bundle | 1st Grade Math 1.OA",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Single-Digit-Addition-and-Subtraction-Counting-On-Bundle-1st-Grade-Math-1OA-18727976",
+    "kind": "bundle"
+   },
+   {
+    "id": "18727956",
+    "title": "Telling Time Anchor Chart, Craft, Bingo Bundle | 1st Grade Math 1.MD",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Anchor-Chart-Craft-Bingo-Bundle-1st-Grade-Math-1MD-18727956",
+    "kind": "bundle"
+   },
+   {
+    "id": "18728091",
+    "title": "First Grade Math Curriculum: Full Year Bundle | All 1st Grade Standards",
+    "price": 79.0,
+    "list_price": 79.0,
+    "url": "https://www.teacherspayteachers.com/Product/First-Grade-Math-Curriculum-Full-Year-Bundle-All-1st-Grade-Standards-18728091",
+    "kind": "full_year"
+   },
+   {
+    "id": "18727872",
+    "title": "FREE First Grade Long Range Plans for Math: Pacing Guide | All Standards",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-First-Grade-Long-Range-Plans-for-Math-Pacing-Guide-All-Standards-18727872",
+    "kind": "guide"
+   },
+   {
+    "id": "18727253",
+    "title": "1 More 1 Less 10 More 10 Less Template | 1st Grade Math 1.NBT.C.5",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/1-More-1-Less-10-More-10-Less-Template-1st-Grade-Math-1NBTC5-18727253",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727233",
+    "title": "120 Chart Missing Numbers: Groundhog Holes | 1st Grade Math 1.NBT.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/120-Chart-Missing-Numbers-Groundhog-Holes-1st-Grade-Math-1NBTA1-18727233",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727226",
+    "title": "120 Chart Patterns and Mystery Picture | 1st Grade Math 1.NBT.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/120-Chart-Patterns-and-Mystery-Picture-1st-Grade-Math-1NBTA1-18727226",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727480",
+    "title": "3D Shape Craft: Build a Shape Town | 1st Grade Math 1.G.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/3D-Shape-Craft-Build-a-Shape-Town-1st-Grade-Math-1GA2-18727480",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727683",
+    "title": "Addition Strategies Anchor Chart: Make a Ten | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Addition-Strategies-Anchor-Chart-Make-a-Ten-1st-Grade-Math-1OAC6-18727683",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727612",
+    "title": "Addition and Subtraction Within 10 Flashcards | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Addition-and-Subtraction-Within-10-Flashcards-1st-Grade-Math-1OAC6-18727612",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727694",
+    "title": "Associative Property of Addition: Add 3 Numbers | 1st Grade Math 1.OA.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Associative-Property-of-Addition-Add-3-Numbers-1st-Grade-Math-1OAB3-18727694",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727593",
+    "title": "Balancing Equations First Grade: The Equal Sign | 1st Grade Math 1.OA.D.7",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Balancing-Equations-First-Grade-The-Equal-Sign-1st-Grade-Math-1OAD7-18727593",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727788",
+    "title": "Bar Graph Template: How Many More? | 1st Grade Math 1.MD.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Bar-Graph-Template-How-Many-More-1st-Grade-Math-1MDC4-18727788",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727136",
+    "title": "Base Ten Blocks Worksheets: Tens and Ones | 1st Grade Math 1.NBT.B.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Base-Ten-Blocks-Worksheets-Tens-and-Ones-1st-Grade-Math-1NBTB2-18727136",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727721",
+    "title": "Break Apart Subtraction: Subtraction Bump to 20 | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Break-Apart-Subtraction-Subtraction-Bump-to-20-1st-Grade-Math-1OAC6-18727721",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727860",
+    "title": "Christmas Bingo: Compare Word Problems | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Christmas-Bingo-Compare-Word-Problems-1st-Grade-Math-1OAA1-18727860",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727441",
+    "title": "Classifying Shapes: What Makes It a Triangle? | 1st Grade Math 1.G.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Classifying-Shapes-What-Makes-It-a-Triangle-1st-Grade-Math-1GA1-18727441",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727752",
+    "title": "Color by Number Addition and Subtraction Within 20 | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Addition-and-Subtraction-Within-20-1st-Grade-Math-1OAC6-18727752",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727571",
+    "title": "Commutative Property of Addition: Turn Around Facts | 1st Grade Math 1.OA.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Commutative-Property-of-Addition-Turn-Around-Facts-1st-Grade-Math-1OAB3-18727571",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727183",
+    "title": "Comparing Numbers Anchor Chart: Tens First | 1st Grade Math 1.NBT.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Comparing-Numbers-Anchor-Chart-Tens-First-1st-Grade-Math-1NBTB3-18727183",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727466",
+    "title": "Composite Shapes: Make New Shapes | 1st Grade Math 1.G.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Composite-Shapes-Make-New-Shapes-1st-Grade-Math-1GA2-18727466",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727534",
+    "title": "Counting Backwards from 20 to Subtract | 1st Grade Math 1.OA.C.5",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Counting-Backwards-from-20-to-Subtract-1st-Grade-Math-1OAC5-18727534",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727646",
+    "title": "Decompose Teen Numbers to Add: 12 + 5 | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Decompose-Teen-Numbers-to-Add-12-5-1st-Grade-Math-1OAC6-18727646",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727636",
+    "title": "Decomposing Numbers to 20: Ten and Ones | 1st Grade Math 1.NBT.B.2b",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Decomposing-Numbers-to-20-Ten-and-Ones-1st-Grade-Math-1NBTB2b-18727636",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727338",
+    "title": "Double Digit Addition Without Regrouping | 1st Grade Math 1.NBT.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Double-Digit-Addition-Without-Regrouping-1st-Grade-Math-1NBTC4-18727338",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727662",
+    "title": "Doubles and Near Doubles: Doubles Plus 1 Game | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Doubles-and-Near-Doubles-Doubles-Plus-1-Game-1st-Grade-Math-1OAC6-18727662",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727450",
+    "title": "FREE 3D Shapes: Faces, Edges and Corners | 1st Grade Math 1.G.A.1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-3D-Shapes-Faces-Edges-and-Corners-1st-Grade-Math-1GA1-18727450",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727853",
+    "title": "FREE Grinch Math: How Many More or Fewer? | 1st Grade Math 1.OA.A.1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Grinch-Math-How-Many-More-or-Fewer-1st-Grade-Math-1OAA1-18727853",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727674",
+    "title": "FREE Halloween Bingo: Make a Ten with 9 | 1st Grade Math 1.OA.C.6",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Halloween-Bingo-Make-a-Ten-with-9-1st-Grade-Math-1OAC6-18727674",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727576",
+    "title": "Fact Family Craft: Fact Family Houses to 10 | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Fact-Family-Craft-Fact-Family-Houses-to-10-1st-Grade-Math-1OAC6-18727576",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727290",
+    "title": "Fraction Craft: Pizza Fractions, Fourths | 1st Grade Math 1.G.A.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Fraction-Craft-Pizza-Fractions-Fourths-1st-Grade-Math-1GA3-18727290",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727243",
+    "title": "Free 100th Day Activities: Count 100 by Tens | 1st Grade Math 1.NBT.A.1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Free-100th-Day-Activities-Count-100-by-Tens-1st-Grade-Math-1NBTA1-18727243",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727653",
+    "title": "Free Doubles Worksheet: Doubles Facts to 20 | 1st Grade Math 1.OA.C.6",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Free-Doubles-Worksheet-Doubles-Facts-to-20-1st-Grade-Math-1OAC6-18727653",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727119",
+    "title": "Free Printable Hundreds Chart and Count to 120 | 1st Grade Math 1.NBT.A.1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Free-Printable-Hundreds-Chart-and-Count-to-120-1st-Grade-Math-1NBTA1-18727119",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727331",
+    "title": "Free St Patrick's Day Math Worksheets: Make a Ten | 1st Grade Math 1.NBT.C.4",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Free-St-Patricks-Day-Math-Worksheets-Make-a-Ten-1st-Grade-Math-1NBTC4-18727331",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727844",
+    "title": "Gingerbread Craft: Part Part Whole Word Problems | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Gingerbread-Craft-Part-Part-Whole-Word-Problems-1st-Grade-Math-1OAA1-18727844",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727198",
+    "title": "Greater Than Less Than Alligator | 1st Grade Math 1.NBT.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Greater-Than-Less-Than-Alligator-1st-Grade-Math-1NBTB3-18727198",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727703",
+    "title": "Halloween Math Craft: Stories with Three Numbers | 1st Grade Math 1.OA.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Halloween-Math-Craft-Stories-with-Three-Numbers-1st-Grade-Math-1OAA2-18727703",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727544",
+    "title": "How Many More? How Many Fewer? Compare to 10 | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/How-Many-More-How-Many-Fewer-Compare-to-10-1st-Grade-Math-1OAA1-18727544",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727523",
+    "title": "Johnny Appleseed Math: Subtraction Stories | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Johnny-Appleseed-Math-Subtraction-Stories-1st-Grade-Math-1OAA1-18727523",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727561",
+    "title": "Making 10 Worksheet Free: Go Fish for 10 | 1st Grade Math 1.OA.C.6",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Making-10-Worksheet-Free-Go-Fish-for-10-1st-Grade-Math-1OAC6-18727561",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727374",
+    "title": "Measurement Longer Shorter: Compare with String | 1st Grade Math 1.MD.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Measurement-Longer-Shorter-Compare-with-String-1st-Grade-Math-1MDA1-18727374",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727822",
+    "title": "Missing Addend Word Problems: Change Unknown | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Missing-Addend-Word-Problems-Change-Unknown-1st-Grade-Math-1OAA1-18727822",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727381",
+    "title": "Non Standard Measurement with Cubes | 1st Grade Math 1.MD.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Non-Standard-Measurement-with-Cubes-1st-Grade-Math-1MDA2-18727381",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727496",
+    "title": "Number Bonds Worksheet Free: Parts and Whole to 10 | 1st Grade Math 1.OA.A.1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Number-Bonds-Worksheet-Free-Parts-and-Whole-to-10-1st-Grade-Math-1OAA1-18727496",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727513",
+    "title": "Number Line 1-20: Counting On to Add | 1st Grade Math 1.OA.C.5",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Number-Line-1-20-Counting-On-to-Add-1st-Grade-Math-1OAC5-18727513",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727325",
+    "title": "Number Line to 100: Adding Ones | 1st Grade Math 1.NBT.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Number-Line-to-100-Adding-Ones-1st-Grade-Math-1NBTC4-18727325",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727351",
+    "title": "Open Number Line Subtraction: Subtract Tens | 1st Grade Math 1.NBT.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Open-Number-Line-Subtraction-Subtract-Tens-1st-Grade-Math-1NBTC6-18727351",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727318",
+    "title": "Open Number Line: Adding Tens | 1st Grade Math 1.NBT.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Open-Number-Line-Adding-Tens-1st-Grade-Math-1NBTC4-18727318",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727208",
+    "title": "Ordering Numbers Least to Greatest Worksheets | 1st Grade Math 1.NBT.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Ordering-Numbers-Least-to-Greatest-Worksheets-1st-Grade-Math-1NBTB3-18727208",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727504",
+    "title": "Part Part Whole Mat: Addition Stories to 10 | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Part-Part-Whole-Mat-Addition-Stories-to-10-1st-Grade-Math-1OAA1-18727504",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727304",
+    "title": "Partition Shapes: Halves or Fourths, Which Is Bigger? | 1st Grade Math 1.G.A.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Partition-Shapes-Halves-or-Fourths-Which-Is-Bigger-1st-Grade-Math-1GA3-18727304",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727270",
+    "title": "Partitioning Shapes: Equal and Unequal Parts | 1st Grade Math 1.G.A.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Partitioning-Shapes-Equal-and-Unequal-Parts-1st-Grade-Math-1GA3-18727270",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727455",
+    "title": "Pattern Block Mats: Put Shapes Together | 1st Grade Math 1.G.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Pattern-Block-Mats-Put-Shapes-Together-1st-Grade-Math-1GA2-18727455",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727778",
+    "title": "Pictograph Template: Make and Read a Picture Graph | 1st Grade Math 1.MD.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Pictograph-Template-Make-and-Read-a-Picture-Graph-1st-Grade-Math-1MDC4-18727778",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727144",
+    "title": "Place Value Chart: What Is Each Digit Worth? | 1st Grade Math 1.NBT.B.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Place-Value-Chart-What-Is-Each-Digit-Worth-1st-Grade-Math-1NBTB2-18727144",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727175",
+    "title": "Place Value Craft: Show a Number Many Ways | 1st Grade Math 1.NBT.B.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Place-Value-Craft-Show-a-Number-Many-Ways-1st-Grade-Math-1NBTB2-18727175",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727831",
+    "title": "Polar Express Math: Find the Start Stories | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Polar-Express-Math-Find-the-Start-Stories-1st-Grade-Math-1OAA1-18727831",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727729",
+    "title": "Roll and Race Subtraction: Use Addition Facts | 1st Grade Math 1.OA.B.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Roll-and-Race-Subtraction-Use-Addition-Facts-1st-Grade-Math-1OAB4-18727729",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727586",
+    "title": "Shake and Spill: Find the Missing Part to 10 | 1st Grade Math 1.OA.B.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Shake-and-Spill-Find-the-Missing-Part-to-10-1st-Grade-Math-1OAB4-18727586",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727447",
+    "title": "Shape Pizza: Draw Shapes from Clues | 1st Grade Math 1.G.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Shape-Pizza-Draw-Shapes-from-Clues-1st-Grade-Math-1GA1-18727447",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727362",
+    "title": "Shortest to Longest: Order by Length | 1st Grade Math 1.MD.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Shortest-to-Longest-Order-by-Length-1st-Grade-Math-1MDA1-18727362",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727796",
+    "title": "Skittles Graphing: Collect and Make a Graph | 1st Grade Math 1.MD.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Skittles-Graphing-Collect-and-Make-a-Graph-1st-Grade-Math-1MDC4-18727796",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727106",
+    "title": "Snowball Fight Math: Make Tens, 10 to 90 | 1st Grade Math 1.NBT.B.2a",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Snowball-Fight-Math-Make-Tens-10-to-90-1st-Grade-Math-1NBTB2a-18727106",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727390",
+    "title": "Spring Math Craft: Measure the Flowers | 1st Grade Math 1.MD.A.2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Spring-Math-Craft-Measure-the-Flowers-1st-Grade-Math-1MDA2-18727390",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727347",
+    "title": "St Patricks Day Math Craft: Add Two Digit Numbers | 1st Grade Math 1.NBT.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Craft-Add-Two-Digit-Numbers-1st-Grade-Math-1NBTC4-18727347",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727771",
+    "title": "Tally Marks Worksheets: Sort, Tally and Count | 1st Grade Math 1.MD.C.4",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Tally-Marks-Worksheets-Sort-Tally-and-Count-1st-Grade-Math-1MDC4-18727771",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727409",
+    "title": "Telling Time Anchor Chart: The Clock and the Hour | 1st Grade Math 1.MD.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Anchor-Chart-The-Clock-and-the-Hour-1st-Grade-Math-1MDB3-18727409",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727428",
+    "title": "Telling Time Bingo: Hour and Half Hour | 1st Grade Math 1.MD.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Bingo-Hour-and-Half-Hour-1st-Grade-Math-1MDB3-18727428",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727420",
+    "title": "Telling Time Color by Number: Half Past | 1st Grade Math 1.MD.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Color-by-Number-Half-Past-1st-Grade-Math-1MDB3-18727420",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727414",
+    "title": "Telling Time Craft: Paper Plate Clock | 1st Grade Math 1.MD.B.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Craft-Paper-Plate-Clock-1st-Grade-Math-1MDB3-18727414",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727738",
+    "title": "Thanksgiving Math Craft: Fact Family Turkey | 1st Grade Math 1.OA.C.6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Thanksgiving-Math-Craft-Fact-Family-Turkey-1st-Grade-Math-1OAC6-18727738",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727602",
+    "title": "True or False Equations Sort | 1st Grade Math 1.OA.D.7",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/True-or-False-Equations-Sort-1st-Grade-Math-1OAD7-18727602",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727813",
+    "title": "Ugly Sweater Math: Add or Subtract Stories | 1st Grade Math 1.OA.A.1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Ugly-Sweater-Math-Add-or-Subtract-Stories-1st-Grade-Math-1OAA1-18727813",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727280",
+    "title": "Valentines Day Fractions: Halves | 1st Grade Math 1.G.A.3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Fractions-Halves-1st-Grade-Math-1GA3-18727280",
+    "kind": "lesson"
+   },
+   {
+    "id": "18727745",
+    "title": "Veterans Day Math: Missing Numbers | 1st Grade Math 1.OA.D.8",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Veterans-Day-Math-Missing-Numbers-1st-Grade-Math-1OAD8-18727745",
+    "kind": "lesson"
+   },
+   {
     "id": "18678971",
     "title": "Welcome Back from Winter Break Math | New Years 2027 Activity | 1st Grade",
     "price": 4.5,
     "list_price": 4.5,
     "url": "https://www.teacherspayteachers.com/Product/Welcome-Back-from-Winter-Break-Math-New-Years-2027-Activity-1st-Grade-18678971",
     "kind": "new_year"
+   },
+   {
+    "id": "18727262",
+    "title": "120 Chart Missing Numbers and Counting Assessment, Unit 8 | 1st Grade Math 1.NBT",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/120-Chart-Missing-Numbers-and-Counting-Assessment-Unit-8-1st-Grade-Math-1NBT-18727262",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727487",
+    "title": "2D and 3D Shapes Assessment, Unit 13 | 1st Grade Math 1.G",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/2D-and-3D-Shapes-Assessment-Unit-13-1st-Grade-Math-1G-18727487",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727355",
+    "title": "Double Digit Addition Pretest and Subtract Tens Check | 1st Grade Math 1.NBT",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Double-Digit-Addition-Pretest-and-Subtract-Tens-Check-1st-Grade-Math-1NBT-18727355",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727714",
+    "title": "Doubles Facts and Addition to 20 Assessment, Unit 3 | 1st Grade Math 1.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Doubles-Facts-and-Addition-to-20-Assessment-Unit-3-1st-Grade-Math-1OA-18727714",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727808",
+    "title": "Graphing Assessment: Tally, Picture and Bar Graphs, Unit 5 | 1st Grade Math 1.MD",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Graphing-Assessment-Tally-Picture-and-Bar-Graphs-Unit-5-1st-Grade-Math-1MD-18727808",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727866",
+    "title": "Missing Addend Word Problems and Compare Stories Check | 1st Grade Math 1.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Missing-Addend-Word-Problems-and-Compare-Stories-Check-1st-Grade-Math-1OA-18727866",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727399",
+    "title": "Non Standard Measurement and Length Assessment, Unit 11 | 1st Grade Math 1.MD",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Non-Standard-Measurement-and-Length-Assessment-Unit-11-1st-Grade-Math-1MD-18727399",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727310",
+    "title": "Partition Shapes Assessment: Halves, Fourths, Unit 9 | 1st Grade Math 1.G",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Partition-Shapes-Assessment-Halves-Fourths-Unit-9-1st-Grade-Math-1G-18727310",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727214",
+    "title": "Place Value Pretest and Assessment, Unit 7 | 1st Grade Math 1.NBT",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Place-Value-Pretest-and-Assessment-Unit-7-1st-Grade-Math-1NBT-18727214",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727553",
+    "title": "Single Digit Addition and Subtraction, Counting On: Check | 1st Grade Math 1.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Single-Digit-Addition-and-Subtraction-Counting-On-Check-1st-Grade-Math-1OA-18727553",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727758",
+    "title": "Subtraction Pretest and Facts to 20 Check, Unit 4 | 1st Grade Math 1.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Subtraction-Pretest-and-Facts-to-20-Check-Unit-4-1st-Grade-Math-1OA-18727758",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727434",
+    "title": "Telling Time Pretest and Assessment, Unit 12 | 1st Grade Math 1.MD",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Telling-Time-Pretest-and-Assessment-Unit-12-1st-Grade-Math-1MD-18727434",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18727624",
+    "title": "True or False Equations and Facts to 10 Check, Unit 2 | 1st Grade Math 1.OA",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/True-or-False-Equations-and-Facts-to-10-Check-Unit-2-1st-Grade-Math-1OA-18727624",
+    "kind": "unit_test"
    }
   ],
   "grade2": [
