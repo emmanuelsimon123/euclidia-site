@@ -20700,6 +20700,14 @@
     "kind": "new_year"
    },
    {
+    "id": "18822684",
+    "title": "Fraction Jeopardy | 4th Grade Math Jeopardy Review Game",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/Fraction-Jeopardy-4th-Grade-Math-Jeopardy-Review-Game-18822684",
+    "kind": "other"
+   },
+   {
     "id": "18815139",
     "title": "Adding and Subtracting Mixed Numbers with Like Denominators Test | 4th Grade",
     "price": 2.5,
@@ -23226,6 +23234,14 @@
     "kind": "new_year"
    },
    {
+    "id": "18822715",
+    "title": "Multiplication Jeopardy | 3rd Grade Math Jeopardy Review Game",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/Multiplication-Jeopardy-3rd-Grade-Math-Jeopardy-Review-Game-18822715",
+    "kind": "other"
+   },
+   {
     "id": "18798311",
     "title": "Area and Perimeter Quiz: Rectangles, L Shapes, Unit 8 | 3rd Grade Math 3.MD",
     "price": 2.5,
@@ -23370,9 +23386,25 @@
     "list_price": 4.5,
     "url": "https://www.teacherspayteachers.com/Product/Welcome-Back-from-Winter-Break-Math-New-Years-2027-Activity-5th-Grade-18679250",
     "kind": "new_year"
+   },
+   {
+    "id": "18822734",
+    "title": "Decimal Jeopardy | 5th Grade Math Jeopardy Review Game",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/Decimal-Jeopardy-5th-Grade-Math-Jeopardy-Review-Game-18822734",
+    "kind": "other"
    }
   ],
   "elementary": [
+   {
+    "id": "18822773",
+    "title": "Math Jeopardy Bundle | Multiplication, Fractions, Decimals | Grades 3 to 5",
+    "price": 5.25,
+    "list_price": 5.25,
+    "url": "https://www.teacherspayteachers.com/Product/Math-Jeopardy-Bundle-Multiplication-Fractions-Decimals-Grades-3-to-5-18822773",
+    "kind": "bundle"
+   },
    {
     "id": "18734645",
     "title": "Christmas Jeopardy Math Review Game Bundle | 1st 2nd 3rd 4th and 5th Grade",
@@ -23404,6 +23436,14 @@
     "list_price": 11.25,
     "url": "https://www.teacherspayteachers.com/Product/Welcome-Back-from-Winter-Break-Math-Bundle-New-Years-2027-1st-to-5th-Grade-18679422",
     "kind": "new_year"
+   },
+   {
+    "id": "18822662",
+    "title": "FREE Jeopardy Template Google Slides and PowerPoint | Blank Math Review Game",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Jeopardy-Template-Google-Slides-and-PowerPoint-Blank-Math-Review-Game-18822662",
+    "kind": "other"
    }
   ],
   "kindergarten": [
