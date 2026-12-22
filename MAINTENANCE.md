@@ -63,6 +63,23 @@ output, and it removes lesson pages for products that no longer exist.
 
 ---
 
+## Lesson pictures ("Look inside")
+
+Every lesson row, unit, and course card shows a real page from that lesson.
+The pictures live in `images/lessons/<notes product number>/`.
+
+- New lessons work right away. They just have no picture until someone runs:
+  `py make_lesson_pictures.py`, then `py build.py`
+- The script only adds what is missing. `py make_lesson_pictures.py --all`
+  redraws everything, for when lesson pages have changed.
+- It reads the `lesson-plan-generator` folder in "Euclidia Project", so it runs on
+  the owner's computer, not on GitHub.
+- `py build.py` says how many lessons still have no pictures.
+- The course cards and the "Eight full-year courses" count on the homepage and
+  shop are filled in by `py build.py`. Do not edit them by hand.
+
+---
+
 ## Common task: deploy a manual change
 
 GitHub Pages auto-deploys on every push to `main`. There's no separate deploy step. Just:

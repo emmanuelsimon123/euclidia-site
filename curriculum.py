@@ -8,17 +8,26 @@ course_plans/website_catalog/build_catalog.py from the live TPT store) and write
   curriculum/<course>.html            one page per full-year course
   curriculum/<course>/unit-<n>.html   one page per unit, every lesson with its links
   curriculum/catalog.json             compact list for the filter on shop.html
+  the course cards on shop.html and index.html, between their BUILD markers
+
+Lesson pictures come from images/lessons/<notes product number>/ (made by
+make_lesson_pictures.py). A lesson without that folder gets a row with no picture.
 
 Every Buy link goes to the TPT listing (lessons are sold only on TPT).
 Called by build.py. Zero dependencies.
 """
 
+import functools
 import html
 import json
 import os
+import re
 from urllib.parse import urlencode
 
 DATA_FILE = os.path.join("data", "catalog.json")
+FIGURES_FILE = os.path.join("data", "lesson_figures.json")
+PICTURES = os.path.join("images", "lessons")
+PICTURES_URL = "images/lessons"
 OUT_DIR = "curriculum"
 SITE = "https://euclidiamath.com"
 
@@ -40,6 +49,19 @@ KIND_LABEL = {
     "other": "Resource",
 }
 
+# Headings for the "More for this course" groups
+GROUP_LABEL = {
+    "bundle": "Topic bundles", "sub_plans": "Sub plans", "bell_ringers": "Bell ringers", "exam": "Midterms and finals",
+    "winter": "Snow day packets", "groundhog": "Groundhog Day activities", "christmas": "Christmas activities",
+    "new_year": "New Year activities",
+}
+
+# The lesson shown on each course's card and at the top of its page (Guided Notes product number)
+COURSE_COVER = {
+    "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
+    "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
+}
+
 
 # Grade levels, as the listings are tagged on TPT (high school listings are tagged 9th to 12th as one group)
 COURSE_GRADES = {
@@ -58,6 +80,63 @@ def esc(text):
 
 def plural(n, word):
     return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+def picture_id(lesson):
+    """The lesson's picture folder, or None when it has no pictures yet."""
+    number = (lesson.get("notes") or {}).get("id")
+    return number if number and os.path.exists(os.path.join(PICTURES, number, "thumb.webp")) else None
+
+
+@functools.lru_cache(maxsize=None)
+def figures():
+    """How much is drawn in each lesson's best graph or diagram (0 for none)."""
+    if not os.path.exists(FIGURES_FILE):
+        return {}
+    with open(FIGURES_FILE, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def unit_cover(unit):
+    """The pictured lesson with the fullest graph or diagram, else the first pictured lesson."""
+    pictured = [x for x in unit.get("shared") or unit["lessons"] if picture_id(x)]
+    size = figures()
+    return max(pictured, key=lambda x: size.get(picture_id(x), 0), default=None)
+
+
+def course_cover(course):
+    """(unit, lesson) shown for the course."""
+    pictured = [(u, x) for u in course["units"] for x in u["lessons"] if picture_id(x)]
+    for u, x in pictured:
+        if picture_id(x) == COURSE_COVER.get(course["key"]):
+            return u, x
+    return pictured[0] if pictured else (None, None)
+
+
+def shot(lesson, look=True, label="Look inside"):
+    """The small picture in a row. With look, it opens the lesson's real pages."""
+    number = picture_id(lesson)
+    if not number:
+        return ""
+    img = (f'<img src="/{PICTURES_URL}/{number}/thumb.webp" alt="From the lesson {esc(lesson["name"])}" '
+           f'width="480" height="300" loading="lazy" decoding="async">')
+    if not look:
+        return f'<div class="cur-shot">{img}</div>'
+    return (f'<a class="cur-shot" href="/{PICTURES_URL}/{number}/notes.webp" data-look="{number}" '
+            f'data-name="{esc(lesson["name"])}">{img}<span>{esc(label)}</span></a>')
+
+
+def fan(lesson, more="", more_label=""):
+    """Three real pages from one lesson, for the top of a page."""
+    number = picture_id(lesson) if lesson else None
+    if not number:
+        return ""
+    pages = (("notes", "Student notes"), ("teacher", "Teacher notes with answers"), ("worksheet", "Worksheet"))
+    imgs = "".join(f'<img src="/{PICTURES_URL}/{number}/{key}.webp" alt="{label} for {esc(lesson["name"])}" '
+                   f'width="800" height="1149" decoding="async">' for key, label in (pages[1], pages[2], pages[0]))
+    extra = f' data-more="{esc(more)}" data-more-label="{esc(more_label)}"' if more else ""
+    return (f'<a class="cur-fan" href="/{PICTURES_URL}/{number}/notes.webp" data-look="{number}" '
+            f'data-name="{esc(lesson["name"])}"{extra}>{imgs}<span class="cur-fan-label">Look inside: {esc(lesson["name"])}</span></a>')
 
 
 def tests_claimed(course):
@@ -102,22 +181,62 @@ def head(title, desc, path, extra_ld=None):
 <link rel="canonical" href="{SITE}/{path}">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/notebook.css">
 <link rel="stylesheet" href="/curriculum.css">
 {ld}
 </head>
 <body data-page="shop">
 <a href="#main" class="skip-link">Skip to main content</a>
-<main id="main" class="cur-main">
+<main id="main">
 """
 
 
 FOOT = """
+</div></div>
 </main>
 <script src="/nav.js"></script>
 <script src="/main.js"></script>
+<script src="/look-inside.js"></script>
 </body>
 </html>
 """
+
+
+def page_top(crumbs, title, lead, offers, picture):
+    """The paper header, then the start of the page body."""
+    plain = "" if picture else " is-plain"
+    return (f'<header class="cur-head"><div class="cur-frame cur-head-grid{plain}"><div>'
+            f'<p class="cur-eyebrow">{crumbs}</p><h1 class="cur-title">{esc(title)}</h1><p class="cur-lead">{esc(lead)}</p>'
+            + (f'<div class="cur-offers">{"".join(offers)}</div>' if offers else "")
+            + f'</div>{picture}</div></header>\n<div class="cur-body"><div class="cur-frame">\n')
+
+
+def bundle_contents(unit):
+    """What the bundle's own TPT title promises. If it names one lesson fewer than the unit has, the free one is left out."""
+    title = unit["bundle"]["title"]
+    count = re.search(r"(\d+) Lessons", title)
+    if not count:
+        return "The whole unit in one bundle."
+    text = plural(int(count.group(1)), "lesson") + (" and the unit test." if "Unit Test" in title else ".")
+    if int(count.group(1)) < len(unit["lessons"]):
+        text += " The free lesson is separate."
+    return text
+
+
+def year_contents(fy, n):
+    """What the full year's own TPT title promises."""
+    title = fy["title"]
+    parts = [f"all {n} lessons"]
+    if "Test" in title:
+        parts.append("the unit tests")
+    if "Pacing Guide" in title:
+        parts.append("the pacing guide")
+    text = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + ("," if len(parts) > 2 else "") + " and " + parts[-1]
+    return text[0].upper() + text[1:] + "."
+
+
+def offer(button, text):
+    return f'<div class="cur-offer">{button}<p>{esc(text)}</p></div>'
 
 
 def buy_button(item, label, place, cls="cur-btn"):
@@ -180,19 +299,21 @@ def course_page(course):
     title = (f"{course['name']} Lessons: Guided Notes and Worksheets" if topics
              else f"{course['name']} Curriculum: {n} Lessons" + (", Unit Tests" if tests_claimed(course) else ""))
     out = [head(title, desc, course_path(course), ld)]
-    out.append(f'<p class="cur-eyebrow"><a href="/shop.html">All courses</a> / {esc(course["name"])}</p>')
-    out.append(f'<h1 class="cur-title">{esc(course["name"])}</h1>')
-    out.append(f'<p class="cur-lead">{esc(lead)}</p>')
-    out.append('<div class="cur-buybar">')
+    offers = []
+    place = "course-" + course["slug"]
     if fy:
         lp = fy.get("list_price")
-        save = f' <em>(${lp:,.0f} if bought one by one)</em>' if lp and fy.get("price") and lp > fy["price"] else ""
-        out.append(f'<div class="cur-buycard"><h2>The whole year</h2><p>All {n} lessons, every unit review and test, '
-                   f'and the pacing guide.{save}</p>{buy_button(fy, "Full year on TPT", "course-" + course["slug"], "cur-btn cur-btn-gold")}</div>')
+        save = f" ${lp:,.0f} if bought one by one." if lp and fy.get("price") and lp > fy["price"] else ""
+        offers.append(offer(buy_button(fy, "Full year on TPT", place, "cur-btn cur-btn-gold"),
+                            year_contents(fy, n) + save))
     if guide:
-        out.append(f'<div class="cur-buycard"><h2>Pacing guide</h2><p>The year at a glance, unit by unit and day by day.</p>'
-                   f'{buy_button(guide, "Free on TPT", "course-" + course["slug"])}</div>')
-    out.append("</div>")
+        free = " Free." if guide.get("price") == 0 else ""
+        offers.append(offer(buy_button(guide, "Pacing guide on TPT", place), f"The year at a glance, unit by unit and day by day.{free}"))
+    cover_unit, cover = course_cover(course)
+    picture = fan(cover, unit_href(course, cover_unit), f"Open Unit {cover_unit['num']} to buy it") if cover else ""
+    if cover and topics:
+        picture = fan(cover, unit_href(course, cover_unit), "See this lesson's prices")
+    out.append(page_top(f'<a href="/shop.html">All courses</a> / {esc(course["name"])}', course["name"], lead, offers, picture))
     out.append(f'<h2 class="cur-h2">{"Topics" if topics else "Units"}</h2><ol class="cur-units">')
     for u in course["units"]:
         ub = u.get("bundle")
@@ -202,15 +323,17 @@ def course_page(course):
             meta += f" · {u['ref']['course_name']} Unit {u['ref']['unit']}"
         elif u.get("note"):
             meta += f" · {u['note']}"
-        out.append(f'<li class="cur-unit"><a class="cur-unit-link" href="{unit_href(course, u)}">'
-                   f'<span class="cur-unit-num">{esc(label)}</span><span class="cur-unit-name">{esc(u["name"])}</span>'
-                   f'<span class="cur-unit-meta">{esc(meta)}</span></a>'
-                   f'{buy_button(ub, "Unit bundle", "course-" + course["slug"], "cur-btn cur-btn-small") if ub else ""}</li>')
+        cover = unit_cover(u)
+        number = f'<span class="cur-unit-num">{esc(label)}</span>' if label else ""
+        out.append(f'<li class="cur-unit{" has-picture" if cover else ""}">{shot(cover, look=False) if cover else ""}'
+                   f'<div><h3>{number}<a href="{unit_href(course, u)}">{esc(u["name"])}</a></h3>'
+                   f'<p class="cur-unit-meta">{esc(meta)}</p></div>'
+                   f'{buy_button(ub, "Unit bundle", place, "cur-btn") if ub else ""}</li>')
     out.append("</ol>")
     extras = [x for x in course["extras"] if x["kind"] != "guide"]
     if extras:
         out.append(f'<h2 class="cur-h2">More for {esc(course["name"])}</h2>')
-        out.append(extras_list(extras, "course-" + course["slug"]))
+        out.append(extras_list(extras, place))
     out.append(fine_print(course))
     out.append(FOOT)
     return "".join(out)
@@ -219,7 +342,7 @@ def course_page(course):
 def extras_list(items, place):
     groups = {}
     for x in items:
-        groups.setdefault(KIND_LABEL.get(x["kind"], "Resource"), []).append(x)
+        groups.setdefault(GROUP_LABEL.get(x["kind"], "More resources"), []).append(x)
     out = ['<div class="cur-extras">']
     for label in sorted(groups):
         out.append(f'<details class="cur-group"><summary>{esc(label)} <span>({len(groups[label])})</span></summary><ul>')
@@ -249,33 +372,32 @@ def unit_page(course, unit, prev_u, next_u):
     h1 = f"{course['name']}: {unit['name']}" if topics else f"Unit {unit['num']}: {unit['name']}"
     crumb = unit["name"] if topics else f"Unit {unit['num']}"
     out = [head(f"{course['name']} Unit {unit['num']}: {unit['name']}" if not topics else h1, desc, unit_path(course, unit), ld)]
-    out.append(f'<p class="cur-eyebrow"><a href="/shop.html">All courses</a> / '
-               f'<a href="/{course_path(course)}">{esc(course["name"])}</a> / {esc(crumb)}</p>')
-    out.append(f'<h1 class="cur-title">{esc(h1)}</h1>')
     choice = "Buy one part, or both parts together." if topics or not unit.get("bundle") else \
         "Buy one part, both parts together, or the whole unit."
     note = f" A {unit['note']}." if unit.get("note") else ""
-    out.append(f'<p class="cur-lead">{plural(n, "lesson")}.{esc(note)} Each lesson has Guided Notes with Teacher Notes and a Worksheet '
-               f'with a worked answer key. {choice}</p>')
-    cards = []
+    lead = (f"{plural(n, 'lesson')}.{note} Each lesson has Guided Notes with Teacher Notes and a Worksheet "
+            f"with a worked answer key. {choice}")
+    offers = []
     if unit.get("bundle"):
-        cards.append(f'<div class="cur-buycard"><h2>The whole unit</h2><p>All {n} lessons with the unit review and test.</p>'
-                     f'{buy_button(unit["bundle"], "Unit bundle on TPT", place, "cur-btn cur-btn-gold")}</div>')
+        offers.append(offer(buy_button(unit["bundle"], "Unit bundle on TPT", place, "cur-btn cur-btn-gold"),
+                            bundle_contents(unit)))
     if unit.get("test"):
-        cards.append(f'<div class="cur-buycard"><h2>Unit review and test</h2><p>A review and a test with answer keys.</p>'
-                     f'{buy_button(unit["test"], "Review and test", place)}</div>')
+        offers.append(offer(buy_button(unit["test"], "Review and test", place), "A review and a test, both with answer keys."))
     for b in unit.get("bundles", []):
-        cards.append(f'<div class="cur-buycard"><h2>Bundle</h2><p>{esc(b["title"])}</p>'
-                     f'{buy_button(b, "Bundle on TPT", place)}</div>')
-    if cards:
-        out.append('<div class="cur-buybar">' + "".join(cards) + "</div>")
-    out.append('<h2 class="cur-h2">Lessons</h2><ol class="cur-lessons">')
+        offers.append(offer(buy_button(b, "Bundle on TPT", place), b["title"]))
+    out.append(page_top(f'<a href="/shop.html">All courses</a> / <a href="/{course_path(course)}">{esc(course["name"])}</a> / '
+                        f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
+    out.append('<h2 class="cur-h2">Lessons</h2><p class="cur-note">Answers are included with both parts, as PDF and Word files. '
+               'Each price opens Teachers Pay Teachers (TPT), where you buy and download.</p><ol class="cur-lessons">')
     for l in unit["lessons"]:
-        out.append(f'<li class="cur-lesson"><div class="cur-lesson-name"><span class="cur-lesson-num">{esc(l["num"])}</span>'
-                   f'{esc(l["name"])}</div><div class="cur-lesson-buy">'
-                   f'{buy_button(l["notes"], "Guided Notes", place, "cur-btn cur-btn-small")}'
-                   f'{buy_button(l["worksheet"], "Worksheet", place, "cur-btn cur-btn-small")}'
-                   f'{buy_button(l["pair"], "Both", place, "cur-btn cur-btn-small cur-btn-gold")}</div></li>')
+        number = picture_id(l)
+        same = f' data-buy="{number}"' if number else ""  # the viewer copies these buttons
+        out.append(f'<li class="cur-lesson{" has-picture" if number else ""}">{shot(l)}'
+                   f'<h3><span class="cur-lesson-num">{esc(l["num"])}</span>{esc(l["name"])}</h3>'
+                   f'<div class="cur-lesson-buy"{same}>'
+                   f'{buy_button(l["notes"], "Guided Notes", place)}'
+                   f'{buy_button(l["worksheet"], "Worksheet", place)}'
+                   f'{buy_button(l["pair"], "Notes + Worksheet", place, "cur-btn cur-btn-gold")}</div></li>')
     out.append("</ol>")
     nav = ['<div class="cur-pager" role="navigation" aria-label="Units">']
     if prev_u:
@@ -290,43 +412,61 @@ def unit_page(course, unit, prev_u, next_u):
     return "".join(out)
 
 
-def write_shop_cards(cat, shop="shop.html"):
-    start, end = "<!-- BUILD:COURSES:START -->", "<!-- BUILD:COURSES:END -->"
-    with open(shop, encoding="utf-8") as f:
+def fill(path, name, content):
+    """Replace what sits between <!-- BUILD:name:START --> and <!-- BUILD:name:END -->."""
+    start, end = f"<!-- BUILD:{name}:START -->", f"<!-- BUILD:{name}:END -->"
+    with open(path, encoding="utf-8") as f:
         src = f.read()
     if start not in src or end not in src:
-        print("  shop.html has no course markers; skipping cards")
+        print(f"  {path} has no {name} markers; skipping")
         return
-    cards = []
-    for band, title in (("middle", "Middle school: 6th, 7th and 8th grade"), ("high", "High school: 9th to 12th grade")):
-        cards.append(f'<h3 class="cur-band">{esc(title)}</h3><div class="cur-courses">')
-        for c in cat["courses"]:
-            if (GRADE_BAND.get(c["key"]) or "high") != band:
-                continue
-            n = lesson_count(c)
-            fy = c.get("full_year")
-            price = f"Full year {price_text(fy)} on TPT" if fy else "Single lessons and bundles"
-            what = (f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}" if not is_topic_group(c)
-                    else plural(n, "lesson"))
-            cards.append(f'<a class="cur-course" href="/{course_path(c)}"><span class="cur-course-grade">'
-                         f'{esc(GRADE_LABEL.get(c["key"], "High school"))}</span><h3>{esc(c["name"])}</h3>'
-                         f'<p>{esc(what)}</p><p>{esc(price)}</p><span class="cur-course-go">See every lesson &rarr;</span></a>')
-        cards.append("</div>")
     i, j = src.index(start) + len(start), src.index(end)
-    src = src[:i] + "\n" + "".join(cards) + "\n" + src[j:]
-    with open(shop, "w", encoding="utf-8") as f:
-        f.write(src)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(src[:i] + content + src[j:])
+
+
+def course_card(c, level, short=False):
+    """One course with a picture from a real lesson. level is its heading level on that page."""
+    n = lesson_count(c)
+    fy = c.get("full_year")
+    _, cover = course_cover(c)
+    pic = (f'<div class="cur-course-shot"><img src="/{PICTURES_URL}/{picture_id(cover)}/thumb.webp" '
+           f'alt="From the lesson {esc(cover["name"])}" width="480" height="300" loading="lazy" decoding="async"></div>') if cover else ""
+    what = plural(n, "lesson") if short or is_topic_group(c) else f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}"
+    price = f"<p>Full year {esc(price_text(fy))}</p>" if fy else "<p>Single lessons and bundles</p>"
+    go = "" if short else '<span class="cur-course-go">See every lesson <span aria-hidden="true">&rarr;</span></span>'
+    wide = "" if fy else " is-wide"
+    return (f'<a class="cur-course{wide}" href="/{course_path(c)}">{pic}<div class="cur-course-text"><h{level}>{esc(c["name"])}</h{level}>'
+            f'<p>{esc(what)}</p>{"" if short else price}{go}</div></a>')
+
+
+def write_course_cards(cat):
+    cards = []
+    for band, title in (("middle", "Middle school"), ("high", "High school")):
+        group = [c for c in cat["courses"] if (GRADE_BAND.get(c["key"]) or "high") == band]
+        cards.append(f'<h3 class="cur-band">{title}</h3><div class="cur-courses">' + "".join(course_card(c, 4) for c in group) + "</div>\n")
+    fill("shop.html", "COURSES", "\n" + "".join(cards))
+    full = [c for c in cat["courses"] if c.get("full_year")]
+    fill("index.html", "COURSES", '\n<div class="cur-courses">' + "".join(course_card(c, 4, short=True) for c in full) + "</div>\n")
+    words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
+    count = f"{words[len(full)] if len(full) < len(words) else len(full)} full-year courses"
+    for path in ("shop.html", "index.html"):  # the count can never fall behind the cards again
+        fill(path, "COUNT", count)
 
 
 def filter_rows(cat):
     rows, seen = [], set()
 
     def add(x, course, unit=None, lesson=None):
+        """lesson: the lesson this is a part of, for its picture."""
         if not x or x["id"] in seen:
             return
         seen.add(x["id"])
-        rows.append({"t": x["title"], "u": tpt_link(x, "shop-filter"), "p": price_text(x), "k": x["kind"],
-                     "c": course, "n": unit, "g": grades})
+        row = {"t": x["title"], "u": tpt_link(x, "shop-filter"), "p": price_text(x), "k": x["kind"],
+               "c": course, "n": unit, "g": grades}
+        if lesson and picture_id(lesson):
+            row["i"], row["l"] = picture_id(lesson), lesson["name"]
+        rows.append(row)
 
     for c in cat["courses"]:
         grades = COURSE_GRADES.get(c["key"], ["High school"])
@@ -338,7 +478,7 @@ def filter_rows(cat):
                 add(b, c["name"])
             for l in u["lessons"]:
                 for x in (l["notes"], l["worksheet"], l["pair"]):
-                    add(x, c["name"], u["num"])
+                    add(x, c["name"], u["num"], l)
         for x in c["extras"]:
             add(x, c["name"])
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
@@ -364,6 +504,11 @@ def build():
         cat = json.load(f)
     urls = []
     os.makedirs(OUT_DIR, exist_ok=True)
+    home = {(c["slug"], u["num"]): u["lessons"] for c in cat["courses"] for u in c["units"]}
+    for course in cat["courses"]:
+        for u in course["units"]:
+            if u.get("ref"):  # taught in another course: show a picture from there
+                u["shared"] = home.get((u["ref"]["course_slug"], u["ref"]["unit"]), [])
     for course in cat["courses"]:
         os.makedirs(os.path.join(OUT_DIR, course["slug"]), exist_ok=True)
         with open(course_path(course), "w", encoding="utf-8") as f:
@@ -376,10 +521,13 @@ def build():
             with open(unit_path(course, u), "w", encoding="utf-8") as f:
                 f.write(unit_page(course, u, units[i - 1] if i else None, units[i + 1] if i + 1 < len(units) else None))
             urls.append((f"{SITE}/{unit_path(course, u)}", "weekly", "0.7"))
-    write_shop_cards(cat)
+    write_course_cards(cat)
     rows = filter_rows(cat)
     with open(os.path.join(OUT_DIR, "catalog.json"), "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
+    bare = sum(1 for c in cat["courses"] for u in c["units"] for l in u["lessons"] if not picture_id(l))
+    if bare:
+        print(f"  {bare} lessons have no pictures yet (run make_lesson_pictures.py)")
     print(f"  wrote {len(cat['courses'])} course pages, {len(urls) - len(cat['courses'])} unit pages, "
           f"{len(rows)} catalog rows")
     return urls

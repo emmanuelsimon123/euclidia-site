@@ -1,0 +1,104 @@
+// "Look inside": the real first page of each part of a lesson, from any link marked data-look.
+// Without JavaScript the same link simply opens the picture of the student notes.
+(function () {
+  if (!('HTMLDialogElement' in window)) return;
+  const PAGES = [['notes', 'Student notes'], ['teacher', 'Teacher notes'], ['worksheet', 'Worksheet'], ['key', 'Answer key']];
+  let dialog, page, image, title, buy, next, zoom, tabs, current, before;
+
+  function build() {
+    dialog = document.createElement('dialog');
+    dialog.className = 'look';
+    dialog.setAttribute('aria-labelledby', 'look-title');
+    dialog.innerHTML = '<div class="look-bar"><h2 id="look-title"></h2><button type="button" class="look-close">Close <span aria-hidden="true">×</span></button></div>' +
+      '<div class="look-page" tabindex="0" aria-label="Lesson page"><img alt="" width="800" height="1149"></div>' +
+      '<div class="look-side"><div class="look-tabs" role="group" aria-label="Part of the lesson"></div>' +
+      '<p>This is page 1 of each part, exactly as it prints.</p>' +
+      '<div class="look-foot"><button type="button" class="look-zoom">Zoom in</button><button type="button" class="look-next"></button><div class="look-buy"></div></div></div>';
+    document.body.appendChild(dialog);
+    page = dialog.querySelector('.look-page');
+    image = dialog.querySelector('img');
+    title = dialog.querySelector('h2');
+    buy = dialog.querySelector('.look-buy');
+    next = dialog.querySelector('.look-next');
+    zoom = dialog.querySelector('.look-zoom');
+    tabs = PAGES.map(([key, label]) => {
+      const tab = document.createElement('button');
+      tab.type = 'button';
+      tab.textContent = label;
+      tab.addEventListener('click', () => show(key));
+      dialog.querySelector('.look-tabs').append(tab);
+      return tab;
+    });
+    dialog.querySelector('.look-close').addEventListener('click', () => dialog.close());
+    zoom.addEventListener('click', () => setZoom(!page.classList.contains('is-zoomed')));
+    next.addEventListener('click', () => { const link = following(); if (link) open(link, current.key); });
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      if (page.classList.contains('is-zoomed')) return;
+      const at = PAGES.findIndex(p => p[0] === current.key) + (event.key === 'ArrowRight' ? 1 : -1);
+      if (PAGES[at]) { event.preventDefault(); show(PAGES[at][0]); }
+    });
+    dialog.addEventListener('close', () => {
+      document.documentElement.style.overflow = before;
+      if (current.link.isConnected) current.link.focus({ preventScroll: true });
+    });
+  }
+
+  function setZoom(on) {
+    page.classList.toggle('is-zoomed', on);
+    zoom.textContent = on ? 'Fit page' : 'Zoom in';
+  }
+
+  function show(key) {
+    current.key = key;
+    const label = PAGES.find(p => p[0] === key)[1];
+    image.src = '/images/lessons/' + current.link.dataset.look + '/' + key + '.webp';
+    image.alt = label + ', page 1: ' + current.link.dataset.name;
+    tabs.forEach((tab, i) => tab.setAttribute('aria-pressed', String(PAGES[i][0] === key)));
+    page.scrollTop = 0;
+    page.scrollLeft = 0;
+  }
+
+  // On a unit page and in search results the next lesson down the list is one click away.
+  function following() {
+    const list = [...document.querySelectorAll('.cur-lesson [data-look]')];
+    const same = list.indexOf(current.link);
+    const at = same !== -1 ? same : list.findIndex(link => link.dataset.look === current.link.dataset.look);
+    return at === -1 ? null : list[at + 1] || null;
+  }
+
+  function open(link, key) {
+    current = { link, key };
+    title.textContent = link.dataset.name;
+    buy.textContent = '';
+    // Buy buttons come from the lesson's own row, so names and prices can never drift apart.
+    const row = [...document.querySelectorAll('[data-buy]')].find(el => el.dataset.buy === link.dataset.look);
+    if (row) row.querySelectorAll('a').forEach(a => buy.append(a.cloneNode(true)));
+    if (link.dataset.more) {
+      const more = document.createElement('a');
+      more.className = 'cur-btn cur-btn-gold';
+      more.href = link.dataset.more;
+      more.textContent = link.dataset.moreLabel;
+      if (more.hostname !== location.hostname) { more.target = '_blank'; more.rel = 'noopener'; }
+      buy.append(more);
+    }
+    const after = following();
+    next.hidden = !after;
+    if (after) next.textContent = 'Next: ' + after.dataset.name + ' →';
+    setZoom(false);
+    show(key);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[data-look]');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    if (!dialog) build();
+    open(link, link.dataset.page || 'notes');
+    before = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    dialog.showModal();
+    dialog.querySelector('.look-close').focus();
+  });
+})();

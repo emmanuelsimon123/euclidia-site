@@ -1,0 +1,131 @@
+/* The playable first screen. Scenery is the game's own art. */
+.climb-hero { --ink:#172c3b; --card:300px; position:relative; height:clamp(680px,100svh,1040px); overflow:hidden; background:#7fd0f7; color:var(--ink); isolation:isolate; }
+.climb-scene { position:absolute; inset:0; z-index:-1; overflow:hidden; container-type:size; --floor:22cqh; --gap:47cqh; --size:clamp(130px,25cqh,230px); }
+.climb-sky { position:absolute; inset:0; background-size:cover; background-position:center bottom; transform:scale(1.16); will-change:transform,opacity; }
+.climb-woods { background-image:url('images/climb/bg-woods.webp'); }
+.climb-frost,.climb-cloud { opacity:0; }
+.is-loaded .climb-frost { background-image:url('images/climb/bg-frost.webp'); }
+.is-loaded .climb-cloud { background-image:url('images/climb/bg-cloud.webp'); }
+.climb-view,.climb-world { position:absolute; inset:0; }
+.climb-world { will-change:transform; }
+/* Each stage is a point on the top surface of its ledge. */
+.climb-stage { position:absolute; width:0; height:0; left:var(--x); bottom:calc(var(--floor) + var(--n) * var(--gap)); }
+.climb-stage img,.climb-spot { position:absolute; max-width:none; }
+.stage-0 { --n:0; --x:74cqw; --w:46cqw; }
+.stage-1 { --n:1; --x:79cqw; --w:37cqw; }
+.stage-2 { --n:2; --x:69cqw; --w:34cqw; }
+.stage-3 { --n:3; --x:74cqw; --w:44cqw; }
+.climb-ledge { width:var(--w); height:auto; left:0; top:0; transform:translate(-50%,-9.4%); }
+.stage-0 .climb-ledge { transform:translate(-50%,-24.7%); }
+.stage-2 .climb-ledge,.stage-3 .climb-ledge { transform:translate(-50%,-32%); }
+.climb-spot { left:calc(var(--w) * -.16); top:0; }
+.stage-1 .climb-spot,.stage-1 .climb-gem { left:calc(var(--w) * -.12); }
+.stage-3 .climb-spot { left:calc(var(--w) * -.22); }
+.climb-landmark,.climb-prop,.climb-flag { width:auto; bottom:-4px; transform:translateX(-50%); }
+.climb-landmark { height:calc(var(--size) * 1.75); left:calc(var(--w) * .25); }
+.stage-1 .climb-landmark { height:calc(var(--size) * 1.35); }
+.stage-3 .climb-landmark { height:calc(var(--size) * 1.7); left:calc(var(--w) * .27); }
+.prop-far { height:calc(var(--size) * .95); left:calc(var(--w) * -.36); }
+.prop-near { height:calc(var(--size) * .4); left:calc(var(--w) * .1); }
+.stage-1 .prop-near { height:calc(var(--size) * .62); left:calc(var(--w) * -.4); }
+.stage-2 .prop-far { height:calc(var(--size) * .8); left:calc(var(--w) * .3); }
+.climb-flag { height:calc(var(--size) * 1.15); left:calc(var(--w) * .04); }
+.climb-gem { width:calc(var(--size) * .24); height:auto; left:calc(var(--w) * -.16); bottom:calc(var(--size) * .42); transform:translateX(-50%); transition:opacity .2s,scale .25s; }
+.is-taken .climb-gem { opacity:0; scale:1.8; }
+.climb-butterfly { width:calc(var(--size) * .34); height:auto; left:calc(var(--w) * .12); bottom:calc(var(--size) * 1.05); }
+/* The character is placed by its feet. */
+.climb-character { position:absolute; left:calc(var(--x) - var(--w) * .16); bottom:var(--floor); width:0; height:0; }
+.is-live .climb-character { left:0; top:0; bottom:auto; }
+.climb-body { position:absolute; left:calc(var(--size) * -.5); bottom:-2px; width:var(--size); height:var(--size); transform-origin:50% 100%; transition:transform .16s ease-out; }
+.climb-body img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:50% 100%; opacity:0; }
+[data-pose="idle"] .pose-idle,[data-pose="jump"] .pose-jump,[data-pose="cheer"] .pose-cheer,[data-pose="oops"] .pose-oops { opacity:1; }
+.climb-character.is-left .climb-body { scale:-1 1; }
+.climb-character.is-crouched .climb-body { transform:scale(1.14,.8); }
+.climb-character.is-landing .climb-body { transform:scale(1.18,.78); }
+.climb-spark { position:absolute; width:30px; height:30px; background:url('images/climb/particle-spark.webp') center/contain no-repeat; pointer-events:none; }
+.climb-air { position:absolute; inset:0; pointer-events:none; }
+.climb-air i { position:absolute; top:-6%; left:calc(46% + var(--i,1) * 3.9%); width:22px; height:22px; opacity:0; background:url('images/climb/particle-leaf.webp') center/contain no-repeat; }
+[data-step="1"] .climb-air i { background-image:url('images/climb/particle-snowflake.webp'); }
+[data-step="2"] .climb-air i,[data-step="3"] .climb-air i { background-image:url('images/climb/particle-petal.webp'); }
+/* Words and the question card. */
+.climb-layout { height:100%; padding-top:calc(76px + clamp(18px,6.6vh,84px)); display:flex; flex-direction:column; justify-content:flex-start; align-items:flex-start; gap:clamp(16px,2.8vh,30px); }
+.climb-hero::before { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#eaf8ffcc 0%,#eaf8ff80 32%,#eaf8ff00 56%); pointer-events:none; }
+.climb-copy { max-width:560px; }
+.climb-copy .eyebrow { color:#1d3b50; margin-bottom:clamp(8px,1.6vh,18px); }
+.climb-copy h1 { font:400 clamp(3rem,min(6.2vw,10.4vh),6rem)/1.02 'Playfair Display',serif; letter-spacing:-.045em; color:#102536; margin-bottom:clamp(10px,1.8vh,20px); }
+.climb-copy h1 em { font-weight:600; color:#ffcf5c; padding-right:.06em;
+ text-shadow:0.055em 0.000em 0 #172c3b,0.053em 0.014em 0 #172c3b,0.048em 0.027em 0 #172c3b,0.039em 0.039em 0 #172c3b,0.028em 0.048em 0 #172c3b,0.014em 0.053em 0 #172c3b,0.000em 0.055em 0 #172c3b,-0.014em 0.053em 0 #172c3b,-0.027em 0.048em 0 #172c3b,-0.039em 0.039em 0 #172c3b,-0.048em 0.027em 0 #172c3b,-0.053em 0.014em 0 #172c3b,-0.055em 0.000em 0 #172c3b,-0.053em -0.014em 0 #172c3b,-0.048em -0.028em 0 #172c3b,-0.039em -0.039em 0 #172c3b,-0.028em -0.048em 0 #172c3b,-0.014em -0.053em 0 #172c3b,-0.000em -0.055em 0 #172c3b,0.014em -0.053em 0 #172c3b,0.028em -0.048em 0 #172c3b,0.039em -0.039em 0 #172c3b,0.048em -0.028em 0 #172c3b,0.053em -0.014em 0 #172c3b; }
+.climb-lede { max-width:440px; font-size:1.0625rem; line-height:1.55; color:#1c3547; font-weight:500; }
+.climb-actions { display:flex; flex-wrap:wrap; align-items:center; gap:14px 24px; margin-top:clamp(12px,2vh,22px); }
+.climb-link { color:#102536; font-weight:600; font-size:.9375rem; text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:2px; padding-block:10px; }
+.climb-card { position:relative; width:min(440px,100%); background:#fffdf6; border:3px solid var(--ink); border-radius:16px; box-shadow:0 7px 0 var(--ink); padding:18px 22px 18px; }
+.climb-top { display:flex; justify-content:space-between; align-items:center; font-size:.8125rem; font-weight:700; color:#5a4a86; margin-bottom:8px; }
+.climb-progress { display:flex; gap:6px; }
+.climb-progress i { width:26px; height:9px; border:2px solid var(--ink); border-radius:6px; background:#fff; transition:background .3s; }
+.climb-progress i.is-done { background:#3fc35b; }
+.climb-ask { font:600 1.125rem/1.35 'DM Sans',sans-serif; color:var(--ink); }
+.climb-ask:focus { outline:none; }
+.climb-math { font:700 clamp(1.5rem,3.6vh,2rem)/1.25 'DM Sans',sans-serif; letter-spacing:-.01em; color:var(--ink); }
+.climb-figure { position:absolute; right:22px; top:42px; width:99px; height:63px; overflow:visible; }
+.climb-figure[hidden] { display:none; }
+.climb-figure path { fill:#cdb8f2; stroke:var(--ink); stroke-width:3; stroke-linejoin:round; }
+.climb-figure .climb-height { fill:none; stroke-width:2; }
+.climb-figure text { font:700 17px 'DM Sans',sans-serif; fill:var(--ink); }
+.climb-choices { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:12px 0 14px; }
+.climb-choices button { min-height:54px; border:3px solid var(--ink); border-radius:12px; background:#ffd166; color:#102536; font:700 1.375rem 'DM Sans',sans-serif; box-shadow:0 5px 0 var(--ink); cursor:pointer; }
+.climb-choices button:active,.climb-choices button.is-right,.climb-choices button.is-wrong { translate:0 4px; box-shadow:0 1px 0 var(--ink); }
+.climb-choices button[aria-disabled="true"] { cursor:default; }
+.climb-choices .is-right { background:#58d36f; }
+.climb-choices .is-wrong { background:#e9e4da; color:#6b6b6b; text-decoration:line-through; }
+.climb-card :focus-visible { outline:3px solid #5b32b4; outline-offset:3px; }
+.climb-say { min-height:1.5em; font-size:.9375rem; line-height:1.5; color:#46555f; }
+.climb-say.is-hint { color:#9a2c1d; font-weight:600; }
+.climb-say.is-yes { color:#1a6b32; font-weight:600; }
+.climb-play { display:flex; justify-content:space-between; margin:12px 0 16px; padding:13px 18px; border:3px solid var(--ink); border-radius:12px; background:#ffd166; color:#102536; font-weight:700; text-decoration:none; box-shadow:0 5px 0 var(--ink); }
+.climb-play:active { translate:0 4px; box-shadow:0 1px 0 var(--ink); }
+.climb-tools { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.climb-tools a { display:flex; align-items:center; justify-content:center; min-height:48px; padding:6px; border:2px solid var(--ink); border-radius:10px; color:var(--ink); background:#fff; font-size:.875rem; font-weight:600; text-align:center; text-decoration:none; }
+.climb-tools a:hover { background:#eef8ff; }
+.climb-again { margin:-10px 0; padding:10px 0; min-height:44px; flex:none; background:none; border:0; color:#46555f; font:600 .875rem 'DM Sans',sans-serif; cursor:pointer; }
+@media(prefers-reduced-motion:no-preference) {
+ [data-pose="idle"] .climb-body { animation:climb-breathe 2.6s ease-in-out infinite; }
+ [data-pose="cheer"] .climb-body { animation:climb-hop .46s ease-out 2; }
+ [data-pose="oops"] .climb-body { animation:climb-wobble .5s ease-in-out 2; }
+ .climb-gem { animation:climb-float 2.2s ease-in-out infinite; }
+ .climb-butterfly { animation:climb-flutter 5s ease-in-out infinite; }
+ .climb-air i { animation:climb-fall linear infinite; }
+ .climb-air i:nth-child(3n+1) { --i:1; animation-duration:11s; } .climb-air i:nth-child(3n+2) { animation-duration:14s; } .climb-air i:nth-child(3n) { animation-duration:9s; }
+ .climb-air i:nth-child(1){--i:.5;animation-delay:-2s}.climb-air i:nth-child(2){--i:1.6;animation-delay:-9s}.climb-air i:nth-child(3){--i:2.7;animation-delay:-5s}.climb-air i:nth-child(4){--i:3.9;animation-delay:-7s}.climb-air i:nth-child(5){--i:5;animation-delay:-1s}.climb-air i:nth-child(6){--i:6.1;animation-delay:-8s}.climb-air i:nth-child(7){--i:7;animation-delay:-4s}.climb-air i:nth-child(8){--i:8.1;animation-delay:-12s}.climb-air i:nth-child(9){--i:9;animation-delay:-3s}.climb-air i:nth-child(10){--i:9.9;animation-delay:-6s}.climb-air i:nth-child(11){--i:11;animation-delay:-10s}.climb-air i:nth-child(12){--i:11.9;animation-delay:-2.5s}.climb-air i:nth-child(13){--i:12.8;animation-delay:-8.5s}.climb-air i:nth-child(14){--i:13.6;animation-delay:-5.5s}
+ .is-away * { animation-play-state:paused!important; }
+}
+@keyframes climb-breathe { 50% { transform:scale(1.025,.965); } }
+@keyframes climb-hop { 50% { transform:translateY(-16%) scale(.97,1.05); } }
+@keyframes climb-wobble { 25% { transform:rotate(-7deg); } 75% { transform:rotate(7deg); } }
+@keyframes climb-float { 50% { translate:0 -10px; } }
+@keyframes climb-flutter { 25% { translate:26px -18px; } 50% { translate:52px 4px; } 75% { translate:20px 14px; } }
+@keyframes climb-fall { 0% { transform:translate(0,0) rotate(0); opacity:0; } 8% { opacity:.9; } 90% { opacity:.9; } 100% { transform:translate(60px,112vh) rotate(300deg); opacity:0; } }
+@media(min-width:801px) and (max-height:770px) and (orientation:landscape) { .climb-copy .eyebrow { display:none; } .climb-actions .ink-button { padding-block:12px; } }
+@media(max-width:800px), (max-width:1100px) and (orientation:portrait) {
+ .climb-hero { height:auto; min-height:max(100svh,700px); display:flex; }
+ .climb-scene { --floor:calc(var(--card) + 74px); --gap:235px; --size:clamp(104px,min(34cqw,17cqh),170px); }
+ .stage-0 { --x:50cqw; --w:96cqw; } .stage-1 { --x:56cqw; --w:80cqw; } .stage-2 { --x:44cqw; --w:80cqw; } .stage-3 { --x:50cqw; --w:92cqw; }
+ .climb-landmark { height:calc(var(--size) * 1.35); } .stage-3 .climb-landmark { height:calc(var(--size) * 1.4); }
+ .climb-hero::before { background:linear-gradient(180deg,#eaf8ffd9 0%,#eaf8ff99 34%,#eaf8ff00 52%); }
+ .climb-layout { height:auto; padding-top:92px; padding-bottom:26px; justify-content:space-between; gap:clamp(174px,27svh,330px); }
+ .climb-air i { left:calc(var(--i,1) * 7%); }
+ .climb-view,.climb-air { -webkit-mask-image:linear-gradient(180deg,#0000 calc(var(--copy,260px) - 6px),#000 calc(var(--copy,260px) + 56px)); mask-image:linear-gradient(180deg,#0000 calc(var(--copy,260px) - 6px),#000 calc(var(--copy,260px) + 56px)); }
+ .climb-copy .eyebrow,.climb-more { display:none; }
+ /* The next ledge appears when the jump begins, so nothing shows through behind the buttons. */
+ .climb-stage { opacity:0; transition:opacity .22s; }
+ .climb-stage.is-near { opacity:1; }
+ .climb-lede { font-size:.9375rem; line-height:1.45; }
+ .climb-copy h1 { font-size:clamp(2.5rem,12vw,4rem); }
+ .climb-actions { margin-top:10px; gap:6px 20px; }
+ .climb-link { font-size:.875rem; }
+ .climb-actions .ink-button { padding:11px 16px; }
+ .climb-card { width:100%; max-width:520px; margin-inline:auto; padding:14px 16px; }
+ .climb-figure { right:16px; top:38px; }
+ .climb-math { font-size:1.4375rem; }
+ .climb-tools a { font-size:.8125rem; padding:4px; }
+}
+@media(max-width:359px) { .climb-figure { display:none; } }

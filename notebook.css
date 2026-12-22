@@ -104,3 +104,4 @@ main code { overflow-wrap:anywhere; }
 }
 @media(max-width:600px){.lesson-gallery{padding:16px}.lesson-page{height:290px;padding:14px}.preview-choices button{padding:10px;font-size:.8125rem}.preview-toolbar{padding:12px;gap:10px}.preview-toolbar h2{font-size:1rem}.preview-toolbar button{padding:10px}.preview-scroll{padding:10px}.preview-original{margin:14px}}
 .notebook-hero :focus-visible,.lesson-gallery :focus-visible,.preview-dialog :focus-visible { outline-color:#172c3b; }
+.ap-line { max-width:1216px; margin:0 auto; padding:0 24px 40px; font-size:.8125rem; line-height:1.55; color:var(--text-dim); text-align:center; }
