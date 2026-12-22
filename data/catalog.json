@@ -2698,6 +2698,14 @@
      "list_price": 25.0,
      "url": "https://www.teacherspayteachers.com/Product/Math-Sub-Plans-6th-Grade-Bundle-5-No-Prep-Lessons-Answer-Keys-18459832",
      "kind": "sub_plans"
+    },
+    {
+     "id": "18910934",
+     "title": "6th Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+     "price": 3.5,
+     "list_price": 3.5,
+     "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18910934",
+     "kind": "winter"
     }
    ],
    "full_year": {
@@ -5516,18 +5524,10 @@
     },
     {
      "id": "18526246",
-     "title": "7th Grade Math Winter Break Packet | Self-Checking Semester 1 Review + Key",
+     "title": "Snow Day Packet | Math Review After Winter Break | 7th Grade Self-Checking + Key",
      "price": 3.5,
      "list_price": 3.5,
-     "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-Winter-Break-Packet-Self-Checking-Semester-1-Review-Key-18526246",
-     "kind": "winter"
-    },
-    {
-     "id": "18526545",
-     "title": "Winter Break Packet Math Bundle | 7th Grade, 8th Grade and Algebra 1 Review",
-     "price": 5.25,
-     "list_price": 5.25,
-     "url": "https://www.teacherspayteachers.com/Product/Winter-Break-Packet-Math-Bundle-7th-Grade-8th-Grade-and-Algebra-1-Review-18526545",
+     "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Math-Review-After-Winter-Break-7th-Grade-Self-Checking-Key-18526246",
      "kind": "winter"
     }
    ],
@@ -8482,10 +8482,10 @@
     },
     {
      "id": "18526519",
-     "title": "8th Grade Math Winter Break Packet | Self-Checking Semester 1 Review + Key",
+     "title": "Snow Day Packet | Math Review After Winter Break | 8th Grade Self-Checking + Key",
      "price": 3.5,
      "list_price": 3.5,
-     "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-Winter-Break-Packet-Self-Checking-Semester-1-Review-Key-18526519",
+     "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Math-Review-After-Winter-Break-8th-Grade-Self-Checking-Key-18526519",
      "kind": "winter"
     }
    ],
@@ -12095,11 +12095,27 @@
      "kind": "sub_plans"
     },
     {
+     "id": "18526545",
+     "title": "Snow Day Packet Bundle | Math Review After Winter Break | 7th, 8th, Algebra 1",
+     "price": 5.25,
+     "list_price": 5.25,
+     "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Bundle-Math-Review-After-Winter-Break-7th-8th-Algebra-1-18526545",
+     "kind": "winter"
+    },
+    {
+     "id": "18911240",
+     "title": "Snow Day Packet Bundle | Math Review After Winter Break | High School Math",
+     "price": 5.25,
+     "list_price": 5.25,
+     "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Bundle-Math-Review-After-Winter-Break-High-School-Math-18911240",
+     "kind": "winter"
+    },
+    {
      "id": "18526257",
-     "title": "Algebra 1 Winter Break Packet | Self-Checking Midterm Review + Answer Key",
+     "title": "Snow Day Packet | Math Review After Winter Break | Algebra 1 Self-Checking + Key",
      "price": 3.5,
      "list_price": 3.5,
-     "url": "https://www.teacherspayteachers.com/Product/Algebra-1-Winter-Break-Packet-Self-Checking-Midterm-Review-Answer-Key-18526257",
+     "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Math-Review-After-Winter-Break-Algebra-1-Self-Checking-Key-18526257",
      "kind": "winter"
     }
    ],
@@ -15019,6 +15035,14 @@
      "list_price": 25.0,
      "url": "https://www.teacherspayteachers.com/Product/Math-Sub-Plans-Geometry-Bundle-5-No-Prep-Lessons-Answer-Keys-18459802",
      "kind": "sub_plans"
+    },
+    {
+     "id": "18910952",
+     "title": "Geometry Snow Day Packet | Math Review After Winter Break + Answer Key",
+     "price": 3.5,
+     "list_price": 3.5,
+     "url": "https://www.teacherspayteachers.com/Product/Geometry-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18910952",
+     "kind": "winter"
     }
    ],
    "full_year": {
@@ -17796,6 +17820,14 @@
      "list_price": 25.0,
      "url": "https://www.teacherspayteachers.com/Product/Math-Sub-Plans-Algebra-2-Bundle-5-No-Prep-Lessons-Answer-Keys-18189160",
      "kind": "sub_plans"
+    },
+    {
+     "id": "18910971",
+     "title": "Algebra 2 Snow Day Packet | Math Review After Winter Break + Answer Key",
+     "price": 3.5,
+     "list_price": 3.5,
+     "url": "https://www.teacherspayteachers.com/Product/Algebra-2-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18910971",
+     "kind": "winter"
     }
    ],
    "full_year": {
@@ -19978,12 +20010,36 @@
  "more": {
   "k2": [
    {
+    "id": "18911367",
+    "title": "Groundhog Day Craft Bundle | Groundhog Day Math | Kindergarten, 1st, 2nd Grade",
+    "price": 4.12,
+    "list_price": 4.12,
+    "url": "https://www.teacherspayteachers.com/Product/Groundhog-Day-Craft-Bundle-Groundhog-Day-Math-Kindergarten-1st-2nd-Grade-18911367",
+    "kind": "bundle"
+   },
+   {
     "id": "18661554",
     "title": "Elf on the Shelf Letters and Daily Notes | Arrival and Goodbye | K, 1st, 2nd",
     "price": 3.25,
     "list_price": 3.25,
     "url": "https://www.teacherspayteachers.com/Product/Elf-on-the-Shelf-Letters-and-Daily-Notes-Arrival-and-Goodbye-K-1st-2nd-18661554",
     "kind": "christmas"
+   },
+   {
+    "id": "18911393",
+    "title": "FREE Groundhog Day Graph: Will He See His Shadow? | Groundhog Day Math K to 2nd",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Groundhog-Day-Graph-Will-He-See-His-Shadow-Groundhog-Day-Math-K-to-2nd-18911393",
+    "kind": "groundhog"
+   },
+   {
+    "id": "18911291",
+    "title": "Snow Day Packet Bundle | Math Review After Winter Break | K, 1st, 2nd Grade",
+    "price": 5.25,
+    "list_price": 5.25,
+    "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Bundle-Math-Review-After-Winter-Break-K-1st-2nd-Grade-18911291",
+    "kind": "winter"
    }
   ],
   "grade4": [
@@ -20850,6 +20906,14 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Strip-Diagram-Worksheets-and-Multi-Step-Story-Test-Unit-6-4th-Grade-Math-4OA-18815610",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911051",
+    "title": "4th Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911051",
+    "kind": "winter"
    }
   ],
   "grade1": [
@@ -20964,6 +21028,14 @@
     "list_price": 79.0,
     "url": "https://www.teacherspayteachers.com/Product/First-Grade-Math-Curriculum-Full-Year-Bundle-All-1st-Grade-Standards-18728091",
     "kind": "full_year"
+   },
+   {
+    "id": "18911138",
+    "title": "Groundhog Day Craft: Place Value Tens and Ones | Groundhog Day Math | 1st Grade",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Groundhog-Day-Craft-Place-Value-Tens-and-Ones-Groundhog-Day-Math-1st-Grade-18911138",
+    "kind": "groundhog"
    },
    {
     "id": "18727872",
@@ -21684,6 +21756,22 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/True-or-False-Equations-and-Facts-to-10-Check-Unit-2-1st-Grade-Math-1OA-18727624",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911106",
+    "title": "First Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/First-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911106",
+    "kind": "winter"
+   },
+   {
+    "id": "18911204",
+    "title": "Free First Grade Snow Day Packet | 2 Days of Color by Answer Math + Key",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/Free-First-Grade-Snow-Day-Packet-2-Days-of-Color-by-Answer-Math-Key-18911204",
+    "kind": "winter"
    }
   ],
   "grade2": [
@@ -21822,6 +21910,14 @@
     "list_price": 79.0,
     "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Curriculum-Full-Year-Bundle-All-2nd-Grade-Standards-18782278",
     "kind": "full_year"
+   },
+   {
+    "id": "18911153",
+    "title": "Groundhog Day Craft: Add and Subtract to 100 | Groundhog Day Math | 2nd Grade",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Groundhog-Day-Craft-Add-and-Subtract-to-100-Groundhog-Day-Math-2nd-Grade-18911153",
+    "kind": "groundhog"
    },
    {
     "id": "18782246",
@@ -22518,6 +22614,14 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Subtraction-Regrouping-Base-Ten-Blocks-Assessment-Unit-4-2nd-Grade-Math-2NBT-18781842",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911118",
+    "title": "2nd Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911118",
+    "kind": "winter"
    }
   ],
   "grade3": [
@@ -23384,6 +23488,14 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Two-Step-Word-Problems-Assessment-All-Operations-Unit-7-3rd-Grade-Math-3OA-18799422",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911034",
+    "title": "3rd Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911034",
+    "kind": "winter"
    }
   ],
   "grade5": [
@@ -24242,6 +24354,14 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Volume-Quiz-Cubes-Formulas-Composite-Unit-12-5th-Grade-Math-5MD-18899150",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911064",
+    "title": "5th Grade Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911064",
+    "kind": "winter"
    }
   ],
   "elementary": [
@@ -24292,6 +24412,14 @@
     "list_price": 0.0,
     "url": "https://www.teacherspayteachers.com/Product/FREE-Jeopardy-Template-Google-Slides-and-PowerPoint-Blank-Math-Review-Game-18822662",
     "kind": "other"
+   },
+   {
+    "id": "18911275",
+    "title": "Snow Day Packet Bundle | Math Review After Winter Break | 3rd, 4th, 5th Grade",
+    "price": 5.25,
+    "list_price": 5.25,
+    "url": "https://www.teacherspayteachers.com/Product/Snow-Day-Packet-Bundle-Math-Review-After-Winter-Break-3rd-4th-5th-Grade-18911275",
+    "kind": "winter"
    }
   ],
   "kindergarten": [
@@ -24382,6 +24510,14 @@
     "list_price": 79.0,
     "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Curriculum-Full-Year-Math-Bundle-All-K-Standards-18697751",
     "kind": "full_year"
+   },
+   {
+    "id": "18911132",
+    "title": "Groundhog Day Craft: Subtraction Within 10 | Groundhog Day Math | Kindergarten",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Groundhog-Day-Craft-Subtraction-Within-10-Groundhog-Day-Math-Kindergarten-18911132",
+    "kind": "groundhog"
    },
    {
     "id": "18697482",
@@ -24990,6 +25126,14 @@
     "list_price": 2.5,
     "url": "https://www.teacherspayteachers.com/Product/Subtraction-Within-10-Unit-Check-Kindergarten-Math-KOA-18697190",
     "kind": "unit_test"
+   },
+   {
+    "id": "18911090",
+    "title": "Kindergarten Snow Day Packet | Math Review After Winter Break + Answer Key",
+    "price": 3.5,
+    "list_price": 3.5,
+    "url": "https://www.teacherspayteachers.com/Product/Kindergarten-Snow-Day-Packet-Math-Review-After-Winter-Break-Answer-Key-18911090",
+    "kind": "winter"
    }
   ]
  }

@@ -33,7 +33,8 @@ KIND_LABEL = {
     "sub_plans": "Sub Plans",
     "bell_ringers": "Bell Ringers",
     "exam": "Exam",
-    "winter": "Winter Break Packet",
+    "winter": "Snow Day Packet",  # (2026-12-21: the winter break packets were renamed)
+    "groundhog": "Groundhog Day Activity",  # (2026-12-21)
     "christmas": "Christmas Activity",  # (owner 2026-12-06: games, color by number, crafts, escape rooms)
     "new_year": "New Year Activity",  # (2026-12-08: Welcome Back from Winter Break Math, New Years 2027)
     "other": "Resource",
