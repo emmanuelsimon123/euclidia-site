@@ -187,6 +187,14 @@
 .shelf-facts { list-style:none; margin:22px 0 28px; color:#172c3b; font-weight:500; line-height:1.5; }
 .shelf-facts li { padding:9px 0; border-top:1px solid #d5cdbf; }
 .shelf-facts li:last-child { border-bottom:1px solid #d5cdbf; }
+.shelf-quotes { padding-top:64px; }
+.quote-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 48px; border-top:1px solid #d5cdbf; border-bottom:1px solid #d5cdbf; }
+.shelf-quote { padding:26px 0 28px; }
+.shelf-quote + .shelf-quote { border-left:1px solid #d5cdbf; padding-left:48px; }
+.quote-stars { color:#94610a; letter-spacing:.14em; font-size:1rem; margin-bottom:10px; }
+.shelf-quote blockquote p { font:400 1.5rem/1.4 'Playfair Display',serif; color:#172c3b; text-wrap:balance; }
+.shelf-quote figcaption { margin-top:14px; color:#4c5a63; font-size:.9375rem; line-height:1.5; }
+.shelf-quote a { color:#172c3b; text-underline-offset:4px; }
 .shelf-actions { display:flex; flex-wrap:wrap; align-items:center; gap:16px 28px; }
 .lesson-shelf .cur-band { color:#172c3b; font-size:1.75rem; margin:0 0 20px; }
 .lesson-shelf .cur-courses { grid-template-columns:repeat(4,minmax(0,1fr)); }
@@ -199,7 +207,7 @@
 .tool-collection { padding:24px 0 28px; }
 .tool-collection .tool-feature:first-child { border-top:0; }
 .play-visual,.quiz-visual { background:#091525; }
-.play-visual { justify-self:center; width:100%; max-width:600px; }
+.play-visual { justify-self:center; width:100%; max-width:540px; }
 .feature-facts a { color:inherit; text-underline-offset:4px; text-decoration-color:#536571; }
 .quiz-feature { align-items:start; }
 @media(min-width:801px){.quiz-feature .feature-copy{position:sticky;top:112px}}
@@ -223,6 +231,11 @@
 @media(max-width:800px){
  .lesson-shelf { padding-bottom:52px; }
  .shelf-layout { grid-template-columns:minmax(0,1fr); gap:36px; padding:44px 0 44px; }
+ .shelf-quotes { padding-top:44px; }
+ .quote-pair { grid-template-columns:minmax(0,1fr); }
+ .shelf-quote { padding:22px 0; }
+ .shelf-quote + .shelf-quote { border-left:0; border-top:1px solid #d5cdbf; padding-left:0; }
+ .shelf-quote blockquote p { font-size:1.3rem; }
  .notebook-moment { padding-top:52px; }
  .notebook-moment .hero-layout { padding-bottom:52px; }
 }
