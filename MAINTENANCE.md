@@ -66,7 +66,8 @@ output, and it removes lesson pages for products that no longer exist.
 ## Lesson pictures ("Look inside")
 
 Every lesson row, unit, and course card shows a real page from that lesson.
-The pictures live in `images/lessons/<notes product number>/`.
+The pictures live in `images/lessons/<notes product number>/`. A kindergarten to
+5th grade lesson is one product, so its folder has that product's number.
 
 - New lessons work right away. They just have no picture until someone runs:
   `py make_lesson_pictures.py`, then `py build.py`
@@ -75,8 +76,26 @@ The pictures live in `images/lessons/<notes product number>/`.
 - It reads the `lesson-plan-generator` folder in "Euclidia Project", so it runs on
   the owner's computer, not on GitHub.
 - `py build.py` says how many lessons still have no pictures.
-- The course cards and the "Eight full-year courses" count on the homepage and
+- Kindergarten to 5th grade pictures come from the preview PDF that is already
+  public on TPT, so they carry its PREVIEW mark. The answer key is never shown.
+- The course cards and the "Fourteen full-year courses" count on the homepage and
   shop are filled in by `py build.py`. Do not edit them by hand.
+
+## Kindergarten to 5th grade courses
+
+Titles, prices, and links come from the store list (`data/catalog.json`), like
+every other course. The store list does not say which unit a K to 5 lesson
+belongs to, so `data/elementary_courses.json` does. It holds only unit names and
+TPT product numbers.
+
+To add a new K to 5 lesson, unit check, or bundle:
+
+1. Wait for the store list to update, so the new product is in `data/catalog.json`.
+2. Add its product number to the right unit in `data/elementary_courses.json`.
+3. Run `py make_lesson_pictures.py`, then `py build.py`.
+
+Until step 2 is done, the new lesson still shows on its course page under "More",
+and `py build.py` prints a line that names it.
 
 ---
 

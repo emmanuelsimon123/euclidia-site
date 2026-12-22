@@ -12,6 +12,16 @@ TPT product number of its Guided Notes:
   images/lessons/<id>/thumb.webp      the small picture in the lists, zoomed in on a
                                       graph, a diagram or the first worked example
 
+A kindergarten to 5th grade lesson is one listing, and its folder has other pages:
+
+  images/lessons/<id>/practice.webp   the first practice page
+  images/lessons/<id>/play.webp       the first page of the game, craft or activity
+  images/lessons/<id>/teacher.webp    the first teacher page
+  images/lessons/<id>/thumb.webp      as above
+
+They come from the preview PDF on TPT, so its PREVIEW mark is on them. A free lesson has no
+preview PDF, so its own pages are used. A page that is not in the preview is not shown.
+
 It also writes data/lesson_figures.json (how much is drawn in each lesson's best
 picture, 0 for none), which curriculum.py uses to pick good covers for the units.
 
@@ -27,13 +37,17 @@ The lesson files live in the lesson-plan-generator folder, two levels up. The si
 build does not need this script: the finished pictures are saved with the site.
 """
 
+import glob
 import json
 import os
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 
 import fitz  # PyMuPDF
 from PIL import Image
+
+import curriculum
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, "..", "..", "lesson-plan-generator")
@@ -41,6 +55,8 @@ LISTINGS = os.path.join(SOURCE, "tpt_listings")
 LEDGER = os.path.join(SOURCE, "course_plans", "ap_precalc", "ledger_ap.tsv")
 # Built outside tpt_listings; the folder of the same name there holds an older version that was never posted.
 ELSEWHERE = {"18460615": os.path.join(SOURCE, "course_plans", "std_dev_new")}
+# The K to 5 courses: their folder in course_plans, and how the posting log there names their lessons.
+ELEMENTARY = {"kindergarten": "k", "grade1": "g1", "grade2": "g2", "grade3": "g3", "grade4": "g4", "grade5": "g5"}
 FIGURES = os.path.join(HERE, "data", "lesson_figures.json")
 OUT = os.path.join(HERE, "images", "lessons")
 PAGES = {"notes": ("notes", "preview_lesson_notes.png"), "teacher": ("notes", "preview_teacher_notes.png"),
@@ -49,6 +65,8 @@ WIDTH, HEIGHT = 800, 1149  # one page, with the blank side margins trimmed
 THUMB = (480, 300)
 BLANK = 0.0014  # below this a picture is an empty grid, and the worked example says more
 ZOOM = 330  # how much of the 612 point page width a thumb shows
+THUMB_FROM = {"18697176": "practice"}  # K 6.7: its bingo card is blank until students fill it in
+MARGIN = 28  # points of blank paper at the sides that a thumb never shows
 
 
 def folders_by_product():
@@ -134,30 +152,123 @@ def make(job):
     return number, round(score * 10000), None
 
 
+def elementary_folders():
+    """TPT product number of a K to 5 lesson -> the folder with the files of its listing."""
+    found = {}
+    for course, short in ELEMENTARY.items():
+        for log in glob.glob(os.path.join(SOURCE, "course_plans", course, "POSTING_LOG.*")):
+            with open(log, encoding="utf-8") as f:
+                text = f.read()
+            for unit, lesson, number in re.findall(rf"\b{short}_(\d+)_(\d+)[\s|]+(\d{{8}})\b", text):
+                found[number] = os.path.join(SOURCE, "course_plans", course, "listing", f"lesson_{unit}_{lesson}")
+    return found
+
+
+def page_name(pdf_page):
+    """teacher, practice or play, from the heading of a K to 5 page. None for any other page."""
+    head = " ".join(b[4] for b in pdf_page.get_text("blocks") if b[1] < 110)
+    if re.search(r"\bLesson \d+\.\d+:", head):
+        return "teacher"
+    if re.search(r"answer key|finished", head, re.IGNORECASE):
+        return None
+    if re.search(r"\bPractice \d", head):
+        return "practice"
+    return "play" if re.search(r"\bPlay\s+\|", head) else None
+
+
+def elementary_view(pdf_page):
+    """(score, left, top) of the fullest part of a page for the thumb, in page points."""
+    dots = 0.5
+    pix = pdf_page.get_pixmap(dpi=round(72 * dots), colorspace=fitz.csGRAY)
+    gray = Image.frombytes("L", (pix.width, pix.height), pix.samples).point(lambda v: 255 if v < 170 else 0)
+    high = ZOOM * THUMB[1] / THUMB[0]
+    boxes = [d["rect"] for d in pdf_page.get_drawings() if d["rect"].width > 100 and d["rect"].height > 60 and d["rect"].y0 > 60]
+    best = None
+    for box in boxes or [fitz.Rect(MARGIN + 8, 100, 0, 0)]:
+        x = min(max(box.x0 - 8, MARGIN), 612 - MARGIN - ZOOM)
+        y = min(max(box.y0 - 8, 0), 792 - 40 - high)
+        part = gray.crop((round(x * dots), round(y * dots), round((x + ZOOM) * dots), round((y + high) * dots)))
+        quarters = [part.crop((c * part.width // 3, r * part.height // 2, (c + 1) * part.width // 3, (r + 1) * part.height // 2))
+                    for r in range(2) for c in range(3)]
+        ink = sorted(sum(q.histogram()[128:]) / (q.width * q.height) for q in quarters)
+        score = ink[1] + sum(ink) / len(ink)  # full everywhere beats one dark corner
+        if best is None or score > best[0]:
+            best = (score, x, y)
+    return best
+
+
+def make_elementary(job):
+    number, folder = job
+    own = glob.glob(os.path.join(folder, "euclidia_*.pdf"))
+    if len(own) != 1:
+        return number, None, f"{folder}: {len(own)} lesson files"
+    preview = os.path.join(folder, "preview.pdf")
+    with fitz.open(own[0]) as lesson, fitz.open(preview if os.path.exists(preview) else own[0]) as shown:
+        clean = {p.get_text().strip(): p.number for p in lesson}
+        pages = {}
+        for p in shown:
+            name = page_name(p)
+            if name and name not in pages:
+                pages[name] = p
+        if "practice" not in pages or "teacher" not in pages:
+            return number, None, f"{folder}: found only {', '.join(pages) or 'nothing'}"
+        out = os.path.join(OUT, number)
+        os.makedirs(out, exist_ok=True)
+        for name, p in pages.items():
+            pix = p.get_pixmap(dpi=200)
+            img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+            trim = round(img.width * 84 / 1700)
+            img.crop((trim, 0, img.width - trim, img.height)).resize((WIDTH, HEIGHT), Image.LANCZOS).save(
+                os.path.join(out, name + ".webp"), quality=30, method=5)
+        views = []
+        for name in ("practice", "play"):
+            if THUMB_FROM.get(number, name) != name:
+                continue
+            if name == "play" and views and views[0][0] > 0.02 and "Spinner" in pages.get(name, lesson[0]).get_text()[:200]:
+                continue  # the same few spinners return in many lessons
+            if name in pages:  # the thumb comes from the same page of the lesson itself, without the PREVIEW mark
+                same = clean.get(re.sub(r"\s*PREVIEW\s*$", "", pages[name].get_text()).strip())
+                if same is None:
+                    return number, None, f"{folder}: the {name} page of the preview is not in the lesson"
+                views.append((*elementary_view(lesson[same]), same))
+        score, x, y, same = max(views)
+        pix = lesson[same].get_pixmap(dpi=200, clip=fitz.Rect(x, y, x + ZOOM, y + ZOOM * THUMB[1] / THUMB[0]))
+        Image.frombytes("RGB", (pix.width, pix.height), pix.samples).resize(THUMB, Image.LANCZOS).save(
+            os.path.join(out, "thumb.webp"), quality=55, method=5)
+    return number, round(score * 1000), None
+
+
+def draw(job):
+    number, folder, elementary = job
+    return (make_elementary if elementary else make)((number, folder))
+
+
 def main():
-    with open(os.path.join(HERE, "data", "catalog.json"), encoding="utf-8") as f:
-        courses = json.load(f)["courses"]
-    lessons = {}
-    for course in courses:
+    os.chdir(HERE)  # curriculum.py reads data/ from here
+    lessons, young = {}, set()
+    for course in curriculum.load_catalog()["courses"]:
         for unit in course["units"]:
             for lesson in unit["lessons"]:
-                if lesson.get("notes"):
-                    lessons[lesson["notes"]["id"]] = lesson["name"]
-    folders = folders_by_product()
+                item = lesson.get("whole") or lesson.get("notes")
+                if item:
+                    lessons[item["id"]] = lesson["name"]
+                if lesson.get("whole"):
+                    young.add(item["id"])
+    folders = {**folders_by_product(), **elementary_folders()}
     redo = "--all" in sys.argv
     jobs, unknown = [], []
     for number, name in lessons.items():
         if number not in folders:
             unknown.append(f"{name} ({number})")
         elif redo or not os.path.exists(os.path.join(OUT, number, "thumb.webp")):
-            jobs.append((number, folders[number]))
+            jobs.append((number, folders[number], number in young))
     problems, figures = [], {}
     if os.path.exists(FIGURES) and not redo:
         with open(FIGURES, encoding="utf-8") as f:
             figures = json.load(f)
     if jobs:
         with ProcessPoolExecutor(max_workers=min(8, os.cpu_count() or 2)) as pool:
-            for number, score, problem in pool.map(make, jobs, chunksize=4):
+            for number, score, problem in pool.map(draw, jobs, chunksize=4):
                 if problem:
                     problems.append(problem)
                 else:

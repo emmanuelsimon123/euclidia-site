@@ -2,8 +2,10 @@
 // Without JavaScript the same link simply opens the picture of the student notes.
 (function () {
   if (!('HTMLDialogElement' in window)) return;
-  const PAGES = [['notes', 'Student notes'], ['teacher', 'Teacher notes'], ['worksheet', 'Worksheet'], ['key', 'Answer key']];
-  let dialog, page, image, title, buy, next, zoom, tabs, current, before;
+  const LABEL = { notes: 'Student notes', teacher: 'Teacher notes', worksheet: 'Worksheet', key: 'Answer key' };
+  // A kindergarten to 5th grade lesson names its own pages in data-pages.
+  const YOUNG = { practice: 'Practice page', play: 'Play page', teacher: 'Teacher page' };
+  let dialog, page, image, title, about, buy, next, zoom, tabs, current, before;
 
   function build() {
     dialog = document.createElement('dialog');
@@ -12,32 +14,27 @@
     dialog.innerHTML = '<div class="look-bar"><h2 id="look-title"></h2><button type="button" class="look-close">Close <span aria-hidden="true">×</span></button></div>' +
       '<div class="look-page" tabindex="0" aria-label="Lesson page"><img alt="" width="800" height="1149"></div>' +
       '<div class="look-side"><div class="look-tabs" role="group" aria-label="Part of the lesson"></div>' +
-      '<p>This is page 1 of each part, exactly as it prints.</p>' +
+      '<p class="look-about"></p>' +
       '<div class="look-foot"><button type="button" class="look-zoom">Zoom in</button><button type="button" class="look-next"></button><div class="look-buy"></div></div></div>';
     document.body.appendChild(dialog);
     page = dialog.querySelector('.look-page');
     image = dialog.querySelector('img');
     title = dialog.querySelector('h2');
+    about = dialog.querySelector('.look-about');
     buy = dialog.querySelector('.look-buy');
     next = dialog.querySelector('.look-next');
     zoom = dialog.querySelector('.look-zoom');
-    tabs = PAGES.map(([key, label]) => {
-      const tab = document.createElement('button');
-      tab.type = 'button';
-      tab.textContent = label;
-      tab.addEventListener('click', () => show(key));
-      dialog.querySelector('.look-tabs').append(tab);
-      return tab;
-    });
+    tabs = dialog.querySelector('.look-tabs');
     dialog.querySelector('.look-close').addEventListener('click', () => dialog.close());
     zoom.addEventListener('click', () => setZoom(!page.classList.contains('is-zoomed')));
     next.addEventListener('click', () => { const link = following(); if (link) open(link, current.key); });
+    tabs.addEventListener('click', event => { const tab = event.target.closest('button'); if (tab) show(tab.dataset.key); });
     dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
     dialog.addEventListener('keydown', event => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       if (page.classList.contains('is-zoomed')) return;
-      const at = PAGES.findIndex(p => p[0] === current.key) + (event.key === 'ArrowRight' ? 1 : -1);
-      if (PAGES[at]) { event.preventDefault(); show(PAGES[at][0]); }
+      const key = current.pages[current.pages.indexOf(current.key) + (event.key === 'ArrowRight' ? 1 : -1)];
+      if (key) { event.preventDefault(); show(key); }
     });
     dialog.addEventListener('close', () => {
       document.documentElement.style.overflow = before;
@@ -52,10 +49,9 @@
 
   function show(key) {
     current.key = key;
-    const label = PAGES.find(p => p[0] === key)[1];
     image.src = '/images/lessons/' + current.link.dataset.look + '/' + key + '.webp';
-    image.alt = label + ', page 1: ' + current.link.dataset.name;
-    tabs.forEach((tab, i) => tab.setAttribute('aria-pressed', String(PAGES[i][0] === key)));
+    image.alt = current.label[key] + ', page 1: ' + current.link.dataset.name;
+    [...tabs.children].forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.key === key)));
     page.scrollTop = 0;
     page.scrollLeft = 0;
   }
@@ -69,8 +65,20 @@
   }
 
   function open(link, key) {
-    current = { link, key };
+    const young = Boolean(link.dataset.pages), label = young ? YOUNG : LABEL;
+    const pages = young ? link.dataset.pages.split(' ') : Object.keys(LABEL);
+    current = { link, pages, label };
     title.textContent = link.dataset.name;
+    about.textContent = young ? 'Real pages from this lesson. The pages you download have no PREVIEW mark.'
+      : 'This is page 1 of each part, exactly as it prints.';
+    tabs.textContent = '';
+    pages.forEach(name => {
+      const tab = document.createElement('button');
+      tab.type = 'button';
+      tab.dataset.key = name;
+      tab.textContent = label[name];
+      tabs.append(tab);
+    });
     buy.textContent = '';
     // Buy buttons come from the lesson's own row, so names and prices can never drift apart.
     const row = [...document.querySelectorAll('[data-buy]')].find(el => el.dataset.buy === link.dataset.look);
@@ -87,7 +95,7 @@
     next.hidden = !after;
     if (after) next.textContent = 'Next: ' + after.dataset.name + ' →';
     setZoom(false);
-    show(key);
+    show(pages.includes(key) ? key : pages[0]);
   }
 
   document.addEventListener('click', event => {
