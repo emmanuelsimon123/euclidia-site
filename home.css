@@ -28,7 +28,7 @@
 .figure-number { color:#9b6a1d; font:italic 2.1rem 'Playfair Display',serif; }
 .construction figcaption strong { font-weight:500; }
 .figure-ref { margin-left:auto; text-align:right; font-size:.75rem; color:#656a68; }
-.tool-index { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #d5cdbf; }
+.tool-index { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #d5cdbf; }
 .tool-index a { display:flex; align-items:center; gap:12px; padding:24px 20px; color:#172c3b; text-decoration:none; font-size:.875rem; border-right:1px solid #d5cdbf; transition:background .2s; }
 .tool-index a:first-child { padding-left:0; }
 .tool-index a:last-child { border-right:0; }
@@ -70,7 +70,7 @@
 .teacher-note .text-link { margin-top:10px; }
 @media(min-width:1600px){.hero-layout{padding-bottom:80px;}.notebook-hero{padding-top:150px;}}
 @media(max-width:1100px){.hero-layout{gap:36px}.home-frame{width:calc(100% - 64px)}.tool-feature{gap:40px}.tool-index a{padding:22px 12px}.hero-copy h1{font-size:4rem}.home-actions{gap:12px}.figure-ref{display:none}}
-@media(max-width:800px){.notebook-hero{padding-top:110px}.hero-layout{grid-template-columns:1fr;gap:44px}.hero-copy{max-width:600px}.hero-copy h1{font-size:clamp(3.4rem,9vw,4.5rem)}.construction{max-width:560px;width:100%;margin:auto}.figure-ref{display:block}.tool-index{grid-template-columns:repeat(2,1fr)}.tool-index a{border-bottom:1px solid #d5cdbf;padding:20px 14px}.tool-index a:first-child{padding-left:14px}.tool-index a:nth-child(2){border-right:0}.collection-heading{align-items:start;flex-direction:column;margin-bottom:40px;gap:20px}.tool-feature,.tool-feature.reverse{grid-template-columns:1fr;gap:30px;padding:44px 0}.tool-feature.reverse .feature-copy,.tool-feature.reverse .feature-visual{grid-column:auto;grid-row:auto}.feature-copy > p:not(.feature-number){max-width:600px}.feature-visual{width:100%;max-width:650px}.note-layout{grid-template-columns:1fr;gap:28px}.note-monogram{display:none}.teacher-note .eyebrow{max-width:none}.tool-collection{padding-top:60px}}
+@media(max-width:800px){.notebook-hero{padding-top:110px}.hero-layout{grid-template-columns:1fr;gap:44px}.hero-copy{max-width:600px}.hero-copy h1{font-size:clamp(3.4rem,9vw,4.5rem)}.construction{max-width:560px;width:100%;margin:auto}.figure-ref{display:block}.tool-index{grid-template-columns:repeat(3,1fr)}.tool-index a{border-bottom:1px solid #d5cdbf;padding:20px 14px}.tool-index a:first-child{padding-left:14px}.tool-index a:nth-child(2){border-right:0}.collection-heading{align-items:start;flex-direction:column;margin-bottom:40px;gap:20px}.tool-feature,.tool-feature.reverse{grid-template-columns:1fr;gap:30px;padding:44px 0}.tool-feature.reverse .feature-copy,.tool-feature.reverse .feature-visual{grid-column:auto;grid-row:auto}.feature-copy > p:not(.feature-number){max-width:600px}.feature-visual{width:100%;max-width:650px}.note-layout{grid-template-columns:1fr;gap:28px}.note-monogram{display:none}.teacher-note .eyebrow{max-width:none}.tool-collection{padding-top:60px}}
 @media(max-width:480px){.home-frame{width:calc(100% - 40px)}.notebook-hero{padding-top:100px}.hero-layout{padding-bottom:36px}.hero-copy h1{font-size:3.25rem}.hero-intro{font-size:1.125rem}.hero-description{font-size:1rem}.home-actions{align-items:stretch;flex-direction:column}.home-actions .text-link{align-self:start}.hero-footnote{margin-top:28px}.figure-heading{font-size:.75rem;flex-wrap:wrap;gap:5px}.construction figcaption{gap:12px}.figure-ref{font-size:.75rem;max-width:90px}.tool-index a{font-size:.8125rem;gap:8px;padding:18px 10px}.tool-index a:first-child{padding-left:10px}.example-mail{padding:24px}.example-heading{padding:18px 24px}.teacher-note{padding:56px 0}.feature-visual figcaption{padding:14px}.feature-copy h3{font-size:2rem}}
 /* A short, one-time mathematical reveal; the resting SVG remains complete. */
 .is-drawing .math-outline,.is-drawing .math-base { animation:draw-line .85s ease-out both; stroke-dasharray:100; }
@@ -249,3 +249,4 @@
  .quiz-sheet { padding:20px 18px; }
  .quiz-sheet ul { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+@media(max-width:560px){.lesson-shelf .tool-index{grid-template-columns:1fr}.lesson-shelf .tool-index a{padding:15px 0;border-right:0;border-bottom:1px solid #d5cdbf}.lesson-shelf .tool-index a:last-child{border-bottom:0}}

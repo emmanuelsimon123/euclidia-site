@@ -44,7 +44,7 @@ jobs:
           node --check main.js
           node tests/motion.cjs
       - name: Keep internal notes and scripts off the public website
-        run: rm -f ./*.md ./*.py
+        run: rm -rf ./*.md ./*.py ./posts
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

@@ -199,3 +199,13 @@ To validate `products.json` is well-formed, paste its contents into https://json
 - For Payhip issues → Payhip dashboard
 - For web3forms issues → https://web3forms.com (status page)
 - For everything else → euclidiamath@gmail.com (you)
+
+## Slimmed to Play, Lessons and About (2026-12-21)
+
+The owner asked to keep only Play, Lessons and About "for now". Everything removed is in git: the last full version is commit `fbb1ffa`.
+
+- `writing-grammar.html`, `blog.html` and `blog/*.html` now send visitors to the home page. The posts are still in `posts/`, and `build.py` no longer builds the blog.
+- `canvas-quiz.html` and `outreach.html` are short pages that nothing links to. They keep a sign-in link for people who already have an account.
+- `canvas-quiz-guide.html` stays as it was, hidden from search: the quiz app's sign-in page links to it.
+- `privacy.html` and `terms.html` still cover Quiz and Outreach on purpose. Both apps are running, and Google's approval of Outreach points to the privacy page.
+- To bring one back, for example Quiz: `git checkout fbb1ffa -- canvas-quiz.html`, then restore its lines in `nav.js`, `index.html`, `about.html` and `build.py` from the same commit.

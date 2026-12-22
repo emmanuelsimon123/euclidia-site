@@ -23,7 +23,6 @@ import re
 import sys
 from datetime import date
 
-import blog  # zero-dep blog builder (posts/*.md -> blog/*.html + blog.html)
 import curriculum  # course > unit > lesson pages from data/catalog.json
 
 PRODUCTS_FILE = "products.json"
@@ -41,10 +40,6 @@ SHOP_FILTERS_END = "<!-- BUILD:FILTERS:END -->"
 STATIC_PAGES = [
     ("https://euclidiamath.com/", "weekly", "1.0"),
     ("https://euclidiamath.com/shop.html", "weekly", "0.9"),
-    ("https://euclidiamath.com/canvas-quiz.html", "weekly", "0.9"),
-    ("https://euclidiamath.com/canvas-quiz-guide.html", "monthly", "0.7"),
-    ("https://euclidiamath.com/outreach.html", "monthly", "0.8"),
-    ("https://euclidiamath.com/writing-grammar.html", "monthly", "0.8"),
     ("https://euclidiamath.com/about.html", "monthly", "0.7"),
     ("https://euclidiamath.com/privacy.html", "yearly", "0.3"),
     ("https://euclidiamath.com/terms.html", "yearly", "0.3"),
@@ -508,14 +503,11 @@ def main():
     print("Writing lesson pages...")
     write_lesson_pages(products)
 
-    print("Building blog...")
-    blog_urls = blog.build_blog()
-
     print("Building curriculum pages...")
     curriculum_urls = curriculum.build()
 
     print("Updating sitemap.xml...")
-    write_sitemap(products, list(blog_urls or []) + curriculum_urls)
+    write_sitemap(products, curriculum_urls)
 
     print("Done.")
 

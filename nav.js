@@ -11,10 +11,6 @@
   <ul class="nav-links">
     <li><a href="https://play.euclidiamath.com">Play ↗</a></li>
     <li><a href="/shop.html"${activeIf('shop')}>Lessons</a></li>
-    <li><a href="/canvas-quiz.html"${activeIf('canvas-quiz')}>Canvas Quiz</a></li>
-    <li><a href="/outreach.html"${activeIf('outreach')}>Outreach</a></li>
-    <li><a href="/writing-grammar.html">Writing &amp; Grammar</a></li>
-    <li><a href="/blog.html"${activeIf('blog')}>Blog</a></li>
     <li><a href="/about.html"${activeIf('about')}>About</a></li>
 
     <li><a href="/shop.html" class="nav-cta">Browse lessons</a></li>
@@ -28,10 +24,6 @@
   <a href="/index.html"${activeIf('home')}>Home</a>
   <a href="/shop.html"${activeIf('shop')}>Lessons</a>
   <a href="https://play.euclidiamath.com">Play ↗</a>
-  <a href="/canvas-quiz.html"${activeIf('canvas-quiz')}>Canvas Quiz</a>
-  <a href="/outreach.html"${activeIf('outreach')}>Outreach</a>
-  <a href="/writing-grammar.html">Writing &amp; Grammar</a>
-  <a href="/blog.html"${activeIf('blog')}>Blog</a>
   <a href="/about.html"${activeIf('about')}>About</a>
   <a href="/about.html#faq">FAQ</a>
   <a href="/shop.html" class="nav-cta">Browse lessons</a>
@@ -42,7 +34,7 @@
   <div class="footer-grid">
     <div>
       <div class="footer-logo">Eucli<span>dia</span></div>
-      <p class="footer-tagline">Thoughtful tools for the work of teaching. Math lessons, classroom games, quizzes, and parent outreach.</p>
+      <p class="footer-tagline">Thoughtful tools for the work of teaching. Print-ready math lessons and a free classroom game.</p>
     </div>
     <div>
       <div class="footer-col-title">Navigate</div>
@@ -50,10 +42,6 @@
         <li><a href="/index.html">Home</a></li>
         <li><a href="https://play.euclidiamath.com">Euclidia Play ↗</a></li>
         <li><a href="/shop.html">Lessons</a></li>
-        <li><a href="/canvas-quiz.html">Canvas Quiz</a></li>
-        <li><a href="/outreach.html">Outreach</a></li>
-        <li><a href="/writing-grammar.html">Writing &amp; Grammar</a></li>
-        <li><a href="/blog.html">Blog</a></li>
         <li><a href="/about.html">About</a></li>
         <li><a href="/about.html#faq">FAQ</a></li>
       </ul>
