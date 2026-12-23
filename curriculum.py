@@ -10,7 +10,7 @@ course_plans/website_catalog/build_catalog.py from the live TPT store) and write
   curriculum/catalog.json             compact list for the filter on shop.html
   the course cards on shop.html and index.html, between their BUILD markers
 
-The kindergarten to 5th grade courses (math, and 5th Grade Science): the catalog lists their TPT listings without units,
+The kindergarten to 5th grade courses (math and science): the catalog lists their TPT listings without units,
 so data/elementary_courses.json says which listing is which lesson. Titles, links and
 prices always come from the catalog. One listing there is one whole lesson.
 
@@ -65,7 +65,7 @@ GROUP_LABEL = {
 # The lesson shown on each course's card and at the top of its page (Guided Notes product number, or the whole lesson's)
 COURSE_COVER = {
     "kindergarten": "18696909", "grade1": "18727409", "grade2": "18782017", "grade3": "18798481", "grade4": "18815351",
-    "grade5": "18899126", "science5": "18927582",
+    "grade5": "18899126", "sciencek": "18930825", "science5": "18927582",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
@@ -79,6 +79,11 @@ COURSE_GRADES = {
     "grade3": ["3rd grade"],
     "grade4": ["4th grade"],
     "grade5": ["5th grade"],
+    "sciencek": ["Kindergarten"],
+    "science1": ["1st grade"],
+    "science2": ["2nd grade"],
+    "science3": ["3rd grade"],
+    "science4": ["4th grade"],
     "science5": ["5th grade"],
     "grade6": ["6th grade"],
     "grade7": ["7th grade"],
@@ -364,7 +369,8 @@ def one_by_one(course):
 def lesson_contents(course):
     """What is in every lesson of a K to 5 course."""
     if is_science(course):
-        return ("teacher pages with what to say and every answer, guided notes, matching PowerPoint slides, practice, "
+        notes = "picture pages to read aloud" if course["key"] == "sciencek" else "guided notes"
+        return (f"teacher pages with what to say and every answer, {notes}, matching PowerPoint slides, practice, "
                 "a hands-on or real data part, an exit check, and answer keys")
     return (f"teacher pages with what to say and every answer, practice pages, "
             f"{LESSON_ENDS.get(course['key'], 'a game, craft or activity')}, and answer keys")
@@ -484,7 +490,8 @@ def unit_page(course, unit, prev_u, next_u):
     desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with Guided Notes and a "
             f"Worksheet with answer key" + (", plus a unit review and test." if has_test else "."))
     if young:
-        ends = "guided notes, slides and a hands-on or real data part" if is_science(course) else \
+        ends = "picture pages, slides and a hands-on part" if course["key"] == "sciencek" else \
+            "guided notes, slides and a hands-on or real data part" if is_science(course) else \
             f"practice and {LESSON_ENDS.get(course['key'], 'a game, craft or activity')}"
         desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with teacher pages, {ends}"
                 + (", plus a unit check." if unit.get("test") else "."))
@@ -635,9 +642,10 @@ def filter_rows(cat):
             add(x, c["name"])
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
              "grade1": "1st Grade Math", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
-             "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math", "science5": "5th Grade Science"}
+             "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math", "sciencek": "Kindergarten Science", "science1": "1st Grade Science",
+             "science2": "2nd Grade Science", "science3": "3rd Grade Science", "science4": "4th Grade Science", "science5": "5th Grade Science"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
-    elem["science5"] = ["5th grade"]
+    elem.update({k: v for k, v in COURSE_GRADES.items() if k.startswith("science")})
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     for k, items in cat.get("more", {}).items():
         # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08); Kindergarten Math (2026-12-09)
