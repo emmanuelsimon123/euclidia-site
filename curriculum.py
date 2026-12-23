@@ -65,7 +65,7 @@ GROUP_LABEL = {
 # The lesson shown on each course's card and at the top of its page (Guided Notes product number, or the whole lesson's)
 COURSE_COVER = {
     "kindergarten": "18696909", "grade1": "18727409", "grade2": "18782017", "grade3": "18798481", "grade4": "18815351",
-    "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science5": "18927582",
+    "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science2": "18938039", "science5": "18927582",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
