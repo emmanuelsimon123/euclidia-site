@@ -199,6 +199,7 @@
 .lesson-shelf .cur-band { color:#172c3b; font-size:1.75rem; margin:0 0 20px; }
 .lesson-shelf .cur-courses { grid-template-columns:repeat(4,minmax(0,1fr)); }
 .lesson-shelf .cur-courses.is-small { grid-template-columns:repeat(6,minmax(0,1fr)); gap:16px; margin-bottom:24px; }
+.lesson-shelf .cur-courses:not(.is-small) + .cur-courses { margin-top:24px; }  /* the science row */
 .lesson-shelf .is-small .cur-course-text { padding:12px 14px 14px; }
 .lesson-shelf .is-small .cur-course-text h4 { font-size:1.125rem; }
 .shelf-copy > p + p { margin-top:12px; }
@@ -245,6 +246,7 @@
 }
 @media(max-width:480px){
  .lesson-shelf .cur-courses { gap:12px; }
+ .lesson-shelf .cur-courses:not(.is-small) + .cur-courses { margin-top:12px; }
  .lesson-shelf .cur-courses.is-small { gap:8px; margin-bottom:12px; }
  .lesson-shelf .is-small .cur-course-text { padding:9px 9px 11px; }
  .lesson-shelf .is-small .cur-course-text h4 { font-size:.9375rem; letter-spacing:-.02em; }

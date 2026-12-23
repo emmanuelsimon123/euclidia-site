@@ -78,7 +78,7 @@ The pictures live in `images/lessons/<notes product number>/`. A kindergarten to
 - `py build.py` says how many lessons still have no pictures.
 - Kindergarten to 5th grade pictures come from the preview PDF that is already
   public on TPT, so they carry its PREVIEW mark. The answer key is never shown.
-- The course cards and the "Fourteen full-year courses" count on the homepage and
+- The course cards and the "Fifteen full-year courses" count on the homepage and
   shop are filled in by `py build.py`. Do not edit them by hand.
 
 ## Kindergarten to 5th grade courses
@@ -87,6 +87,10 @@ Titles, prices, and links come from the store list (`data/catalog.json`), like
 every other course. The store list does not say which unit a K to 5 lesson
 belongs to, so `data/elementary_courses.json` does. It holds only unit names and
 TPT product numbers.
+
+5th Grade Science works the same way. Its courses have keys that start with
+"science", they get their own row and "Science" button on the shop, and their
+pictures are the Guided Notes, the Day 2 page, the slides, and a teacher page.
 
 To add a new K to 5 lesson, unit check, or bundle:
 

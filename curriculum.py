@@ -10,7 +10,7 @@ course_plans/website_catalog/build_catalog.py from the live TPT store) and write
   curriculum/catalog.json             compact list for the filter on shop.html
   the course cards on shop.html and index.html, between their BUILD markers
 
-The kindergarten to 5th grade courses: the catalog lists their TPT listings without units,
+The kindergarten to 5th grade courses (math, and 5th Grade Science): the catalog lists their TPT listings without units,
 so data/elementary_courses.json says which listing is which lesson. Titles, links and
 prices always come from the catalog. One listing there is one whole lesson.
 
@@ -65,7 +65,7 @@ GROUP_LABEL = {
 # The lesson shown on each course's card and at the top of its page (Guided Notes product number, or the whole lesson's)
 COURSE_COVER = {
     "kindergarten": "18696909", "grade1": "18727409", "grade2": "18782017", "grade3": "18798481", "grade4": "18815351",
-    "grade5": "18899126",
+    "grade5": "18899126", "science5": "18927582",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
@@ -79,6 +79,7 @@ COURSE_GRADES = {
     "grade3": ["3rd grade"],
     "grade4": ["4th grade"],
     "grade5": ["5th grade"],
+    "science5": ["5th grade"],
     "grade6": ["6th grade"],
     "grade7": ["7th grade"],
     "grade8": ["8th grade"],
@@ -87,15 +88,16 @@ COURSE_GRADES = {
 GRADE_LABEL = {"grade6": "6th grade", "grade7": "7th grade", "grade8": "8th grade", "prealgebra": "7th and 8th grade"}
 GRADE_BAND = {"grade6": "middle", "grade7": "middle", "grade8": "middle", "prealgebra": "middle"}
 BANDS = (("elementary", "elementary", "Kindergarten to 5th grade"), ("middle", "middle-school", "Middle school"),
-         ("high", "high-school", "High school"))  # (band, link target on shop.html, heading)
+         ("high", "high-school", "High school"), ("science", "science", "Science"))  # (band, link target on shop.html, heading)
 
 # How each lesson ends, in the words of the full-year listings on TPT
 LESSON_ENDS = {"kindergarten": "a game", "grade1": "a game or craft", "grade2": "a game or craft"}
 
 # The pictured pages of a lesson, in the order of the viewer's buttons (look-inside.js knows the same names)
 LOOK_PAGES = {"notes": "Student notes", "teacher": "Teacher notes with answers", "worksheet": "Worksheet", "key": "Answer key"}
-FAN = ("teacher", "worksheet", "play", "notes", "practice")  # at the top of a page, the last one lies on top
-ELEMENTARY_PAGES = {"practice": "Practice page", "play": "Play page", "teacher": "Teacher page"}
+FAN = ("teacher", "worksheet", "play", "day2", "notes", "practice")  # at the top of a page, the last one lies on top
+ELEMENTARY_PAGES = {"notes": "Student notes", "day2": "Day 2 page", "slides": "Slides",  # a science lesson
+                    "practice": "Practice page", "play": "Play page", "teacher": "Teacher page"}
 
 
 def esc(text):
@@ -361,8 +363,15 @@ def one_by_one(course):
 
 def lesson_contents(course):
     """What is in every lesson of a K to 5 course."""
+    if is_science(course):
+        return ("teacher pages with what to say and every answer, guided notes, matching PowerPoint slides, practice, "
+                "a hands-on or real data part, an exit check, and answer keys")
     return (f"teacher pages with what to say and every answer, practice pages, "
             f"{LESSON_ENDS.get(course['key'], 'a game, craft or activity')}, and answer keys")
+
+
+def is_science(course):
+    return course["key"].startswith("science")
 
 
 def lesson_count(course):
@@ -475,8 +484,10 @@ def unit_page(course, unit, prev_u, next_u):
     desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with Guided Notes and a "
             f"Worksheet with answer key" + (", plus a unit review and test." if has_test else "."))
     if young:
-        desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with teacher pages, practice "
-                f"and {LESSON_ENDS.get(course['key'], 'a game, craft or activity')}" + (", plus a unit check." if unit.get("test") else "."))
+        ends = "guided notes, slides and a hands-on or real data part" if is_science(course) else \
+            f"practice and {LESSON_ENDS.get(course['key'], 'a game, craft or activity')}"
+        desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with teacher pages, {ends}"
+                + (", plus a unit check." if unit.get("test") else "."))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"{course['name']} Unit {unit['num']}: {unit['name']}",
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": l["name"]}
                               for i, l in enumerate(unit["lessons"])]}
@@ -505,6 +516,8 @@ def unit_page(course, unit, prev_u, next_u):
     out.append(page_top(f'<a href="/shop.html">All courses</a> / <a href="/{course_path(course)}">{esc(course["name"])}</a> / '
                         f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
     files = "Each lesson is one print-ready PDF. " if young else "Answers are included with both parts, as PDF and Word files. "
+    if is_science(course):
+        files = "Each lesson is a print-ready PDF and a PowerPoint file. "
     out.append(f'<h2 class="cur-h2">Lessons</h2><p class="cur-note">{files}'
                'Each price opens Teachers Pay Teachers (TPT), where you buy and download.</p><ol class="cur-lessons">')
     for l in unit["lessons"]:
@@ -551,15 +564,20 @@ def course_card(c, level, short=False):
     _, cover = course_cover(c)
     pic = (f'<div class="cur-course-shot"><img src="/{PICTURES_URL}/{picture_id(cover)}/thumb.webp" '
            f'alt="From the lesson {esc(cover["name"])}" width="480" height="300" loading="lazy" decoding="async"></div>') if cover else ""
-    what = plural(n, "lesson") if short or is_topic_group(c) else f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}"
+    if short and is_science(c):
+        what = f"{plural(n, 'lesson')} with slides and hands-on parts"
+    else:
+        what = plural(n, "lesson") if short or is_topic_group(c) else f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}"
     price = f"<p>Full year {esc(price_text(fy))}</p>" if fy else "<p>Single lessons and bundles</p>"
     go = "" if short else '<span class="cur-course-go">See every lesson <span aria-hidden="true">&rarr;</span></span>'
-    wide = "" if fy else " is-wide"
+    wide = " is-wide" if is_science(c) or not fy else ""  # science has a row of its own
     return (f'<a class="cur-course{wide}" href="/{course_path(c)}">{pic}<div class="cur-course-text"><h{level}>{esc(c["name"])}</h{level}>'
             f'<p>{esc(what)}</p>{"" if short else price}{go}</div></a>')
 
 
 def band_of(course):
+    if is_science(course):
+        return "science"
     return "elementary" if course.get("elementary") else GRADE_BAND.get(course["key"], "high")
 
 
@@ -573,10 +591,11 @@ def write_course_cards(cat):
                          + "".join(course_card(c, 4) for c in group) + "</div>\n")
     fill("shop.html", "COURSES", "\n" + "".join(cards))
     full = [c for c in cat["courses"] if c.get("full_year")]
-    young = [c for c in full if c.get("elementary")]
+    science = [c for c in full if is_science(c)]
+    young = [c for c in full if c.get("elementary") and c not in science]
     older = [c for c in full if not c.get("elementary")]
     home = [f'<div class="cur-courses{" is-small" if group is young else ""}">'
-            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older) if group]
+            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older, science) if group]
     fill("index.html", "COURSES", "\n" + "".join(home))
     words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
              "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"]
@@ -616,8 +635,9 @@ def filter_rows(cat):
             add(x, c["name"])
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
              "grade1": "1st Grade Math", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
-             "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math"}
+             "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math", "science5": "5th Grade Science"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
+    elem["science5"] = ["5th grade"]
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     for k, items in cat.get("more", {}).items():
         # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08); Kindergarten Math (2026-12-09)

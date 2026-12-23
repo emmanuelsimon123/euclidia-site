@@ -4,7 +4,7 @@
   if (!('HTMLDialogElement' in window)) return;
   const LABEL = { notes: 'Student notes', teacher: 'Teacher notes', worksheet: 'Worksheet', key: 'Answer key' };
   // A kindergarten to 5th grade lesson names its own pages in data-pages.
-  const YOUNG = { practice: 'Practice page', play: 'Play page', teacher: 'Teacher page' };
+  const YOUNG = { notes: 'Student notes', day2: 'Day 2 page', slides: 'Slides', practice: 'Practice page', play: 'Play page', teacher: 'Teacher page' };
   let dialog, page, image, title, about, buy, next, zoom, tabs, current, before;
 
   function build() {

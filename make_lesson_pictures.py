@@ -19,6 +19,9 @@ A kindergarten to 5th grade lesson is one listing, and its folder has other page
   images/lessons/<id>/teacher.webp    the first teacher page
   images/lessons/<id>/thumb.webp      as above
 
+A 5th grade science lesson has notes.webp (Guided Notes, page 1), day2.webp (the hands-on, real data
+or reading page), slides.webp (a page of its slides) and teacher.webp.
+
 They come from the preview PDF on TPT, so its PREVIEW mark is on them. A free lesson has no
 preview PDF, so its own pages are used. A page that is not in the preview is not shown.
 
@@ -56,7 +59,8 @@ LEDGER = os.path.join(SOURCE, "course_plans", "ap_precalc", "ledger_ap.tsv")
 # Built outside tpt_listings; the folder of the same name there holds an older version that was never posted.
 ELSEWHERE = {"18460615": os.path.join(SOURCE, "course_plans", "std_dev_new")}
 # The K to 5 courses: their folder in course_plans, and how the posting log there names their lessons.
-ELEMENTARY = {"kindergarten": "k", "grade1": "g1", "grade2": "g2", "grade3": "g3", "grade4": "g4", "grade5": "g5"}
+ELEMENTARY = {"kindergarten": "k", "grade1": "g1", "grade2": "g2", "grade3": "g3", "grade4": "g4", "grade5": "g5",
+              "science5": "s5"}
 FIGURES = os.path.join(HERE, "data", "lesson_figures.json")
 OUT = os.path.join(HERE, "images", "lessons")
 PAGES = {"notes": ("notes", "preview_lesson_notes.png"), "teacher": ("notes", "preview_teacher_notes.png"),
@@ -165,7 +169,7 @@ def elementary_folders():
 
 
 def page_name(pdf_page):
-    """teacher, practice or play, from the heading of a K to 5 page. None for any other page."""
+    """teacher, practice or play, from the heading of a K to 5 page (notes, day2 or slides in science). None for any other page."""
     head = " ".join(b[4] for b in pdf_page.get_text("blocks") if b[1] < 110)
     if re.search(r"\bLesson \d+\.\d+:", head):
         return "teacher"
@@ -173,6 +177,12 @@ def page_name(pdf_page):
         return None
     if re.search(r"\bPractice \d", head):
         return "practice"
+    if "PowerPoint slides" in head:
+        return "slides"
+    if re.search(r"\bGuided Notes, page \d", head):
+        return "notes"
+    if re.search(r"\n\s*(?:Hands-On|Real Data|Science Reading|A True Story|Make a Plan)\b", head):
+        return "day2"
     return "play" if re.search(r"\bPlay\s+\|", head) else None
 
 
@@ -200,6 +210,9 @@ def elementary_view(pdf_page):
 def make_elementary(job):
     number, folder = job
     own = glob.glob(os.path.join(folder, "euclidia_*.pdf"))
+    if not own:  # a science listing is a ZIP: its PDF is in the unit's folder
+        unit, lesson = re.search(r"lesson_(\d+)_(\d+)$", folder).groups()
+        own = glob.glob(os.path.join(folder, "..", "..", "units", f"u{unit}", f"Lesson_{unit}_{lesson}_*.pdf"))
     if len(own) != 1:
         return number, None, f"{folder}: {len(own)} lesson files"
     preview = os.path.join(folder, "preview.pdf")
@@ -210,7 +223,7 @@ def make_elementary(job):
             name = page_name(p)
             if name and name not in pages:
                 pages[name] = p
-        if "practice" not in pages or "teacher" not in pages:
+        if not {"practice", "notes"} & set(pages) or "teacher" not in pages or ("notes" in pages and len(pages) < 4):
             return number, None, f"{folder}: found only {', '.join(pages) or 'nothing'}"
         out = os.path.join(OUT, number)
         os.makedirs(out, exist_ok=True)
@@ -221,7 +234,7 @@ def make_elementary(job):
             img.crop((trim, 0, img.width - trim, img.height)).resize((WIDTH, HEIGHT), Image.LANCZOS).save(
                 os.path.join(out, name + ".webp"), quality=30, method=5)
         views = []
-        for name in ("practice", "play"):
+        for name in ("practice", "play", "notes", "day2"):
             if THUMB_FROM.get(number, name) != name:
                 continue
             if name == "play" and views and views[0][0] > 0.02 and "Spinner" in pages.get(name, lesson[0]).get_text()[:200]:
