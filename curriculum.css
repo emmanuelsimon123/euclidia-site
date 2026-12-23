@@ -164,6 +164,8 @@ a.cur-shot[data-look] { cursor:zoom-in; }
  .cur-frame { width:calc(100% - 64px); }
  .cur-courses.is-small { grid-template-columns:repeat(3,minmax(0,1fr)); }
  .cur-head-grid { gap:36px; }
+ .cur-fan { height:350px; }
+ .cur-fan img { width:20vw; }
  .cur-lesson { grid-template-columns:184px minmax(0,1fr); }
  .cur-lesson:not(.has-picture) { grid-template-columns:minmax(0,1fr); }
  .cur-lesson.has-picture .cur-shot { grid-row:1 / 3; }
