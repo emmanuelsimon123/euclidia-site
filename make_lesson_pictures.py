@@ -60,7 +60,8 @@ LEDGER = os.path.join(SOURCE, "course_plans", "ap_precalc", "ledger_ap.tsv")
 ELSEWHERE = {"18460615": os.path.join(SOURCE, "course_plans", "std_dev_new")}
 # The K to 5 courses: their folder in course_plans, and how the posting log there names their lessons.
 ELEMENTARY = {"kindergarten": "k", "grade1": "g1", "grade2": "g2", "grade3": "g3", "grade4": "g4", "grade5": "g5",
-              "sciencek": "sk", "science1": "s1", "science2": "s2", "science3": "s3", "science4": "s4", "science5": "s5"}
+              "sciencek": "sk", "science1": "s1", "science2": "s2", "science3": "s3", "science4": "s4", "science5": "s5",
+              **{f"science{k}": k for k in ("msl", "mse", "msp", "hsb", "hsc", "hsp", "hse")}}
 FIGURES = os.path.join(HERE, "data", "lesson_figures.json")
 OUT = os.path.join(HERE, "images", "lessons")
 PAGES = {"notes": ("notes", "preview_lesson_notes.png"), "teacher": ("notes", "preview_teacher_notes.png"),

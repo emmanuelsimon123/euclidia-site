@@ -66,6 +66,7 @@ GROUP_LABEL = {
 COURSE_COVER = {
     "kindergarten": "18696909", "grade1": "18727409", "grade2": "18782017", "grade3": "18798481", "grade4": "18815351",
     "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science2": "18938039", "science3": "18941764", "science4": "18942978", "science5": "18927582",
+    "sciencemsl": "18948737", "sciencemsp": "18947511",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
@@ -85,6 +86,9 @@ COURSE_GRADES = {
     "science3": ["3rd grade"],
     "science4": ["4th grade"],
     "science5": ["5th grade"],
+    "sciencemsl": ["6th grade", "7th grade", "8th grade"],
+    "sciencemse": ["6th grade", "7th grade", "8th grade"],
+    "sciencemsp": ["6th grade", "7th grade", "8th grade"],
     "grade6": ["6th grade"],
     "grade7": ["7th grade"],
     "grade8": ["8th grade"],
@@ -643,7 +647,11 @@ def filter_rows(cat):
     names = {"prealgebra": "Pre-Algebra", "hs_extra": "High School", "other": "Other", "k2": "K to 2nd Grade",
              "grade1": "1st Grade Math", "grade2": "2nd Grade", "grade3": "3rd Grade", "grade4": "4th Grade",
              "grade5": "5th Grade", "elementary": "1st to 5th Grade", "kindergarten": "Kindergarten Math", "sciencek": "Kindergarten Science", "science1": "1st Grade Science",
-             "science2": "2nd Grade Science", "science3": "3rd Grade Science", "science4": "4th Grade Science", "science5": "5th Grade Science"}
+             "science2": "2nd Grade Science", "science3": "3rd Grade Science", "science4": "4th Grade Science", "science5": "5th Grade Science",
+             "sciencemsl": "Middle School Life Science", "sciencemse": "Middle School Earth and Space Science",
+             "sciencemsp": "Middle School Physical Science", "sciencehsb": "High School Biology",
+             "sciencehsc": "High School Chemistry", "sciencehsp": "High School Physics",
+             "sciencehse": "High School Earth and Space Science"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
     elem.update({k: v for k, v in COURSE_GRADES.items() if k.startswith("science")})
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
