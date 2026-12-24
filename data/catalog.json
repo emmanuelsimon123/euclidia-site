@@ -30515,6 +30515,664 @@
     "url": "https://www.teacherspayteachers.com/Product/Speed-and-Velocity-Test-Kinematics-Unit-1-Check-High-School-Physics-18952653",
     "kind": "unit_test"
    }
+  ],
+  "sciencehsc": [
+   {
+    "id": "18954735",
+    "title": "Acids and Bases Unit Bundle: Solutions and pH | High School Chemistry",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Acids-and-Bases-Unit-Bundle-Solutions-and-pH-High-School-Chemistry-18954735",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954820",
+    "title": "Atomic Structure and Nuclear Chemistry Unit Bundle | High School Chemistry",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Atomic-Structure-and-Nuclear-Chemistry-Unit-Bundle-High-School-Chemistry-18954820",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954648",
+    "title": "Balancing Chemical Equations and Reactions Unit Bundle | High School Chemistry",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Balancing-Chemical-Equations-and-Reactions-Unit-Bundle-High-School-Chemistry-18954648",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954789",
+    "title": "Chemical Bonding Unit Bundle: Bonds and Forces | High School Chemistry",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/Chemical-Bonding-Unit-Bundle-Bonds-and-Forces-High-School-Chemistry-18954789",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954844",
+    "title": "Dimensional Analysis Unit Bundle: Measurement, Density | High School Chemistry",
+    "price": 8.12,
+    "list_price": 8.12,
+    "url": "https://www.teacherspayteachers.com/Product/Dimensional-Analysis-Unit-Bundle-Measurement-Density-High-School-Chemistry-18954844",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954711",
+    "title": "Gas Laws Unit Bundle: Pressure, Volume, Labs | High School Chemistry",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/Gas-Laws-Unit-Bundle-Pressure-Volume-Labs-High-School-Chemistry-18954711",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954805",
+    "title": "Periodic Table Unit Bundle: Electrons and Trends | High School Chemistry",
+    "price": 6.75,
+    "list_price": 6.75,
+    "url": "https://www.teacherspayteachers.com/Product/Periodic-Table-Unit-Bundle-Electrons-and-Trends-High-School-Chemistry-18954805",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954685",
+    "title": "Stoichiometry Unit Bundle: Moles and Grams | High School Chemistry",
+    "price": 5.37,
+    "list_price": 5.37,
+    "url": "https://www.teacherspayteachers.com/Product/Stoichiometry-Unit-Bundle-Moles-and-Grams-High-School-Chemistry-18954685",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954613",
+    "title": "The Mole Unit Bundle: Formulas and Molar Mass | High School Chemistry",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/The-Mole-Unit-Bundle-Formulas-and-Molar-Mass-High-School-Chemistry-18954613",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954758",
+    "title": "Thermochemistry and Chemical Equilibrium Unit Bundle | High School Chemistry",
+    "price": 9.5,
+    "list_price": 9.5,
+    "url": "https://www.teacherspayteachers.com/Product/Thermochemistry-and-Chemical-Equilibrium-Unit-Bundle-High-School-Chemistry-18954758",
+    "kind": "bundle"
+   },
+   {
+    "id": "18954894",
+    "title": "High School Chemistry Curriculum Full Year Bundle with Slides and Labs",
+    "price": 79.0,
+    "list_price": 79.0,
+    "url": "https://www.teacherspayteachers.com/Product/High-School-Chemistry-Curriculum-Full-Year-Bundle-with-Slides-and-Labs-18954894",
+    "kind": "full_year"
+   },
+   {
+    "id": "18954861",
+    "title": "FREE High School Chemistry Pacing Guide: Full Year Plan",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-High-School-Chemistry-Pacing-Guide-Full-Year-Plan-18954861",
+    "kind": "guide"
+   },
+   {
+    "id": "18954502",
+    "title": "Accuracy and Precision Lab: Percent Error | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Accuracy-and-Precision-Lab-Percent-Error-High-School-Chemistry-18954502",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954331",
+    "title": "Atomic Theory: How the Model Changed | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Atomic-Theory-How-the-Model-Changed-High-School-Chemistry-18954331",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954381",
+    "title": "Average Atomic Mass Lab: Isotopes with Beans | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Average-Atomic-Mass-Lab-Isotopes-with-Beans-High-School-Chemistry-18954381",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954570",
+    "title": "Calculating Density Lab: A Graph with a Slope | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Calculating-Density-Lab-A-Graph-with-a-Slope-High-School-Chemistry-18954570",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953365",
+    "title": "Changing States of Matter: Phase Diagrams | High School Chemistry HS-PS3-2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Changing-States-of-Matter-Phase-Diagrams-High-School-Chemistry-HS-PS3-2-18953365",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953397",
+    "title": "Charles's Law Lab: Warm and Cold Air | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Charless-Law-Lab-Warm-and-Cold-Air-High-School-Chemistry-18953397",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953754",
+    "title": "Chemical Equilibrium: Beans That Never Stop | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Chemical-Equilibrium-Beans-That-Never-Stop-High-School-Chemistry-18953754",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954585",
+    "title": "Chromatography Lab: Separating Mixtures | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Chromatography-Lab-Separating-Mixtures-High-School-Chemistry-18954585",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953411",
+    "title": "Combined Gas Law: The Weather Balloon | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Combined-Gas-Law-The-Weather-Balloon-High-School-Chemistry-18953411",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953545",
+    "title": "Dilution Lab: M1V1 = M2V2 | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Dilution-Lab-M1V1-M2V2-High-School-Chemistry-18953545",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953225",
+    "title": "Double Replacement: Precipitates and Solubility Rules | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Double-Replacement-Precipitates-and-Solubility-Rules-High-School-Chemistry-18953225",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954225",
+    "title": "Electron Configuration Battleship | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Electron-Configuration-Battleship-High-School-Chemistry-18954225",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954206",
+    "title": "Emission Spectrum: Light from Atoms | High School Chemistry HS-PS4-1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Emission-Spectrum-Light-from-Atoms-High-School-Chemistry-HS-PS4-1-18954206",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953016",
+    "title": "Empirical and Molecular Formulas Lab | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Empirical-and-Molecular-Formulas-Lab-High-School-Chemistry-18953016",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953589",
+    "title": "FREE Acids and Bases: Strong, Weak, and pH | High School Chemistry",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Acids-and-Bases-Strong-Weak-and-pH-High-School-Chemistry-18953589",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953169",
+    "title": "FREE Balancing Chemical Equations | High School Chemistry HS-PS1-7",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Balancing-Chemical-Equations-High-School-Chemistry-HS-PS1-7-18953169",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954024",
+    "title": "FREE Chemical Bonding: Ionic Bonds | High School Chemistry HS-PS1-1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Chemical-Bonding-Ionic-Bonds-High-School-Chemistry-HS-PS1-1-18954024",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954552",
+    "title": "FREE Dimensional Analysis: Unit Conversions | High School Chemistry",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Dimensional-Analysis-Unit-Conversions-High-School-Chemistry-18954552",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953672",
+    "title": "FREE Endothermic and Exothermic Reactions | High School Chemistry HS-PS1-4",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Endothermic-and-Exothermic-Reactions-High-School-Chemistry-HS-PS1-4-18953672",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953381",
+    "title": "FREE Gas Laws: Boyle's Law Syringe Lab | High School Chemistry",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Gas-Laws-Boyles-Law-Syringe-Lab-High-School-Chemistry-18953381",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954353",
+    "title": "FREE Parts of an Atom: Protons, Neutrons, Electrons | High School Chemistry",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Parts-of-an-Atom-Protons-Neutrons-Electrons-High-School-Chemistry-18954353",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954239",
+    "title": "FREE Periodic Table: Groups and Families | High School Chemistry HS-PS1-1",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Periodic-Table-Groups-and-Families-High-School-Chemistry-HS-PS1-1-18954239",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953284",
+    "title": "FREE Stoichiometry: Grams to Grams | High School Chemistry HS-PS1-7",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-Stoichiometry-Grams-to-Grams-High-School-Chemistry-HS-PS1-7-18953284",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953031",
+    "title": "FREE The Mole: Counting Atoms by Weighing | High School Chemistry",
+    "price": 0.0,
+    "list_price": 0.0,
+    "url": "https://www.teacherspayteachers.com/Product/FREE-The-Mole-Counting-Atoms-by-Weighing-High-School-Chemistry-18953031",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953736",
+    "title": "Factors Affecting Reaction Rates Lab | High School Chemistry HS-PS1-5",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Factors-Affecting-Reaction-Rates-Lab-High-School-Chemistry-HS-PS1-5-18953736",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953446",
+    "title": "Gas Stoichiometry: The Airbag Challenge | High School Chemistry HS-ETS1-2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Gas-Stoichiometry-The-Airbag-Challenge-High-School-Chemistry-HS-ETS1-2-18953446",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954419",
+    "title": "Half-Life Lab: 100 Pennies and Carbon-14 | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Half-Life-Lab-100-Pennies-and-Carbon-14-High-School-Chemistry-18954419",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953655",
+    "title": "Heat Transfer and Calorimetry Lab | High School Chemistry HS-PS3-1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Heat-Transfer-and-Calorimetry-Lab-High-School-Chemistry-HS-PS3-1-18953655",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953716",
+    "title": "Hot Pack STEM Challenge | High School Chemistry HS-PS3-3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Hot-Pack-STEM-Challenge-High-School-Chemistry-HS-PS3-3-18953716",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953434",
+    "title": "Ideal Gas Law: The Mass of Air | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Ideal-Gas-Law-The-Mass-of-Air-High-School-Chemistry-18953434",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954108",
+    "title": "Intermolecular Forces Lab | High School Chemistry HS-PS1-3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Intermolecular-Forces-Lab-High-School-Chemistry-HS-PS1-3-18954108",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954132",
+    "title": "Ionic and Covalent Bonds Lab: Four Solids | High School Chemistry HS-PS1-3",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Ionic-and-Covalent-Bonds-Lab-Four-Solids-High-School-Chemistry-HS-PS1-3-18954132",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953348",
+    "title": "Kinetic Molecular Theory: Gas Pressure | High School Chemistry HS-PS3-2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Kinetic-Molecular-Theory-Gas-Pressure-High-School-Chemistry-HS-PS3-2-18953348",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954481",
+    "title": "Lab Safety and Lab Equipment Activity | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Lab-Safety-and-Lab-Equipment-Activity-High-School-Chemistry-18954481",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953769",
+    "title": "Le Chatelier's Principle: Design a Plant | High School Chemistry HS-PS1-6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Le-Chateliers-Principle-Design-a-Plant-High-School-Chemistry-HS-PS1-6-18953769",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954044",
+    "title": "Lewis Structures: Covalent Bonds with Clay | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Lewis-Structures-Covalent-Bonds-with-Clay-High-School-Chemistry-18954044",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953298",
+    "title": "Limiting Reactant Lab: What Runs Out First? | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Limiting-Reactant-Lab-What-Runs-Out-First-High-School-Chemistry-18953298",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953115",
+    "title": "Molar Mass Lab: Grams and Moles | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Molar-Mass-Lab-Grams-and-Moles-High-School-Chemistry-18953115",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953524",
+    "title": "Molarity Lab: Fill to the Line | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Molarity-Lab-Fill-to-the-Line-High-School-Chemistry-18953524",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953266",
+    "title": "Mole Ratios with a Balanced Equation | High School Chemistry HS-PS1-7",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Mole-Ratios-with-a-Balanced-Equation-High-School-Chemistry-HS-PS1-7-18953266",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953086",
+    "title": "Naming Covalent Compounds and Acids | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Naming-Covalent-Compounds-and-Acids-High-School-Chemistry-18953086",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953050",
+    "title": "Naming Ionic Compounds Card Game | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Naming-Ionic-Compounds-Card-Game-High-School-Chemistry-18953050",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954443",
+    "title": "Nuclear Fission and Fusion: Domino Chain | High School Chemistry HS-PS1-8",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Nuclear-Fission-and-Fusion-Domino-Chain-High-School-Chemistry-HS-PS1-8-18954443",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953138",
+    "title": "Percent Composition by Mass | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Percent-Composition-by-Mass-High-School-Chemistry-18953138",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953315",
+    "title": "Percent Yield Lab: Fizzy Tablets | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Percent-Yield-Lab-Fizzy-Tablets-High-School-Chemistry-18953315",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954281",
+    "title": "Periodic Table Trends: Radius and Energy | High School Chemistry HS-PS1-1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Periodic-Table-Trends-Radius-and-Energy-High-School-Chemistry-HS-PS1-1-18954281",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954082",
+    "title": "Polar and Nonpolar Molecules Lab | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Polar-and-Nonpolar-Molecules-Lab-High-School-Chemistry-18954082",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953065",
+    "title": "Polyatomic Ions: Read the Label | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Polyatomic-Ions-Read-the-Label-High-School-Chemistry-18953065",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954150",
+    "title": "Polymers Lab: The Water Trap | High School Chemistry HS-PS2-6",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Polymers-Lab-The-Water-Trap-High-School-Chemistry-HS-PS2-6-18954150",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954404",
+    "title": "Radioactive Decay: Alpha, Beta, and Gamma | High School Chemistry HS-PS1-8",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Radioactive-Decay-Alpha-Beta-and-Gamma-High-School-Chemistry-HS-PS1-8-18954404",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953233",
+    "title": "Redox Reactions Lab: A Battery from Coins | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Redox-Reactions-Lab-A-Battery-from-Coins-High-School-Chemistry-18953233",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954515",
+    "title": "Significant Figures Activity: Three Rulers | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Significant-Figures-Activity-Three-Rulers-High-School-Chemistry-18954515",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953215",
+    "title": "Single Replacement: The Activity Series | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Single-Replacement-The-Activity-Series-High-School-Chemistry-18953215",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953507",
+    "title": "Solubility Curves Lab: Does Warm Hold More? | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Solubility-Curves-Lab-Does-Warm-Hold-More-High-School-Chemistry-18953507",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953690",
+    "title": "Thermochemistry Lab: Enthalpy, Heat of Reaction | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Thermochemistry-Lab-Enthalpy-Heat-of-Reaction-High-School-Chemistry-18953690",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953626",
+    "title": "Titration Lab: Neutralization Reactions | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Titration-Lab-Neutralization-Reactions-High-School-Chemistry-18953626",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953185",
+    "title": "Types of Chemical Reactions Lab | High School Chemistry HS-PS1-2",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Types-of-Chemical-Reactions-Lab-High-School-Chemistry-HS-PS1-2-18953185",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954063",
+    "title": "VSEPR: Molecular Shapes with Balloons | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/VSEPR-Molecular-Shapes-with-Balloons-High-School-Chemistry-18954063",
+    "kind": "lesson"
+   },
+   {
+    "id": "18954259",
+    "title": "Valence Electrons and Ions | High School Chemistry HS-PS1-1",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/Valence-Electrons-and-Ions-High-School-Chemistry-HS-PS1-1-18954259",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953600",
+    "title": "pH Calculations: Rain, Sea, and Vinegar | High School Chemistry",
+    "price": 2.75,
+    "list_price": 2.75,
+    "url": "https://www.teacherspayteachers.com/Product/pH-Calculations-Rain-Sea-and-Vinegar-High-School-Chemistry-18953600",
+    "kind": "lesson"
+   },
+   {
+    "id": "18953639",
+    "title": "Acids and Bases Test: Unit 9 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Acids-and-Bases-Test-Unit-9-Check-High-School-Chemistry-18953639",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18954162",
+    "title": "Chemical Bonding Test: Unit 4 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Chemical-Bonding-Test-Unit-4-Check-High-School-Chemistry-18954162",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18953466",
+    "title": "Gas Laws Test: Unit 8 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Gas-Laws-Test-Unit-8-Check-High-School-Chemistry-18953466",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18954595",
+    "title": "Measurement and Matter Test: Unit 1 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Measurement-and-Matter-Test-Unit-1-Check-High-School-Chemistry-18954595",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18954464",
+    "title": "Nuclear Chemistry Test: Atoms, Unit 2 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Nuclear-Chemistry-Test-Atoms-Unit-2-Check-High-School-Chemistry-18954464",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18954308",
+    "title": "Periodic Table Test: Unit 3 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Periodic-Table-Test-Unit-3-Check-High-School-Chemistry-18954308",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18953324",
+    "title": "Stoichiometry Test: Unit 7 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Stoichiometry-Test-Unit-7-Check-High-School-Chemistry-18953324",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18953146",
+    "title": "The Mole Test: Unit 5 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/The-Mole-Test-Unit-5-Check-High-School-Chemistry-18953146",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18953780",
+    "title": "Thermochemistry and Equilibrium Test: Unit 10 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Thermochemistry-and-Equilibrium-Test-Unit-10-Check-High-School-Chemistry-18953780",
+    "kind": "unit_test"
+   },
+   {
+    "id": "18953247",
+    "title": "Types of Chemical Reactions Test: Unit 6 Check | High School Chemistry",
+    "price": 2.5,
+    "list_price": 2.5,
+    "url": "https://www.teacherspayteachers.com/Product/Types-of-Chemical-Reactions-Test-Unit-6-Check-High-School-Chemistry-18953247",
+    "kind": "unit_test"
+   }
   ]
  }
 }

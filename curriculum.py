@@ -66,7 +66,7 @@ GROUP_LABEL = {
 COURSE_COVER = {
     "kindergarten": "18696909", "grade1": "18727409", "grade2": "18782017", "grade3": "18798481", "grade4": "18815351",
     "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science2": "18938039", "science3": "18941764", "science4": "18942978", "science5": "18927582",
-    "sciencemsl": "18948737", "sciencemse": "18949958", "sciencemsp": "18947511", "sciencehsp": "18951748",
+    "sciencemsl": "18948737", "sciencemse": "18949958", "sciencemsp": "18947511", "sciencehsp": "18951748", "sciencehsc": "18954239",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
