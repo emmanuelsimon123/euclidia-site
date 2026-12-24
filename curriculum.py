@@ -52,6 +52,7 @@ KIND_LABEL = {
     "groundhog": "Groundhog Day Activity",  # (2026-12-21)
     "christmas": "Christmas Activity",  # (owner 2026-12-06: games, color by number, crafts, escape rooms)
     "new_year": "New Year Activity",  # (2026-12-08: Welcome Back from Winter Break Math, New Years 2027)
+    "season": "Seasonal Activity",  # (2026-12-24: penguins, snow, 100th day, Lunar New Year)
     "other": "Resource",
 }
 
@@ -60,6 +61,7 @@ GROUP_LABEL = {
     "bundle": "Topic bundles", "sub_plans": "Sub plans", "bell_ringers": "Bell ringers", "exam": "Midterms and finals",
     "winter": "Snow day packets", "groundhog": "Groundhog Day activities", "christmas": "Christmas activities",
     "new_year": "New Year activities",
+    "season": "Seasonal activities",
 }
 
 # The lesson shown on each course's card and at the top of its page (Guided Notes product number, or the whole lesson's)
