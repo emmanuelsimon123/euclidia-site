@@ -34,7 +34,7 @@
   <div class="footer-grid">
     <div>
       <div class="footer-logo">Eucli<span>dia</span></div>
-      <p class="footer-tagline">Thoughtful tools for the work of teaching. Print-ready math lessons and a free classroom game.</p>
+      <p class="footer-tagline">Thoughtful tools for the work of teaching. Print-ready lessons and a free classroom game.</p>
     </div>
     <div>
       <div class="footer-col-title">Navigate</div>

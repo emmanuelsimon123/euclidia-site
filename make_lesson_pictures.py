@@ -257,7 +257,10 @@ def make_elementary(job):
                     return number, None, f"{folder}: the {name} page of the preview is not in the lesson"
                 views.append((*elementary_view(lesson[same]), same))
         score, x, y, same = max(views)
-        pix = lesson[same].get_pixmap(dpi=200, clip=fitz.Rect(x, y, x + ZOOM, y + ZOOM * THUMB[1] / THUMB[0]))
+        clip = fitz.Rect(x, y, x + ZOOM, y + ZOOM * THUMB[1] / THUMB[0])
+        if "chart" in pages:  # an ELA lesson: the top of its anchor chart, with the title
+            clip = fitz.Rect(0, 0, 612, 612 * THUMB[1] / THUMB[0])
+        pix = lesson[same].get_pixmap(dpi=200, clip=clip)
         Image.frombytes("RGB", (pix.width, pix.height), pix.samples).resize(THUMB, Image.LANCZOS).save(
             os.path.join(out, "thumb.webp"), quality=55, method=5)
     return number, round(score * 1000), None
