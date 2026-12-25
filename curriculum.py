@@ -70,7 +70,7 @@ COURSE_COVER = {
     "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science2": "18938039", "science3": "18941764", "science4": "18942978", "science5": "18927582",
     "sciencemsl": "18948737", "sciencemse": "18949958", "sciencemsp": "18947511", "sciencehsp": "18951748", "sciencehsc": "18954239", "sciencehse": "18955160", "sciencehsb": "18957741",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
-    "geometry": "18276278", "algebra2": "18188741", "ap_precalc": "18574861", "hs_topics": "17801469",
+    "geometry": "18276278", "algebra2": "18188741", "ela2": "18962292", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
 
 
@@ -88,6 +88,7 @@ COURSE_GRADES = {
     "science3": ["3rd grade"],
     "science4": ["4th grade"],
     "science5": ["5th grade"],
+    "ela2": ["2nd grade"], "ela3": ["3rd grade"], "ela4": ["4th grade"], "ela5": ["5th grade"],
     "sciencemsl": ["6th grade", "7th grade", "8th grade"],
     "sciencemse": ["6th grade", "7th grade", "8th grade"],
     "sciencemsp": ["6th grade", "7th grade", "8th grade"],
@@ -99,15 +100,16 @@ COURSE_GRADES = {
 GRADE_LABEL = {"grade6": "6th grade", "grade7": "7th grade", "grade8": "8th grade", "prealgebra": "7th and 8th grade"}
 GRADE_BAND = {"grade6": "middle", "grade7": "middle", "grade8": "middle", "prealgebra": "middle"}
 BANDS = (("elementary", "elementary", "Kindergarten to 5th grade"), ("middle", "middle-school", "Middle school"),
-         ("high", "high-school", "High school"), ("science", "science", "Science"))  # (band, link target on shop.html, heading)
+         ("high", "high-school", "High school"), ("science", "science", "Science"),
+         ("ela", "ela", "English language arts"))  # (band, link target on shop.html, heading)
 
 # How each lesson ends, in the words of the full-year listings on TPT
 LESSON_ENDS = {"kindergarten": "a game", "grade1": "a game or craft", "grade2": "a game or craft"}
 
 # The pictured pages of a lesson, in the order of the viewer's buttons (look-inside.js knows the same names)
 LOOK_PAGES = {"notes": "Student notes", "teacher": "Teacher notes with answers", "worksheet": "Worksheet", "key": "Answer key"}
-FAN = ("teacher", "worksheet", "play", "day2", "notes", "practice")  # at the top of a page, the last one lies on top
-ELEMENTARY_PAGES = {"notes": "Student notes", "day2": "Day 2 page", "slides": "Slides",  # a science lesson
+FAN = ("teacher", "worksheet", "play", "day2", "notes", "practice", "chart")  # at the top of a page, the last one lies on top
+ELEMENTARY_PAGES = {"chart": "Anchor chart", "notes": "Student notes", "day2": "Day 2 page", "slides": "Slides",  # a science lesson
                     "practice": "Practice page", "play": "Play page", "teacher": "Teacher page"}
 
 
@@ -374,12 +376,19 @@ def one_by_one(course):
 
 def lesson_contents(course):
     """What is in every lesson of a K to 5 course."""
+    if is_ela(course):
+        return ("teacher pages with what to say, an anchor chart, guided notes, matching PowerPoint slides, practice, a card activity, "
+                "an exit check, and answer keys")
     if is_science(course):
         notes = "picture pages to read aloud" if course["key"] == "sciencek" else "guided notes"
         return (f"teacher pages with what to say and every answer, {notes}, matching PowerPoint slides, practice, "
                 "a hands-on or real data part, an exit check, and answer keys")
     return (f"teacher pages with what to say and every answer, practice pages, "
             f"{LESSON_ENDS.get(course['key'], 'a game, craft or activity')}, and answer keys")
+
+
+def is_ela(course):
+    return course["key"].startswith("ela")
 
 
 def is_science(course):
@@ -498,6 +507,7 @@ def unit_page(course, unit, prev_u, next_u):
     if young:
         ends = "picture pages, slides and a hands-on part" if course["key"] == "sciencek" else \
             "guided notes, slides and a hands-on or real data part" if is_science(course) else \
+            "an anchor chart, guided notes, slides and a card activity" if is_ela(course) else \
             f"practice and {LESSON_ENDS.get(course['key'], 'a game, craft or activity')}"
         desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with teacher pages, {ends}"
                 + (", plus a unit check." if unit.get("test") else "."))
@@ -528,9 +538,11 @@ def unit_page(course, unit, prev_u, next_u):
         offers.append(offer(buy_button(b, "Bundle on TPT", place), b["title"]))
     out.append(page_top(f'<a href="/shop.html">All courses</a> / <a href="/{course_path(course)}">{esc(course["name"])}</a> / '
                         f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
-    files = "Each lesson is one print-ready PDF. " if young else "Answers are included with both parts, as PDF and Word files. "
+    files = "Each lesson is a print-ready PDF and an editable Word file. " if young else "Answers are included with both parts, as PDF and Word files. "
     if is_science(course):
         files = "Each lesson is a print-ready PDF and a PowerPoint file. "
+    if is_ela(course):
+        files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
     out.append(f'<h2 class="cur-h2">Lessons</h2><p class="cur-note">{files}'
                'Each price opens Teachers Pay Teachers (TPT), where you buy and download.</p><ol class="cur-lessons">')
     for l in unit["lessons"]:
@@ -577,18 +589,22 @@ def course_card(c, level, short=False):
     _, cover = course_cover(c)
     pic = (f'<div class="cur-course-shot"><img src="/{PICTURES_URL}/{picture_id(cover)}/thumb.webp" '
            f'alt="From the lesson {esc(cover["name"])}" width="480" height="300" loading="lazy" decoding="async"></div>') if cover else ""
-    if short and is_science(c):
+    if short and is_ela(c):
+        what = f"{plural(n, 'lesson')} with slides and anchor charts"
+    elif short and is_science(c):
         what = f"{plural(n, 'lesson')} with slides and hands-on parts"
     else:
         what = plural(n, "lesson") if short or is_topic_group(c) else f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}"
     price = f"<p>Full year {esc(price_text(fy))}</p>" if fy else "<p>Single lessons and bundles</p>"
     go = "" if short else '<span class="cur-course-go">See every lesson <span aria-hidden="true">&rarr;</span></span>'
-    wide = " is-wide" if is_science(c) or not fy else ""  # science has a row of its own
+    wide = " is-wide" if is_science(c) or is_ela(c) or not fy else ""  # science has a row of its own
     return (f'<a class="cur-course{wide}" href="/{course_path(c)}">{pic}<div class="cur-course-text"><h{level}>{esc(c["name"])}</h{level}>'
             f'<p>{esc(what)}</p>{"" if short else price}{go}</div></a>')
 
 
 def band_of(course):
+    if is_ela(course):
+        return "ela"
     if is_science(course):
         return "science"
     return "elementary" if course.get("elementary") else GRADE_BAND.get(course["key"], "high")
@@ -605,10 +621,11 @@ def write_course_cards(cat):
     fill("shop.html", "COURSES", "\n" + "".join(cards))
     full = [c for c in cat["courses"] if c.get("full_year")]
     science = [c for c in full if is_science(c)]
-    young = [c for c in full if c.get("elementary") and c not in science]
+    ela = [c for c in full if is_ela(c)]
+    young = [c for c in full if c.get("elementary") and c not in science and c not in ela]
     older = [c for c in full if not c.get("elementary")]
     home = [f'<div class="cur-courses{" is-small" if group is young else ""}">'
-            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older, science) if group]
+            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older, science, ela) if group]
     fill("index.html", "COURSES", "\n" + "".join(home))
     words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
              "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"]
@@ -654,10 +671,11 @@ def filter_rows(cat):
              "sciencemsp": "Middle School Physical Science", "sciencehsb": "High School Biology",
              "sciencehsc": "High School Chemistry", "sciencehsp": "High School Physics",
              "sciencehse": "High School Earth and Space Science",
+             **{f"ela{n}": f"{w} Grade Grammar and Vocabulary" for n, w in ((2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))},
              "social_k2": "K to 2nd Grade Social Studies", "social_35": "3rd to 5th Grade Social Studies",
              "social_68": "6th to 8th Grade Social Studies"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
-    elem.update({k: v for k, v in COURSE_GRADES.items() if k.startswith("science")})
+    elem.update({k: v for k, v in COURSE_GRADES.items() if k.startswith(("science", "ela"))})
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     elem.update({"social_k2": ["Kindergarten", "1st grade", "2nd grade"], "social_35": ["3rd grade", "4th grade", "5th grade"],
                  "social_68": ["6th grade", "7th grade", "8th grade"]})
