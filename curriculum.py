@@ -70,7 +70,7 @@ COURSE_COVER = {
     "grade5": "18899126", "sciencek": "18930825", "science1": "18936281", "science2": "18938039", "science3": "18941764", "science4": "18942978", "science5": "18927582",
     "sciencemsl": "18948737", "sciencemse": "18949958", "sciencemsp": "18947511", "sciencehsp": "18951748", "sciencehsc": "18954239", "sciencehse": "18955160", "sciencehsb": "18957741",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
-    "geometry": "18276278", "algebra2": "18188741", "ela2": "18962292", "ela3": "18962753", "ela4": "18963310", "ela5": "18963677", "ap_precalc": "18574861", "hs_topics": "17801469",
+    "geometry": "18276278", "algebra2": "18188741", "ela2": "18962292", "ela3": "18962753", "ela4": "18963310", "ela5": "18963677", "ela1": "18964457", "ap_precalc": "18574861", "hs_topics": "17801469",
 }
 
 
@@ -88,6 +88,7 @@ COURSE_GRADES = {
     "science3": ["3rd grade"],
     "science4": ["4th grade"],
     "science5": ["5th grade"],
+    "elak": ["Kindergarten"], "ela1": ["1st grade"], "ela6": ["6th grade"], "ela7": ["7th grade"], "ela8": ["8th grade"],
     "ela2": ["2nd grade"], "ela3": ["3rd grade"], "ela4": ["4th grade"], "ela5": ["5th grade"],
     "sciencemsl": ["6th grade", "7th grade", "8th grade"],
     "sciencemse": ["6th grade", "7th grade", "8th grade"],
@@ -671,7 +672,8 @@ def filter_rows(cat):
              "sciencemsp": "Middle School Physical Science", "sciencehsb": "High School Biology",
              "sciencehsc": "High School Chemistry", "sciencehsp": "High School Physics",
              "sciencehse": "High School Earth and Space Science",
-             **{f"ela{n}": f"{w} Grade Grammar and Vocabulary" for n, w in ((2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))},
+             **{f"ela{n}": f"{w} Grade Grammar and Vocabulary" for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"), (6, "6th"), (7, "7th"), (8, "8th"))},
+             "elak": "Kindergarten Grammar and Vocabulary",
              "social_k2": "K to 2nd Grade Social Studies", "social_35": "3rd to 5th Grade Social Studies",
              "social_68": "6th to 8th Grade Social Studies"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}

@@ -169,7 +169,7 @@ def elementary_folders():
                 found[number] = os.path.join(SOURCE, "course_plans", course, "listing", f"lesson_{unit}_{lesson}")
     if os.path.exists(os.path.join(GRAMMAR, "POSTING_LOG.tsv")):  # 2nd to 5th grade Grammar and Vocabulary (2026-12-25)
         with open(os.path.join(GRAMMAR, "POSTING_LOG.tsv"), encoding="utf-8") as f:
-            for g, unit, lesson, number in re.findall(r"\bela(\d)_(\d+)_(\d+)\s+(\d{8})\b", f.read()):
+            for g, unit, lesson, number in re.findall(r"\bela([k\d])_(\d+)_(\d+)\s+(\d{8})\b", f.read()):
                 found[number] = os.path.join(GRAMMAR, "listing", f"g{g}", f"lesson_{unit}_{lesson}")
     return found
 
