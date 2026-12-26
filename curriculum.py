@@ -541,7 +541,7 @@ def unit_page(course, unit, prev_u, next_u):
                         f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
     files = "Each lesson is a print-ready PDF and an editable Word file. " if young else "Answers are included with both parts, as PDF and Word files. "
     if is_science(course):
-        files = "Each lesson is a print-ready PDF and a PowerPoint file. "
+        files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
     if is_ela(course):
         files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
     out.append(f'<h2 class="cur-h2">Lessons</h2><p class="cur-note">{files}'
