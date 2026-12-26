@@ -675,12 +675,14 @@ def filter_rows(cat):
              **{f"ela{n}": f"{w} Grade Grammar and Vocabulary" for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"), (6, "6th"), (7, "7th"), (8, "8th"))},
              "elak": "Kindergarten Grammar and Vocabulary",
              "social_k2": "K to 2nd Grade Social Studies", "social_35": "3rd to 5th Grade Social Studies",
-             "social_68": "6th to 8th Grade Social Studies"}
+             "social_68": "6th to 8th Grade Social Studies",
+             "hist5": "5th Grade US History", "hist6": "6th Grade Ancient World", "hist8": "8th Grade US History"}
     elem = {f"grade{n}": [f"{w} grade"] for n, w in ((1, "1st"), (2, "2nd"), (3, "3rd"), (4, "4th"), (5, "5th"))}
     elem.update({k: v for k, v in COURSE_GRADES.items() if k.startswith(("science", "ela"))})
     elem["elementary"] = ["1st grade", "2nd grade", "3rd grade", "4th grade", "5th grade"]
     elem.update({"social_k2": ["Kindergarten", "1st grade", "2nd grade"], "social_35": ["3rd grade", "4th grade", "5th grade"],
-                 "social_68": ["6th grade", "7th grade", "8th grade"]})
+                 "social_68": ["6th grade", "7th grade", "8th grade"],
+                 "hist5": ["5th grade"], "hist6": ["6th grade"], "hist8": ["8th grade"]})
     for k, items in cat.get("more", {}).items():
         # the K to 2 elf kit (2026-12-07); 1st to 5th grade New Year items (2026-12-08); Kindergarten Math (2026-12-09)
         grades = {"k2": ["Kindergarten", "1st grade", "2nd grade"], "kindergarten": ["Kindergarten"],
