@@ -63,6 +63,7 @@ ELEMENTARY = {"kindergarten": "k", "grade1": "g1", "grade2": "g2", "grade3": "g3
               "sciencek": "sk", "science1": "s1", "science2": "s2", "science3": "s3", "science4": "s4", "science5": "s5",
               **{f"science{k}": k for k in ("msl", "mse", "msp", "hsb", "hsc", "hsp", "hse")}}
 GRAMMAR = os.path.join(SOURCE, "course_plans", "ela_social_studies", "grammar")
+HISTORY = os.path.join(SOURCE, "course_plans", "ela_social_studies", "history")
 FIGURES = os.path.join(HERE, "data", "lesson_figures.json")
 OUT = os.path.join(HERE, "images", "lessons")
 PAGES = {"notes": ("notes", "preview_lesson_notes.png"), "teacher": ("notes", "preview_teacher_notes.png"),
@@ -171,6 +172,10 @@ def elementary_folders():
         with open(os.path.join(GRAMMAR, "POSTING_LOG.tsv"), encoding="utf-8") as f:
             for g, unit, lesson, number in re.findall(r"\bela([k\d])_(\d+)_(\d+)\s+(\d{8})\b", f.read()):
                 found[number] = os.path.join(GRAMMAR, "listing", f"g{g}", f"lesson_{unit}_{lesson}")
+    if os.path.exists(os.path.join(HISTORY, "POSTING_LOG.tsv")):  # US History 5th and 8th, the Ancient World 6th (2026-12-27)
+        with open(os.path.join(HISTORY, "POSTING_LOG.tsv"), encoding="utf-8") as f:
+            for g, unit, lesson, number in re.findall(r"\bhist(\d)_(\d+)_(\d+)\s+(\d{8})\b", f.read()):
+                found[number] = os.path.join(HISTORY, "listing", f"g{g}", f"lesson_{unit}_{lesson}")
     return found
 
 
@@ -184,6 +189,8 @@ def page_name(pdf_page):
     if re.match(r"\s*Anchor Chart\b", head):
         return "chart"
     if re.search(r"\n\s*Cards:", head) and "Grade ELA" in pdf_page.get_text():
+        return "day2"
+    if re.search(r"\n\s*(?:Write|Cards):", head) and re.search(r"US History|The Ancient World", pdf_page.get_text()):
         return "day2"
     if re.search(r"\bPractice \d", head):
         return "practice"
@@ -223,8 +230,8 @@ def make_elementary(job):
     if not own:  # a science listing is a ZIP: its PDF is in the unit's folder
         unit, lesson = re.search(r"lesson_(\d+)_(\d+)$", folder).groups()
         own = glob.glob(os.path.join(folder, "..", "..", "units", f"u{unit}", f"*Lesson_{unit}_{lesson}_*.pdf"))
-        if folder.startswith(GRAMMAR):
-            own = glob.glob(os.path.join(GRAMMAR, "out", os.path.basename(os.path.dirname(folder)), f"*_Lesson_{unit}_{lesson}_*.pdf"))
+        if folder.startswith((GRAMMAR, HISTORY)):
+            own = glob.glob(os.path.join(HISTORY if folder.startswith(HISTORY) else GRAMMAR, "out", os.path.basename(os.path.dirname(folder)), f"*_Lesson_{unit}_{lesson}_*.pdf"))
     if len(own) != 1:
         return number, None, f"{folder}: {len(own)} lesson files"
     preview = os.path.join(folder, "preview.pdf")

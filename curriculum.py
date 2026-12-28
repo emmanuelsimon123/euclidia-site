@@ -10,9 +10,10 @@ course_plans/website_catalog/build_catalog.py from the live TPT store) and write
   curriculum/catalog.json             compact list for the filter on shop.html
   the course cards on shop.html and index.html, between their BUILD markers
 
-The kindergarten to 5th grade courses (math and science): the catalog lists their TPT listings without units,
-so data/elementary_courses.json says which listing is which lesson. Titles, links and
-prices always come from the catalog. One listing there is one whole lesson.
+The kindergarten to 5th grade math courses, science, grammar and social studies: the catalog lists their TPT listings
+without units, so data/elementary_courses.json says which listing is which lesson. Titles, links and
+prices always come from the catalog. One listing there is one whole lesson. A lesson of social studies has its
+own name as a third entry, because several TPT titles begin with the same words.
 
 Lesson pictures come from images/lessons/<notes product number>/ (made by
 make_lesson_pictures.py). A lesson without that folder gets a row with no picture.
@@ -71,6 +72,7 @@ COURSE_COVER = {
     "sciencemsl": "18948737", "sciencemse": "18949958", "sciencemsp": "18947511", "sciencehsp": "18951748", "sciencehsc": "18954239", "sciencehse": "18955160", "sciencehsb": "18957741",
     "grade6": "18340331", "grade7": "17369117", "grade8": "17958511", "prealgebra": "18338037", "algebra1": "18125842",
     "geometry": "18276278", "algebra2": "18188741", "ela2": "18962292", "ela3": "18962753", "ela4": "18963310", "ela5": "18963677", "ela1": "18964457", "elak": "18964762", "ela6": "18965098", "ela7": "18965262", "ela8": "18965544", "ap_precalc": "18574861", "hs_topics": "17801469",
+    "hist5": "18974801", "hist6": "18976042", "hist8": "18979196",
 }
 
 
@@ -90,6 +92,7 @@ COURSE_GRADES = {
     "science5": ["5th grade"],
     "elak": ["Kindergarten"], "ela1": ["1st grade"], "ela6": ["6th grade"], "ela7": ["7th grade"], "ela8": ["8th grade"],
     "ela2": ["2nd grade"], "ela3": ["3rd grade"], "ela4": ["4th grade"], "ela5": ["5th grade"],
+    "hist5": ["5th grade"], "hist6": ["6th grade"], "hist8": ["8th grade"],
     "sciencemsl": ["6th grade", "7th grade", "8th grade"],
     "sciencemse": ["6th grade", "7th grade", "8th grade"],
     "sciencemsp": ["6th grade", "7th grade", "8th grade"],
@@ -102,7 +105,7 @@ GRADE_LABEL = {"grade6": "6th grade", "grade7": "7th grade", "grade8": "8th grad
 GRADE_BAND = {"grade6": "middle", "grade7": "middle", "grade8": "middle", "prealgebra": "middle"}
 BANDS = (("elementary", "elementary", "Kindergarten to 5th grade"), ("middle", "middle-school", "Middle school"),
          ("high", "high-school", "High school"), ("science", "science", "Science"),
-         ("ela", "ela", "English language arts"))  # (band, link target on shop.html, heading)
+         ("ela", "ela", "English language arts"), ("social", "social-studies", "Social studies"))  # (band, link target on shop.html, heading)
 
 # How each lesson ends, in the words of the full-year listings on TPT
 LESSON_ENDS = {"kindergarten": "a game", "grade1": "a game or craft", "grade2": "a game or craft"}
@@ -154,11 +157,11 @@ def load_catalog():
 
         units = []
         for u in c["units"]:
-            whole = [(num, take(number, "lesson")) for num, number in u["lessons"]]
+            whole = [(num, take(number, "lesson"), own) for num, number, *own in u["lessons"]]
             units.append({"num": u["num"], "name": u["name"], "bundle": take(u["bundle"], "bundle"),
                           "test": take(u["check"], "unit_test"),
-                          "lessons": [{"num": num, "name": lesson_name(x["title"]), "whole": x,
-                                       "notes": None, "worksheet": None, "pair": None} for num, x in whole if x]})
+                          "lessons": [{"num": num, "name": own[0] if own else lesson_name(x["title"]), "whole": x,
+                                       "notes": None, "worksheet": None, "pair": None} for num, x, own in whole if x]})
         year = next((x for x in items.values() if x["kind"] == "full_year"), None)
         extras = [{**x, "kind": "christmas"} if x["kind"] == "lesson" and "Christmas" in x["title"] else x
                   for x in items.values() if x is not year]
@@ -233,12 +236,15 @@ def shot(lesson, look=True, label="Look inside"):
     return f'<a class="cur-shot" {look_link(lesson)}>{img}<span>{esc(label)}</span></a>'
 
 
-def fan(lesson, more="", more_label=""):
-    """Three real pages from one lesson, for the top of a page."""
+def fan(lesson, more="", more_label="", three=False):
+    """Three real pages from one lesson, for the top of a page. The look is made for three: a fourth page
+    lands beside the others and is cut off on a phone. three=True leaves the Day 2 page out then."""
     number = picture_id(lesson) if lesson else None
     if not number:
         return ""
     pages = dict(look_pages(lesson))
+    if three and sum(k in pages for k in FAN) > 3:
+        pages.pop("day2", None)
     imgs = "".join(f'<img src="/{PICTURES_URL}/{number}/{key}.webp" alt="{pages[key]} for {esc(lesson["name"])}" '
                    f'width="800" height="1149" decoding="async">' for key in FAN if key in pages)
     extra = f' data-more="{esc(more)}" data-more-label="{esc(more_label)}"' if more else ""
@@ -380,6 +386,9 @@ def lesson_contents(course):
     if is_ela(course):
         return ("teacher pages with what to say, an anchor chart, guided notes, matching PowerPoint slides, practice, a card activity, "
                 "an exit check, and answer keys")
+    if is_history(course):
+        return ("teacher pages with what to say, an anchor chart, guided notes, matching PowerPoint slides, practice, a Day 2 activity, "
+                "an exit check, and answer keys")
     if is_science(course):
         notes = "picture pages to read aloud" if course["key"] == "sciencek" else "guided notes"
         return (f"teacher pages with what to say and every answer, {notes}, matching PowerPoint slides, practice, "
@@ -394,6 +403,11 @@ def is_ela(course):
 
 def is_science(course):
     return course["key"].startswith("science")
+
+
+def is_history(course):
+    """Social studies: US History for 5th and 8th grade, the Ancient World for 6th (2026-12-27)."""
+    return course["key"].startswith("hist")
 
 
 def lesson_count(course):
@@ -454,7 +468,7 @@ def course_page(course):
         plan = "month by month" if course.get("elementary") else "unit by unit and day by day"
         offers.append(offer(buy_button(guide, "Pacing guide on TPT", place), f"The year at a glance, {plan}.{free}"))
     cover_unit, cover = course_cover(course)
-    picture = fan(cover, unit_href(course, cover_unit), f"Open Unit {cover_unit['num']} to buy it") if cover else ""
+    picture = fan(cover, unit_href(course, cover_unit), f"Open Unit {cover_unit['num']} to buy it", is_history(course)) if cover else ""
     if cover and topics:
         picture = fan(cover, unit_href(course, cover_unit), "See this lesson's prices")
     out.append(page_top(f'<a href="/shop.html">All courses</a> / {esc(course["name"])}', course["name"], lead, offers, picture))
@@ -467,6 +481,9 @@ def course_page(course):
             meta += f" · {u['ref']['course_name']} Unit {u['ref']['unit']}"
         elif u.get("note"):
             meta += f" · {u['note']}"
+        elif is_history(course):  # which lesson of the unit a teacher can try for free
+            gift = [l["name"] for l in u["lessons"] if (l.get("whole") or {}).get("price") == 0]
+            meta += f" · Free lesson: {', '.join(gift)}" if gift else ""
         cover = unit_cover(u)
         number = f'<span class="cur-unit-num">{esc(label)}</span>' if label else ""
         out.append(f'<li class="cur-unit{" has-picture" if cover else ""}">{shot(cover, look=False) if cover else ""}'
@@ -509,6 +526,7 @@ def unit_page(course, unit, prev_u, next_u):
         ends = "picture pages, slides and a hands-on part" if course["key"] == "sciencek" else \
             "guided notes, slides and a hands-on or real data part" if is_science(course) else \
             "an anchor chart, guided notes, slides and a card activity" if is_ela(course) else \
+            "an anchor chart, guided notes, slides and a Day 2 activity" if is_history(course) else \
             f"practice and {LESSON_ENDS.get(course['key'], 'a game, craft or activity')}"
         desc = (f"{course['name']} Unit {unit['num']}: {unit['name']}. {plural(n, 'lesson')}, each with teacher pages, {ends}"
                 + (", plus a unit check." if unit.get("test") else "."))
@@ -526,6 +544,8 @@ def unit_page(course, unit, prev_u, next_u):
             f"with a worked answer key. {choice}")
     if young:
         days = "" if course["key"] == "kindergarten" else " Each lesson takes two school days."
+        if course["key"] == "hist5":
+            days = " Each lesson takes three class periods, or two with the writing as homework."
         lead = f"{plural(n, 'lesson')}. Each lesson has {lesson_contents(course)}.{days} Buy one lesson, or the whole unit."
     offers = []
     if unit.get("bundle"):
@@ -538,11 +558,11 @@ def unit_page(course, unit, prev_u, next_u):
     for b in unit.get("bundles", []):
         offers.append(offer(buy_button(b, "Bundle on TPT", place), b["title"]))
     out.append(page_top(f'<a href="/shop.html">All courses</a> / <a href="/{course_path(course)}">{esc(course["name"])}</a> / '
-                        f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
+                        f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit), three=is_history(course))))
     files = "Each lesson is a print-ready PDF and an editable Word file. " if young else "Answers are included with both parts, as PDF and Word files. "
     if is_science(course):
         files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
-    if is_ela(course):
+    if is_ela(course) or is_history(course):
         files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
     out.append(f'<h2 class="cur-h2">Lessons</h2><p class="cur-note">{files}'
                'Each price opens Teachers Pay Teachers (TPT), where you buy and download.</p><ol class="cur-lessons">')
@@ -590,7 +610,7 @@ def course_card(c, level, short=False):
     _, cover = course_cover(c)
     pic = (f'<div class="cur-course-shot"><img src="/{PICTURES_URL}/{picture_id(cover)}/thumb.webp" '
            f'alt="From the lesson {esc(cover["name"])}" width="480" height="300" loading="lazy" decoding="async"></div>') if cover else ""
-    if short and is_ela(c):
+    if short and (is_ela(c) or is_history(c)):
         what = f"{plural(n, 'lesson')} with slides and anchor charts"
     elif short and is_science(c):
         what = f"{plural(n, 'lesson')} with slides and hands-on parts"
@@ -598,7 +618,7 @@ def course_card(c, level, short=False):
         what = plural(n, "lesson") if short or is_topic_group(c) else f"{plural(n, 'lesson')}, {plural(len(c['units']), 'unit')}"
     price = f"<p>Full year {esc(price_text(fy))}</p>" if fy else "<p>Single lessons and bundles</p>"
     go = "" if short else '<span class="cur-course-go">See every lesson <span aria-hidden="true">&rarr;</span></span>'
-    wide = " is-wide" if is_science(c) or is_ela(c) or not fy else ""  # science has a row of its own
+    wide = " is-wide" if is_science(c) or is_ela(c) or is_history(c) or not fy else ""  # science has a row of its own
     return (f'<a class="cur-course{wide}" href="/{course_path(c)}">{pic}<div class="cur-course-text"><h{level}>{esc(c["name"])}</h{level}>'
             f'<p>{esc(what)}</p>{"" if short else price}{go}</div></a>')
 
@@ -606,6 +626,8 @@ def course_card(c, level, short=False):
 def band_of(course):
     if is_ela(course):
         return "ela"
+    if is_history(course):
+        return "social"
     if is_science(course):
         return "science"
     return "elementary" if course.get("elementary") else GRADE_BAND.get(course["key"], "high")
@@ -623,10 +645,11 @@ def write_course_cards(cat):
     full = [c for c in cat["courses"] if c.get("full_year")]
     science = [c for c in full if is_science(c)]
     ela = [c for c in full if is_ela(c)]
-    young = [c for c in full if c.get("elementary") and c not in science and c not in ela]
+    social = [c for c in full if is_history(c)]
+    young = [c for c in full if c.get("elementary") and c not in science and c not in ela and c not in social]
     older = [c for c in full if not c.get("elementary")]
     home = [f'<div class="cur-courses{" is-small" if group is young else ""}">'
-            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older, science, ela) if group]
+            + "".join(course_card(c, 4, short=True) for c in group) + "</div>\n" for group in (young, older, science, ela, social) if group]
     fill("index.html", "COURSES", "\n" + "".join(home))
     words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
              "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"]

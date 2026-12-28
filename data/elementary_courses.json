@@ -3233,5 +3233,302 @@
     ]
    }
   ]
+ },
+ {
+  "key": "hist5",
+  "name": "5th Grade US History",
+  "slug": "5th-grade-us-history",
+  "units": [
+   {
+    "num": 1,
+    "name": "Before 1492 and After",
+    "bundle": "18974304",
+    "check": "18974288",
+    "lessons": [
+     ["1.1", "18974253", "Native Nations of North America"],
+     ["1.2", "18974259", "Why Europeans Explored"],
+     ["1.3", "18974266", "Columbus and the Taíno"],
+     ["1.4", "18974271", "The Columbian Exchange"],
+     ["1.5", "18974280", "European Colonization"]
+    ]
+   },
+   {
+    "num": 2,
+    "name": "The Colonies",
+    "bundle": "18974844",
+    "check": "18974838",
+    "lessons": [
+     ["2.1", "18974787", "Roanoke and Jamestown"],
+     ["2.2", "18974797", "Plymouth and the Mayflower Compact"],
+     ["2.3", "18974801", "The 13 Colonies"],
+     ["2.4", "18974806", "New England, Middle, and Southern Colonies"],
+     ["2.5", "18974814", "Life in the Colonies"],
+     ["2.6", "18974820", "Slavery in the Colonies"],
+     ["2.7", "18974827", "Colonial Government"]
+    ]
+   },
+   {
+    "num": 3,
+    "name": "The Road to Revolution",
+    "bundle": "18975273",
+    "check": "18975263",
+    "lessons": [
+     ["3.1", "18975206", "The French and Indian War"],
+     ["3.2", "18975214", "The Stamp Act"],
+     ["3.3", "18975221", "The Boston Massacre: Two Accounts"],
+     ["3.4", "18975228", "The Boston Tea Party"],
+     ["3.5", "18975238", "Patriots and Loyalists"],
+     ["3.6", "18975257", "Lexington and Concord"]
+    ]
+   },
+   {
+    "num": 4,
+    "name": "The War for Independence",
+    "bundle": "18975367",
+    "check": "18975356",
+    "lessons": [
+     ["4.1", "18975306", "The Declaration of Independence"],
+     ["4.2", "18975316", "George Washington, Commander"],
+     ["4.3", "18975328", "Women, Black Soldiers, and Native Nations in the War"],
+     ["4.4", "18975333", "Saratoga and the French"],
+     ["4.5", "18975341", "Yorktown and the Peace"],
+     ["4.6", "18975349", "American Revolution Timeline"]
+    ]
+   },
+   {
+    "num": 5,
+    "name": "A New Government",
+    "bundle": "18974942",
+    "check": "18974923",
+    "lessons": [
+     ["5.1", "18974867", "The Articles of Confederation"],
+     ["5.2", "18974873", "The Constitutional Convention"],
+     ["5.3", "18974880", "The Great Compromise and the Three-Fifths Clause"],
+     ["5.4", "18974893", "Three Branches, Checks, and Balances"],
+     ["5.5", "18974902", "Federalists and Anti-Federalists"],
+     ["5.6", "18974915", "The Bill of Rights"]
+    ]
+   },
+   {
+    "num": 6,
+    "name": "The Country Grows",
+    "bundle": "18975177",
+    "check": "18975168",
+    "lessons": [
+     ["6.1", "18975119", "Washington as First President"],
+     ["6.2", "18975130", "The Louisiana Purchase"],
+     ["6.3", "18975139", "Lewis and Clark"],
+     ["6.4", "18975147", "The War of 1812"],
+     ["6.5", "18975156", "Westward Expansion"],
+     ["6.6", "18975164", "The Trail of Tears"]
+    ]
+   }
+  ]
+ },
+ {
+  "key": "hist6",
+  "name": "6th Grade Ancient World",
+  "slug": "6th-grade-ancient-world",
+  "units": [
+   {
+    "num": 1,
+    "name": "How We Know, and the First People",
+    "bundle": "19003684",
+    "check": "19003665",
+    "lessons": [
+     ["1.1", "19003589", "Archaeology and Artifacts"],
+     ["1.2", "19003602", "Early Humans and Migration"],
+     ["1.3", "19003622", "The Neolithic Revolution"],
+     ["1.4", "19003638", "What Is a Civilization?"],
+     ["1.5", "19003652", "BCE and CE Timelines"]
+    ]
+   },
+   {
+    "num": 2,
+    "name": "Ancient Mesopotamia",
+    "bundle": "18980879",
+    "check": "18980677",
+    "lessons": [
+     ["2.1", "18980592", "Ancient Mesopotamia Map and Geography"],
+     ["2.2", "18980610", "The City-States of Sumer"],
+     ["2.3", "18980628", "Cuneiform and Early Writing"],
+     ["2.4", "18980641", "The Epic of Gilgamesh"],
+     ["2.5", "18980858", "Hammurabi's Code"],
+     ["2.6", "18980661", "Mesopotamian Empires, Akkad to Persia"]
+    ]
+   },
+   {
+    "num": 3,
+    "name": "Ancient Egypt and Kush",
+    "bundle": "18976137",
+    "check": "18976123",
+    "lessons": [
+     ["3.1", "18976042", "Ancient Egypt Map and the Nile"],
+     ["3.2", "18976055", "Ancient Egypt Social Structure"],
+     ["3.3", "18976068", "Hieroglyphics and the Rosetta Stone"],
+     ["3.4", "18976077", "Mummification and the Afterlife"],
+     ["3.5", "18976088", "Who Built the Pyramids?"],
+     ["3.6", "18976098", "Hatshepsut, King Tut, and Ramses"],
+     ["3.7", "18976112", "The Kingdom of Kush"]
+    ]
+   },
+   {
+    "num": 4,
+    "name": "Ancient Israel and India",
+    "bundle": "19003462",
+    "check": "19003448",
+    "lessons": [
+     ["4.1", "19003370", "Ancient Israel and Judaism"],
+     ["4.2", "19003387", "The Indus Valley Civilization"],
+     ["4.3", "19003399", "Hinduism and Buddhism"],
+     ["4.4", "19003418", "Ashoka and the Mauryan Empire"]
+    ]
+   },
+   {
+    "num": 5,
+    "name": "Ancient China",
+    "bundle": "18980831",
+    "check": "18980804",
+    "lessons": [
+     ["5.1", "18980701", "Ancient China Map and the Shang Dynasty"],
+     ["5.2", "18980719", "Confucianism, Daoism, and Legalism"],
+     ["5.3", "18980740", "The First Emperor and the Terracotta Warriors"],
+     ["5.4", "18980759", "The Han Dynasty"],
+     ["5.5", "18980789", "The Silk Road Map"]
+    ]
+   },
+   {
+    "num": 6,
+    "name": "Ancient Greece",
+    "bundle": "18976262",
+    "check": "18976240",
+    "lessons": [
+     ["6.1", "18976161", "Ancient Greece Map and Geography"],
+     ["6.2", "18976177", "Greek Democracy"],
+     ["6.3", "18976189", "Athens vs. Sparta"],
+     ["6.4", "18976203", "The Persian Wars"],
+     ["6.5", "18976210", "Greek Gods and Goddesses"],
+     ["6.6", "18976219", "Socrates and the Greek Thinkers"],
+     ["6.7", "18976232", "Alexander the Great"]
+    ]
+   },
+   {
+    "num": 7,
+    "name": "Ancient Rome",
+    "bundle": "19003349",
+    "check": "19003321",
+    "lessons": [
+     ["7.1", "19003230", "Romulus and Remus and the Map of Rome"],
+     ["7.2", "19003245", "The Roman Republic"],
+     ["7.3", "19003261", "Julius Caesar and the End of the Republic"],
+     ["7.4", "19003272", "The Pax Romana"],
+     ["7.5", "19003286", "Pompeii and Daily Life in Rome"],
+     ["7.6", "19003293", "The Rise of Christianity"],
+     ["7.7", "19003314", "The Fall of Rome"]
+    ]
+   },
+   {
+    "num": 8,
+    "name": "The Early Americas and Axum",
+    "bundle": "19003556",
+    "check": "19003544",
+    "lessons": [
+     ["8.1", "19003483", "The Maya"],
+     ["8.2", "19003496", "Early Peoples of the Andes"],
+     ["8.3", "19003533", "The Kingdom of Axum"]
+    ]
+   }
+  ]
+ },
+ {
+  "key": "hist8",
+  "name": "8th Grade US History",
+  "slug": "8th-grade-us-history",
+  "units": [
+   {
+    "num": 1,
+    "name": "Colonies to Revolution",
+    "bundle": "18978626",
+    "check": "18978601",
+    "lessons": [
+     ["1.1", "18978492", "Why People Came"],
+     ["1.2", "18978502", "Three Colonial Economies"],
+     ["1.3", "18978513", "Slavery and Resistance"],
+     ["1.4", "18978527", "The Road to War"],
+     ["1.5", "18978546", "Common Sense"],
+     ["1.6", "18978566", "The Declaration of Independence"],
+     ["1.7", "18978583", "Winning the War"]
+    ]
+   },
+   {
+    "num": 2,
+    "name": "The Constitution",
+    "bundle": "18979111",
+    "check": "18979092",
+    "lessons": [
+     ["2.1", "18978987", "The Articles and Shays' Rebellion"],
+     ["2.2", "18979013", "Compromises at the Convention"],
+     ["2.3", "18979036", "The Constitution"],
+     ["2.4", "18979057", "The Federalist Papers and the Anti-Federalists"],
+     ["2.5", "18979077", "The Bill of Rights"]
+    ]
+   },
+   {
+    "num": 3,
+    "name": "The New Republic",
+    "bundle": "18979267",
+    "check": "18979247",
+    "lessons": [
+     ["3.1", "18979142", "Washington's Farewell"],
+     ["3.2", "18979163", "Hamilton vs. Jefferson"],
+     ["3.3", "18979181", "Marbury v. Madison"],
+     ["3.4", "18979196", "The Louisiana Purchase"],
+     ["3.5", "18979215", "The War of 1812"],
+     ["3.6", "18979231", "The Monroe Doctrine"]
+    ]
+   },
+   {
+    "num": 4,
+    "name": "Growth and Change",
+    "bundle": "18979797",
+    "check": "18979779",
+    "lessons": [
+     ["4.1", "18979535", "The Industrial Revolution in America"],
+     ["4.2", "18979555", "Andrew Jackson"],
+     ["4.3", "18979580", "The Trail of Tears"],
+     ["4.4", "18979688", "Manifest Destiny"],
+     ["4.5", "18979712", "The Mexican American War"],
+     ["4.6", "18979732", "The Gold Rush"]
+    ]
+   },
+   {
+    "num": 5,
+    "name": "Reform",
+    "bundle": "18979486",
+    "check": "18979465",
+    "lessons": [
+     ["5.1", "18979388", "The Abolitionists"],
+     ["5.2", "18979404", "The Seneca Falls Convention"],
+     ["5.3", "18979427", "Schools, Prisons, and Reform"],
+     ["5.4", "18979449", "Immigration, 1820 to 1860"]
+    ]
+   },
+   {
+    "num": 6,
+    "name": "The Civil War and After",
+    "bundle": "18980170",
+    "check": "18980140",
+    "lessons": [
+     ["6.1", "18979903", "A Nation Divided"],
+     ["6.2", "18979992", "Dred Scott to Secession"],
+     ["6.3", "18980018", "North and South Compared"],
+     ["6.4", "18980041", "Battles and Turning Points"],
+     ["6.5", "18980059", "The Emancipation Proclamation"],
+     ["6.6", "18980084", "The Gettysburg Address"],
+     ["6.7", "18980106", "Reconstruction and Three Amendments"],
+     ["6.8", "18980127", "Black Codes and the End of Reconstruction"]
+    ]
+   }
+  ]
  }
 ]
