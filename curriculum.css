@@ -27,7 +27,7 @@
 .cur-fan img { position:absolute; top:34px; left:50%; width:270px; height:auto; background:#fff; border:1px solid #d9d2c2; box-shadow:0 14px 34px #33291626; transition:transform .35s ease; }
 .cur-fan img:nth-child(1) { transform:translateX(-96%) rotate(-5deg); }
 .cur-fan img:nth-child(2) { transform:translateX(-4%) translateY(6px) rotate(5deg); }
-.cur-fan img:nth-child(3) { transform:translateX(-50%) translateY(-14px); }
+.cur-fan img:nth-child(3),.cur-fan img:nth-child(2):nth-last-child(2) { transform:translateX(-50%) translateY(-14px); }  /* the front page, also of a lesson with only two */
 .cur-fan-label { position:absolute; left:50%; bottom:20px; transform:translateX(-50%); z-index:1; width:max-content; max-width:92%; padding:13px 20px; background:#172c3b; color:#fff; font-size:.9375rem; font-weight:600; line-height:1.35; text-align:center; box-shadow:0 8px 22px #0003; }
 .cur-fan:hover .cur-fan-label { background:#294657; }
 
@@ -156,7 +156,7 @@ a.cur-shot[data-look] { cursor:zoom-in; }
  .cur-shot:hover img,.cur-course:hover .cur-course-shot img { transform:scale(1.04); }
  .cur-fan:hover img:nth-child(1) { transform:translateX(-101%) rotate(-7deg); }
  .cur-fan:hover img:nth-child(2) { transform:translateX(1%) translateY(6px) rotate(7deg); }
- .cur-fan:hover img:nth-child(3) { transform:translateX(-50%) translateY(-20px); }
+ .cur-fan:hover img:nth-child(3),.cur-fan:hover img:nth-child(2):nth-last-child(2) { transform:translateX(-50%) translateY(-20px); }
 }
 @media(prefers-reduced-motion:reduce) { .cur-fan img,.cur-shot img,.cur-course-shot img { transition:none; } }
 

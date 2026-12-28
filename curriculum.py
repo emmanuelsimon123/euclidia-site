@@ -171,6 +171,9 @@ def load_catalog():
         courses.append({"key": c["key"], "name": c["name"], "slug": c["slug"], "elementary": True,
                         "full_year": year, "units": units, "extras": extras})
     cat["courses"] = courses + cat["courses"]
+    known = {(c["slug"], u["num"]): u for c in cat["courses"] for u in c["units"]}
+    for u in (u for c in cat["courses"] for u in c["units"] if u.get("ref")):  # Pre-Algebra borrows units of 7th and 8th grade
+        u["ref_lessons"] = known[u["ref"]["course_slug"], u["ref"]["unit"]]["lessons"]
     return cat
 
 
@@ -236,14 +239,14 @@ def shot(lesson, look=True, label="Look inside"):
     return f'<a class="cur-shot" {look_link(lesson)}>{img}<span>{esc(label)}</span></a>'
 
 
-def fan(lesson, more="", more_label="", three=False):
+def fan(lesson, more="", more_label=""):
     """Three real pages from one lesson, for the top of a page. The look is made for three: a fourth page
-    lands beside the others and is cut off on a phone. three=True leaves the Day 2 page out then."""
+    lands beside the others and is cut off on a phone, so the Day 2 page is left out then."""
     number = picture_id(lesson) if lesson else None
     if not number:
         return ""
     pages = dict(look_pages(lesson))
-    if three and sum(k in pages for k in FAN) > 3:
+    if sum(k in pages for k in FAN) > 3:
         pages.pop("day2", None)
     imgs = "".join(f'<img src="/{PICTURES_URL}/{number}/{key}.webp" alt="{pages[key]} for {esc(lesson["name"])}" '
                    f'width="800" height="1149" decoding="async">' for key in FAN if key in pages)
@@ -376,6 +379,16 @@ def unit_lessons(u):
     return u.get("lesson_count", len(u["lessons"]))
 
 
+def free_lessons(unit):
+    """Names of the lessons a teacher can try for free: every part of the lesson costs nothing on TPT."""
+    names = []
+    for l in unit.get("ref_lessons", unit["lessons"]):
+        parts = [l["whole"]] if l.get("whole") else [l[k] for k in ("notes", "worksheet") if l.get(k)]
+        if parts and all(x.get("price") == 0 for x in parts):
+            names.append(l["name"])
+    return names
+
+
 def one_by_one(course):
     """What the pieces of a K to 5 full year cost when bought one at a time."""
     return sum(x.get("price") or 0 for u in course["units"] for x in [u["test"], *(l["whole"] for l in u["lessons"])] if x)
@@ -468,7 +481,9 @@ def course_page(course):
         plan = "month by month" if course.get("elementary") else "unit by unit and day by day"
         offers.append(offer(buy_button(guide, "Pacing guide on TPT", place), f"The year at a glance, {plan}.{free}"))
     cover_unit, cover = course_cover(course)
-    picture = fan(cover, unit_href(course, cover_unit), f"Open Unit {cover_unit['num']} to buy it", is_history(course)) if cover else ""
+    if cover and sum(k in dict(look_pages(cover)) for k in FAN) < 3:  # too few pages for the fan: a fuller lesson of that unit
+        cover = unit_cover(cover_unit)
+    picture = fan(cover, unit_href(course, cover_unit), f"Open Unit {cover_unit['num']} to buy it") if cover else ""
     if cover and topics:
         picture = fan(cover, unit_href(course, cover_unit), "See this lesson's prices")
     out.append(page_top(f'<a href="/shop.html">All courses</a> / {esc(course["name"])}', course["name"], lead, offers, picture))
@@ -481,9 +496,9 @@ def course_page(course):
             meta += f" · {u['ref']['course_name']} Unit {u['ref']['unit']}"
         elif u.get("note"):
             meta += f" · {u['note']}"
-        elif is_history(course):  # which lesson of the unit a teacher can try for free
-            gift = [l["name"] for l in u["lessons"] if (l.get("whole") or {}).get("price") == 0]
-            meta += f" · Free lesson: {', '.join(gift)}" if gift else ""
+        gift = free_lessons(u)
+        if gift:
+            meta += f" · Free {'lesson' if len(gift) == 1 else 'lessons'}: {'; '.join(gift)}"
         cover = unit_cover(u)
         number = f'<span class="cur-unit-num">{esc(label)}</span>' if label else ""
         out.append(f'<li class="cur-unit{" has-picture" if cover else ""}">{shot(cover, look=False) if cover else ""}'
@@ -558,7 +573,7 @@ def unit_page(course, unit, prev_u, next_u):
     for b in unit.get("bundles", []):
         offers.append(offer(buy_button(b, "Bundle on TPT", place), b["title"]))
     out.append(page_top(f'<a href="/shop.html">All courses</a> / <a href="/{course_path(course)}">{esc(course["name"])}</a> / '
-                        f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit), three=is_history(course))))
+                        f'{esc(crumb)}', h1, lead, offers, fan(unit_cover(unit))))
     files = "Each lesson is a print-ready PDF and an editable Word file. " if young else "Answers are included with both parts, as PDF and Word files. "
     if is_science(course):
         files = "Each lesson is a print-ready PDF, the same pages as an editable Word file, and a PowerPoint file. "
